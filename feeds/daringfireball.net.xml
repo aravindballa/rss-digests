@@ -7,7 +7,89 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-11-28T03:51:15Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-11-29T22:07:58Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+	<title>Finalist</title>
+	<link rel="alternate" type="text/html" href="https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xsb" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/29/finalist" />
+	<id>tag:daringfireball.net,2026:/linked//6.43787</id>
+	<published>2026-11-29T22:07:57Z</published>
+	<updated>2026-11-29T22:07:58Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>My thanks to Finalist for sponsoring last week at Daring Fireball. Finalist is a remarkable, ambitious, and novel app for iPhone, iPad, and the Mac from indie developer Slaven Radic. It’s always been an app inspired by paper planners, and now, with the iPhone Duo, there’s a perfect iPhone for that metaphor. With Finalist, you can customize each Duo pose:</p>
+
+<ul>
+<li>Closed: agenda with outstanding habits. </li>
+<li>Opened: timeline on the left and the tasks on the right, drag across to pencil in your day. </li>
+<li>Propped like a laptop: keep an eye on time left before your next task, with your agenda below.</li>
+</ul>
+
+<p>Finalist is as flexible as your iPhone Duo, with Markdown notes that work in Obsidian, planner swimlanes, Journal, Pencil sketches, Reminders, and Lists. Apple highlighted Finalist for its list of “<a href="https://apps.apple.com/us/story/id6820646846">Great Apps on iPhone Duo</a>”. And it works great on <em>any</em> iPhone — as well as iPad, Mac, and Apple Watch.</p>
+
+<p>I wrote quite a bit about Finalist when it first sponsored DF last December — <a href="https://daringfireball.net/linked/2025/12/21/finalist">you should read that post</a>. I’ve been using Finalist ever since. It was a really good app a year ago, and it’s added a slew of great features since then.</p>
+
+<div>
+<a  title="Permanent link to ‘Finalist’"  href="https://daringfireball.net/linked/2026/11/29/finalist">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	<title>Ladybird Is Now in Alpha</title>
+	<link rel="alternate" type="text/html" href="https://ladybird.org/posts/alpha/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xsa" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/29/ladybird-alpha" />
+	<id>tag:daringfireball.net,2026:/linked//6.43786</id>
+	<published>2026-11-29T18:00:05Z</published>
+	<updated>2026-11-29T21:14:29Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Andreas Kling:</p>
+
+<blockquote>
+  <p>Hello friends! Ladybird is now in alpha. You can <a href="https://ladybird.org/download/">download it</a> for
+macOS and Linux.</p>
+
+<p>I’ve been looking forward to writing this post for a long
+time. :^)</p>
+
+<p>Ladybird is a browser with a new engine. The engine is our own,
+built from the ground up, and not a fork. The browser around it is
+modest, but functional.</p>
+
+<p>This is an alpha, so some websites won’t work, and it will crash
+sometimes. When that happens, tell us! You can report a broken
+site from inside the browser. After a crash, you can read the
+crash report and decide whether to send it. Our <a href="https://ladybird.org/privacy/">privacy policy</a>
+has the details.</p>
+</blockquote>
+
+<p>From the project’s <a href="https://ladybird.org/#faq">FAQ</a>:</p>
+
+<blockquote>
+  <p>The focus of the Ladybird project is to build a new browser engine
+from the ground up. We don’t use code from Blink, WebKit, Gecko,
+or any other browser engine.</p>
+</blockquote>
+
+<p>I took it for a quick spin around the block. It’s fast, and the sites I tried all rendered seemingly perfectly. It also seems efficient. An all-new-from-scratch web rendering engine — including the JavaScript and WebAssembly engines — is, to say the least, a mind-boggling undertaking. There really are only three modern web engines: Mozilla’s Gecko, Apple’s WebKit, and Google’s Blink — and <a href="https://blog.chromium.org/2013/04/blink-rendering-engine-for-chromium.html">Blink was forked from WebKit in 2013</a>. And <a href="https://marc.info/?l=kfm-devel&amp;m=104197092318639&amp;w=2">WebKit itself was forked from the KDE project’s KHTML in 2003</a>. I think it’s fair to say that Ladybird is the first new-from-scratch rendering engine since the 1990s. Impressive. I’m very glad the project exists and is proceeding apace.</p>
+
+<p>As a practical matter, though, I can’t say it’s all that appealing. The browser chrome looks like a Chromium browser (tabs have close buttons on the right, gross; the Settings and About “windows” are rendered as HTML in browser tabs; etc.). Drag-and-drop doesn’t seem to work.</p>
+
+<p>But it’s a good thing for the web to have another implementation, especially from a project that isn’t led by companies like Apple and Google. Ladybird is genuinely independent.</p>
+
+<div>
+<a  title="Permanent link to ‘Ladybird Is Now in Alpha’"  href="https://daringfireball.net/linked/2026/11/29/ladybird-alpha">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
 	<title>OpenAI Countersues Apple for Stealing Trade Secrets</title>
 	<link rel="alternate" type="text/html" href="https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xs9" />
@@ -1899,95 +1981,6 @@ and information in the background.</p>
 
 <div>
 <a  title="Permanent link to ‘MacOS Golden Gate 27.3b2 Includes New Privacy Controls for Full Disk Access (and More)’"  href="https://daringfireball.net/linked/2026/11/16/macos-27-full-disk-access">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>‘Unlock With Front Camera’ — New Feature for iPhone Duo in iOS 27.3 Beta 2</title>
-	<link rel="alternate" type="text/html" href="https://www.macrumors.com/2026/11/16/iphone-duo-face-unlock/" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xr1" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/16/duo-unlock-with-front-camera" />
-	<id>tag:daringfireball.net,2026:/linked//6.43741</id>
-	<published>2026-11-16T19:22:38Z</published>
-	<updated>2026-11-16T19:22:39Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Juli Clover, MacRumors:</p>
-
-<blockquote>
-  <p>Apple today added a new option for unlocking the iPhone Duo using
-the front-facing camera, giving device users multiple ways to
-access their content. The feature is available in the second iOS
-27.3 beta.</p>
-
-<p>The option to unlock with facial recognition is only available on
-the Lock Screen, and authentication via Touch ID is still needed
-for Apple Pay purchases, adding passwords and logins, and more.
-Unlocking with the camera requires a recent Touch ID or passcode
-authentication, and Touch ID is required again after about 45
-minutes of inactivity.</p>
-</blockquote>
-
-<p>This is a much-needed compromise for the lack of Face ID. Good to see Apple adapting quickly to real-world feedback.</p>
-
-<p>There’s also another new Duo feature in 27.3 beta 2: Settings → Display &amp; Brightness → Close to Lock. Turn that on and the Duo locks when you fold it — like, as I wrote <a href="https://daringfireball.net/2026/10/the_iphone_duo">in my review</a>, putting down a book.</p>
-
-<div>
-<a  title="Permanent link to ‘‘Unlock With Front Camera’ — New Feature for iPhone Duo in iOS 27.3 Beta 2’"  href="https://daringfireball.net/linked/2026/11/16/duo-unlock-with-front-camera">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>Ben Thompson on Nvidia</title>
-	<link rel="alternate" type="text/html" href="https://stratechery.com/2026/obituaries/" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xr0" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/16/ben-thompson-on-nvidia" />
-	<id>tag:daringfireball.net,2026:/linked//6.43740</id>
-	<published>2026-11-16T18:44:02Z</published>
-	<updated>2026-11-16T20:22:05Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Ben Thompson at Stratechery:</p>
-
-<blockquote>
-  <p>This led to what I termed <a href="https://stratechery.com/2026/nvidias-risky-business/">Nvidia’s Risky Business</a>: Nvidia
-increasingly used its cash flow and credit rating to backstop and
-fund the companies who were buying its chips. Bears called this
-circular financing; bulls called it a necessary bridge to a future
-where AI revenue paid down these companies’ debt and drove massive
-upside. What is undoubtedly true is that this was the sort of
-risky business that is uniquely possible for a multi-trillion
-dollar company that is completely controlled by one man, who has
-made an entire career of pushing the limits and making risky bets — and seeing them pay off.</p>
-
-<p>It’s also a series of bets that are unlikely to continue. The
-neoclouds should be very nervous about losing their patron, along
-with their creditors and equity holders. The other problem is
-that the revenue necessary to make all of this build-out work is
-something on the order of a trillion dollars industry-wide, and
-it needs to materialize sooner rather than later; if it falls
-short, it’s the hyperscalers who will prioritize their own
-compute first, and they will likely be seen as a safe haven for
-everyone committing to spending. In that world, Nvidia’s neocloud
-hedge — absent Huang’s willingness to shore the ecosystem up — is liable to turn into a millstone, with their assets flooding
-the market even as the supply chain ramp-up brings ever more
-supply to market.</p>
-</blockquote>
-
-<p>This Nvidia crisis has made me think a lot about an item I recently posted, purely by coincidence: <a href="https://daringfireball.net/linked/2026/10/16/munger-on-musk">Charlie Munger’s 2020 take on Elon Musk and Tesla</a>: “My thoughts are two. I would never buy it, and I would never sell it short.”</p>
-
-<p>Munger used “it” in both clauses, but I think for the second one, what he really meant was that he wouldn’t short <em>him</em>. That he wouldn’t want to own Tesla stock (which, even today, trades at an absurd P/E ratio over 400), but he wouldn’t want to bet against Elon Musk.</p>
-
-<p>I think the same thing is true for Nvidia. Nvidia in recent years made a lot of bets that investors normally wouldn’t back; but investors were willing to back Jensen Huang. Now Nvidia, the company, is left holding those risky bets and they don’t have Huang, the man, to make those bets feel like winners. I think investors are already looking at this very differently, and it’s why so many copium addicts are <a href="https://www.wsj.com/tech/the-campaign-to-bring-back-jensen-huang-as-nvidia-ceo-e91b0b2c?st=UZc78o">wailing like big babies</a> about bringing Jensen back. <a href="https://x.com/dhh/status/2121987209796452590">Denial</a> is the hardest stage of grief to move past.</p>
-
-<div>
-<a  title="Permanent link to ‘Ben Thompson on Nvidia’"  href="https://daringfireball.net/linked/2026/11/16/ben-thompson-on-nvidia">&nbsp;★&nbsp;</a>
 </div>
 
 	]]></content>
