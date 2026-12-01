@@ -7,7 +7,108 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-11-29T22:07:58Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-01T03:35:16Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+	<title>The Talk Show: ‘Lick Fewer Things’</title>
+	<link rel="alternate" type="text/html" href="https://daringfireball.net/thetalkshow/2026/11/30/ep-458" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xse" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/30/the-talk-show-458" />
+	<id>tag:daringfireball.net,2026:/linked//6.43790</id>
+	<published>2026-12-01T03:30:38Z</published>
+	<updated>2026-12-01T03:33:09Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>David Pierce joins the show to discuss whether X marks the spot, or is just a stain on the social media carpet. Also: the ongoing soap opera at Nvidia.</p>
+
+<p><audio
+    src = "https://traffic.libsyn.com/secure/daringfireball/thetalkshow-458-david-pierce.mp3"
+    controls
+    preload = "none"
+/></p>
+
+<p><em>Sponsored by:</em></p>
+
+<ul>
+<li><a href="https://uncommongoods.com/talkshow">Uncommon Goods</a>: Out of the ordinary gifts, great for the holidays. Save 15% off your next purchase with this link.</li>
+</ul>
+
+<div>
+<a  title="Permanent link to ‘The Talk Show: ‘Lick Fewer Things’’"  href="https://daringfireball.net/linked/2026/11/30/the-talk-show-458">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	
+	<link rel="alternate" type="text/html" href="http://www.workos.com/atlas?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026" />
+	<link rel="shorturl" href="http://df4.us/xsd" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/feeds/sponsors/2026/11/workos_internal_apps_protected" />
+	<id>tag:daringfireball.net,2026:/feeds/sponsors//11.43789</id>
+	<author><name>Daring Fireball Department of Commerce</name></author>
+	<published>2026-12-01T01:46:56Z</published>
+	<updated>2026-12-01T01:46:56Z</updated>
+	<content type="html" xml:base="https://daringfireball.net/feeds/sponsors/" xml:lang="en"><![CDATA[
+<p>Anyone can vibe-code an internal app now. But how is it protected? That’s what WorkOS solved with Atlas: company sign-in and access controls baked into every app from the first deploy, so you never rebuild auth app by app.</p>
+
+<p>It extends to every connection, API and integration. Admins approve which tools your apps can reach, and builders use them without putting an API key in the app. Keys live in one place, so there’s no per-app key rotation and no permissions to manage across your fleet.</p>
+
+<p><a href="http://www.workos.com/atlas?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026">Get access today →</a></p>
+
+<div>
+<a  title="Permanent link to ‘WorkOS: Internal Apps, Protected From Day One’"  href="https://daringfireball.net/feeds/sponsors/2026/11/workos_internal_apps_protected">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+	<title>[Sponsor] WorkOS: Internal Apps, Protected From Day One</title></entry><entry>
+	<title>A Closer Look at Claude’s Mac ‘Apps’</title>
+	<link rel="alternate" type="text/html" href="https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xsc" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/30/a-closer-look-at-claudes-mac-apps" />
+	<id>tag:daringfireball.net,2026:/linked//6.43788</id>
+	<published>2026-11-30T22:29:19Z</published>
+	<updated>2026-12-01T03:35:16Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Federico Viticci, writing at MacStories:</p>
+
+<blockquote>
+  <p>Now, the way Anthropic made this happen can be debated, but I
+think the system is based on some clever engineering and savvy
+lock-in strategy. First, for these apps to work, you need the main
+Claude app to be installed and logged in with your account. These
+apps require the main Claude process to be running because every
+action they perform is actually handled by the Claude app behind
+the scenes, including permissions such as Full Disk Access. [...]</p>
+
+<p>Crucially, these are <em>not</em> native apps created with Swift or
+SwiftUI: they’re HTML apps, wrapped inside an Electron shim, which
+is entirely managed by Claude’s Chromium process for Electron.
+It’s somewhat reminiscent of Raycast’s <a href="https://www.glaze.app/">Glaze</a> product,
+which uses Vite/React web apps, rendered inside Apple’s
+<a href="https://developer.apple.com/documentation/webkit/wkwebview">WKWebView</a>, wrapped in a custom Swift shell. (Glaze also
+added the ability to <a href="https://www.glaze.app/changelog/0-13-0-0">integrate native Swift modules</a> into
+their apps; I expect Anthropic to add this too.) [...]</p>
+
+<p>Liquid Glass is faked with CSS (incredible), everything is
+designed in HTML (not a surprise, given how much Claude <em>loves</em>
+<a href="https://simonwillison.net/2026/May/8/unreasonable-effectiveness-of-html/">pretty HTML artifacts</a>), and all code routes through Electron
+via the main Claude app.</p>
+</blockquote>
+
+<p>I don’t mind the fact that they’re shims that depend on the full Claude app being installed and running. What I don’t like is faking the look of native apps. If they want these apps to look native, they should generate small native Mac apps. If they want to generate small web apps, they should look like web apps, like Claude itself. Be honest.</p>
+
+<p>Anyway, the whole thing is a splendid write-up from Viticci. I was very curious about this feature when it dropped last week, and this one article pretty much answered all of my questions about it.</p>
+
+<div>
+<a  title="Permanent link to ‘A Closer Look at Claude’s Mac ‘Apps’’"  href="https://daringfireball.net/linked/2026/11/30/a-closer-look-at-claudes-mac-apps">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
 	<title>Finalist</title>
 	<link rel="alternate" type="text/html" href="https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xsb" />
@@ -1393,7 +1494,7 @@ increase your limit by upgrading to an eligible iCloud+ plan.</p>
 	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/20/the-talk-show-457" />
 	<id>tag:daringfireball.net,2026:/linked//6.43756</id>
 	<published>2026-11-20T23:28:51Z</published>
-	<updated>2026-11-20T23:28:52Z</updated>
+	<updated>2026-12-01T03:32:37Z</updated>
 	<author>
 		<name>John Gruber</name>
 		<uri>http://daringfireball.net/</uri>
@@ -1407,7 +1508,7 @@ increase your limit by upgrading to an eligible iCloud+ plan.</p>
     preload = "none"
 /></p>
 
-<p><strong>Sponsored by:</strong></p>
+<p><em>Sponsored by:</em></p>
 
 <ul>
 <li><a href="https://uncommongoods.com/talkshow">Uncommon Goods</a>: Out of the ordinary gifts, great for the holidays. Save 15% off your next purchase after following that link.</li>
@@ -1853,29 +1954,6 @@ signal” of free thought.</p>
 
 	]]></content>
   </entry><entry>
-	
-	<link rel="alternate" type="text/html" href="https://semantical.com/?utm_campaign=df-2026-12" />
-	<link rel="shorturl" href="http://df4.us/xr5" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/feeds/sponsors/2026/11/ivy_the_to-do_list_that_ends" />
-	<id>tag:daringfireball.net,2026:/feeds/sponsors//11.43745</id>
-	<author><name>Daring Fireball Department of Commerce</name></author>
-	<published>2026-11-16T23:18:35Z</published>
-	<updated>2026-11-17T19:04:29Z</updated>
-	<content type="html" xml:base="https://daringfireball.net/feeds/sponsors/" xml:lang="en"><![CDATA[
-<p>Every to-do list runs forever. Ivy runs for a day. Each morning you turn ideas into a plan. Each evening, whatever’s left is an idea again. Nothing is overdue. Tomorrow starts empty.</p>
-
-<p>I’m <a href="https://www.t3rtium.net">Jürgen Schweizer</a>, founder of Semantical. I spent years building a to-do app and never expected to build another. Then I came across the Ivy Lee Method. We built a prototype and couldn’t stop using it.</p>
-
-<p>Beneath the calm: Calendar and Reminders integration, focus sessions, Screen Time shields, and a daily journal. All native: SwiftUI, UIKit, Metal.</p>
-
-<p><a href="https://apps.apple.com/app/apple-store/id6747921058?pt=1363339&amp;ct=Daring-Fireball-Post&amp;mt=8">Ivy is on iPhone</a>, with Mac to follow. <a href="mailto:hello@semantical.com">Let me know</a> what you think!</p>
-
-<div>
-<a  title="Permanent link to ‘Ivy: The To-do List That Ends’"  href="https://daringfireball.net/feeds/sponsors/2026/11/ivy_the_to-do_list_that_ends">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-	<title>[Sponsor] Ivy: The To-do List That Ends</title></entry><entry>
 	<title>Developers Continue to Optimize iPhone Apps for the Duo</title>
 	<link rel="alternate" type="text/html" href="https://x.com/gregjoz/status/2122393925080252469" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xr4" />
@@ -1901,86 +1979,6 @@ DOUBLED in just over a week.</p>
 
 <div>
 <a  title="Permanent link to ‘Developers Continue to Optimize iPhone Apps for the Duo’"  href="https://daringfireball.net/linked/2026/11/16/joz-duo-apps">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>Irish Goodbye / French Leave / Leave the English Way</title>
-	<link rel="alternate" type="text/html" href="https://terriblemaps.co.uk/leaving-a-party-without-saying-goodbye/" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xr3" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/16/irish-goodbye" />
-	<id>tag:daringfireball.net,2026:/linked//6.43743</id>
-	<published>2026-11-16T22:55:38Z</published>
-	<updated>2026-11-17T16:18:45Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Over the weekend <a href="https://daringfireball.net/linked/2026/11/15/legion-of-pcast">I speculated</a> that Apple, Microsoft, and Amazon have “made their Irish goodbyes” from the Trump 2.0 administration (including having no representatives on the David Sacks-led <a href="https://www.whitehouse.gov/ostp/presidents-council-of-advisors-on-science-and-technology/">PCAST</a>). I <a href="https://pdx.social/@nedley/117623491685583828">learned today</a> that what we Americans call an “Irish goodbye” is called a “French leave” in the U.K., and “leaving the English way” in France. The rest of Europe is split between those two, but only Americans and Canadians call it an “Irish goodbye”. (And, somehow, the Germans call it “doing a Polish one”, which is not what I would guess that phrase means.)</p>
-
-<p>Anyway, I’ve got one friend who is an absolute master of the Irish goodbye. He never  says goodnight or goodbye from a group gathering. He always just disappears. And even when you know he’s going to do it, and you start keeping an eye on him to catch him in the act, the fucker slips away every time. I find it delightful, not rude.</p>
-
-<p><strong>Update:</strong> The Dutch call it “<a href="https://x.com/historyinmemes/status/2094643916066738601">taking the rat taxi</a>” and that’s hilarious — but I don’t see how one can drop that into conversation here.</p>
-
-<div>
-<a  title="Permanent link to ‘Irish Goodbye / French Leave / Leave the English Way’"  href="https://daringfireball.net/linked/2026/11/16/irish-goodbye">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>MacOS Golden Gate 27.3b2 Includes New Privacy Controls for Full Disk Access (and More)</title>
-	<link rel="alternate" type="text/html" href="https://9to5mac.com/2026/11/16/macos-27-3-includes-new-privacy-controls-for-full-disk-access-and-more/" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xr2" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/16/macos-27-full-disk-access" />
-	<id>tag:daringfireball.net,2026:/linked//6.43742</id>
-	<published>2026-11-16T20:27:34Z</published>
-	<updated>2026-11-16T20:58:50Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p><a href="https://daringfireball.net/2026/10/apple_full_disk_access">Remember a month ago</a> when Apple announced, <a href="https://developer.apple.com/news/?id=p6zjojqw">without any significant detail</a>, that they would be changing the permission-granting UI for Full Disk Access to “introduce additional controls to ensure that users who genuinely wish to grant an app this extraordinary level of access can only do so with very explicit user action”? It’s launching today in developer beta 2 of MacOS 27.3. Chance Miller has a great overview at 9to5Mac:</p>
-
-<blockquote>
-  <p>In macOS 27.2, “Device Control and Data Access” is a unified
-toggle in System Settings, where Apple says that apps with that
-level of access can “view and send email, edit contacts and
-photos, monitor your keyboard, track websites, record your screen,
-control any app on your Mac, and more.”</p>
-
-<p>In macOS 27.3, Apple is splitting “Device Control and Data Access”
-into two categories:</p>
-
-<ul>
-<li><p>Accessibility: Intended specifically for assistive technologies,
-with permissions handled through an entitlement process.</p></li>
-<li><p>System and App Protection Override: A new category for apps that
-need to bypass certain macOS protections to control other apps
-or perform automated tasks.</p></li>
-</ul>
-
-<p>For the latter, users will be able to specify which apps an
-automation tool can access rather than granting it unrestricted
-control. For instance, you could give an app access to the Mail
-app, but not Messages.</p>
-
-<p>macOS 27.3 also adds an option for users to require an app to
-request permission every time it requires access, rather than
-granting it access indefinitely.</p>
-
-<p>Apple is also introducing a new menu bar indicator that will
-provide additional transparency when an app is controlling another
-app with System and App Protection Override. This is designed to
-let users know when an automation tool is interacting with apps
-and information in the background.</p>
-</blockquote>
-
-<p>I’m installing it now, but from what I’ve seen so far, these changes not only alleviate my concerns that Apple might over-tighten the screws, I actually think they add clarity and give users <em>more</em>, not less, control over their Macs.</p>
-
-<div>
-<a  title="Permanent link to ‘MacOS Golden Gate 27.3b2 Includes New Privacy Controls for Full Disk Access (and More)’"  href="https://daringfireball.net/linked/2026/11/16/macos-27-full-disk-access">&nbsp;★&nbsp;</a>
 </div>
 
 	]]></content>
