@@ -7,7 +7,162 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-02T16:36:07Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-03T15:47:14Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+	<title>Joint Statement on Transition to Post-Quantum Cryptography</title>
+	<link rel="alternate" type="text/html" href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xsm" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/03/joint-statement-on-transition-to-post-quantum-cryptography" />
+	<id>tag:daringfireball.net,2026:/linked//6.43798</id>
+	<published>2026-12-03T15:47:14Z</published>
+	<updated>2026-12-03T15:47:14Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:</p>
+
+<blockquote>
+  <p>We strongly support the <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">guidance issued</a> by the U.S.
+government urging organizations to move to the algorithms in the
+National Institute of Standards and Technology (NIST) Post-Quantum
+Cryptography (PQC) standards and to accelerate the migration as
+soon as possible. We are working to support organizations and
+governments in implementing this change across the internet.</p>
+</blockquote>
+
+<p>The National Security Agency: “<a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF">Immediate Actions to Push Toward Post-Quantum</a>”.</p>
+
+<p><a href="https://words.filippo.io/nsa-advisory/">Filippo Valsorda</a>:</p>
+
+<blockquote>
+  <p>Frustratingly, the implications are somewhat hard to interpret,
+especially without background on what the NSA’s standing
+recommendations are.</p>
+
+<p>In this (hastily drafted, sorry) post I will try to help decipher
+them, because the message is pretty clear reading between the
+lines, and it is important and urgent. The audience is mostly
+other cryptography engineers or security practitioners. For
+everyone else: as usual, make sure you can update things.</p>
+</blockquote>
+
+<p><a href="https://www.techmeme.com/261202/p51#a261202p51">Techmeme’s roundup</a>.</p>
+
+<div>
+<a  title="Permanent link to ‘Joint Statement on Transition to Post-Quantum Cryptography’"  href="https://daringfireball.net/linked/2026/12/03/joint-statement-on-transition-to-post-quantum-cryptography">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	<title>Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers</title>
+	<link rel="alternate" type="text/html" href="https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xsl" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/02/huang-statement" />
+	<id>tag:daringfireball.net,2026:/linked//6.43797</id>
+	<published>2026-12-03T00:31:16Z</published>
+	<updated>2026-12-03T00:31:17Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Jensen Huang, 900 words in to his 1,200-word statement:</p>
+
+<blockquote>
+  <p>I also recognize that this hearing concerns not only our policy
+views, but questions about NVIDIA’s conduct and my own. Let me
+address the concerns about possible chip diversion by Megaspeed
+and my relationship with Alice Huang. It is my belief that:</p>
+
+<ul>
+<li>NVIDIA has complied with all applicable export control and
+national security laws;</li>
+<li>NVIDIA has not sold restricted chips to any customer it believed
+was diverting or would divert chips to China;</li>
+<li>Megaspeed did not divert chips to China, to the best of my
+knowledge; and</li>
+<li>I do not believe that I ever provided sensitive or confidential
+information about NVIDIA or anything else to Alice Huang.</li>
+</ul>
+
+<p>During my interactions with Alice Huang, I did not believe she was
+a Chinese intelligence asset or a spy, and I never received what
+is known as a defensive intelligence briefing about her from the
+U.S. government.</p>
+</blockquote>
+
+<p>I’m dubious about points 2 and 3, but I hope it’s true.</p>
+
+<p>But it’s really weird and unusual that Huang never received such a briefing.</p>
+
+<div>
+<a  title="Permanent link to ‘Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers’"  href="https://daringfireball.net/linked/2026/12/02/huang-statement">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	<title>Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee</title>
+	<link rel="alternate" type="text/html" href="https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xsk" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/02/huang-testimony-foreign-affairs-committee" />
+	<id>tag:daringfireball.net,2026:/linked//6.43796</id>
+	<published>2026-12-02T23:05:41Z</published>
+	<updated>2026-12-02T23:08:20Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Press release from the House Committee on Foreign Affairs (which, until January, remains <a href="https://foreignaffairs.house.gov/about/chairman-brian-mast">under Republican control</a>):</p>
+
+<blockquote>
+  <p><em>1. Jensen Huang Could Not Recall Key Details About the Business
+He Built and Currently Runs:</em> Mr. Huang has had 27 days to prepare
+for this transcribed interview. Yet he told two Congressional
+committees that he did not recall or know the following basic
+facts: how many AI chips NVIDIA sold to Megaspeed, whether
+Megaspeed had any subsidiaries, what due diligence on Megaspeed or
+Alice Huang that NVIDIA undertook, why NVIDIA stopped selling
+chips to Megaspeed, and how much revenue NVIDIA derived from sales
+to Megaspeed. He said that he thought before that Megaspeed had
+“good operations.”</p>
+
+<p><em>2. Does Not Recall if He Violated Terms of His Security
+Clearance:</em> Mr. Huang does not recall if he has an active security
+clearance but stated he has had one at various points. He did not
+recall if he disclosed his extramarital affairs that occurred
+while he held a security clearance to the United States
+government, as required by the terms of such a clearance. He did
+not recall if he received training pursuant to his security
+clearance, a standard step in receiving one. He did not recall
+what level or kind of security clearance he held.</p>
+
+<p>At least once, Alice Huang had unmonitored access to his devices
+in China, including a smartphone and PC, which held sensitive
+nonpublic NVIDIA business information. Huang testified that he was
+in “sporadic” communication with Alice Huang between late 2023
+until finally stopping a few months ago. Mr. Huang stated he does
+not know Kang Wei, Alice Huang’s alleged husband.</p>
+
+<p><em>3. Not Qualified to Make National Security Judgements for USA:</em>
+Mr. Huang stated he was not aware that Chinese intelligence was
+interested in his technology. He was not aware of public FBI
+warnings regarding Chinese spying. Mr. Huang repeatedly described
+how he was not familiar with the national security or military
+uses of his technology, including by NVIDIA customers, and that he
+would defer to the U.S. government on those issues. He stated he
+was not aware that the Chinese military used NVIDIA chips.</p>
+</blockquote>
+
+<p>Based on this summary I’d say yesterday did not go well for Huang. The whole “<em>Geez I don’t know/don’t recall</em>” schtick doesn’t exactly jibe with everything we’ve been told about Huang and Nvidia — that the company is <a href="https://stratechery.com/2026/obituaries/">designed as a veritable exoskeleton</a> around him, that he has 60 direct reports, and he’s singularly capable of running the whole thing. None of the above seems credible. This is like Gordon Ramsay testifying that he doesn’t know how to make a cheeseburger and hasn’t even heard of such a dish.</p>
+
+<div>
+<a  title="Permanent link to ‘Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee’"  href="https://daringfireball.net/linked/2026/12/02/huang-testimony-foreign-affairs-committee">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
 	<title>Christopher Nolan on Michael Caine</title>
 	<link rel="alternate" type="text/html" href="https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xsj" />
@@ -1853,70 +2008,6 @@ texting it.</p>
 
 	]]></content>
   </entry><entry>
-	<title>Grand Theft Auto 6</title>
-	<link rel="alternate" type="text/html" href="https://www.theverge.com/games/1035801/grand-theft-auto-6-review?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjJ2dm1YT25YaEwiLCJwIjoiL2dhbWVzLzEwMzU4MDEvZ3JhbmQtdGhlZnQtYXV0by02LXJldmlldyIsImV4cCI6MTc5NTU1MTkzNiwiaWF0IjoxNzk1MTE5OTM2fQ.XQt8Qcs5vUE3Paa_aDtLGeZOo2ZDaOU7mB0dTBzXrrQ&amp;utm_medium=gift-link" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xrd" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/19/gta-6" />
-	<id>tag:daringfireball.net,2026:/linked//6.43753</id>
-	<published>2026-11-19T20:30:10Z</published>
-	<updated>2026-11-19T20:30:29Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Andrew Webster, The Verge (gift link):</p>
-
-<blockquote>
-  <p>How do you follow a game like <em>Grand Theft Auto V</em>? Thirteen years
-ago, Rockstar’s crime-fueled epic went on to redefine what an
-open-world game could be and became an enormous success, selling
-more than 230 million copies across three generations of game
-consoles. It sits just behind <em>Tetris</em> and <em>Minecraft</em> on the list
-of the best-selling games of all time, and <a href="https://www.afp.com/en/grand-theft-auto-online-top-video-games-roleplay-cash-cow">its lucrative online
-mode</a> has helped it remain popular for well over a decade.</p>
-
-<p>That level of success has allowed Rockstar to take its time with a
-sequel, which has further increased the hype around the next
-<em>GTA</em>. A series of <a href="https://www.theverge.com/games/984959/gta-vi-leaks-rockstar-games-official-statement-heartbreaking">major leaks</a> and <a href="https://www.theverge.com/news/816005/grand-theft-auto-vi-gta-g-delayed-november-2026">delays</a> only
-exacerbated this. At a time when <a href="https://www.theverge.com/column/1022402/new-zelda-and-gta-represent-a-games-industry-that-no-longer-exists">much of the video game industry
-is struggling</a>, <a href="https://www.theverge.com/column/983410/grand-theft-auto-vi-exists-in-its-own-universe">the next edition of <em>GTA</em> stands
-alone</a>, a cultural moment so big (<a href="https://www.theverge.com/games/1025415/the-legend-of-zelda-ocarina-of-time-review-nintendo-switch-2">almost</a>) <a href="https://www.theverge.com/entertainment/944229/grand-theft-auto-6-release-calendar-summer-game-fest">everybody
-has been forced to get out of the way</a>. The buildup to <em>Grand
-Theft Auto VI</em>’s launch is unlike anything the game industry has
-ever seen.</p>
-
-<p>Even more remarkable? The game was actually worth the wait.</p>
-</blockquote>
-
-<p>The entire tech world is celebrating something today. On one side (avarice, hype) the Anthropic IPO. On the other (fun, mayhem) GTA 6. I briefly watched my son play last night after it came out at midnight. It looks incredible and fun as hell.</p>
-
-<div>
-<a  title="Permanent link to ‘Grand Theft Auto 6’"  href="https://daringfireball.net/linked/2026/11/19/gta-6">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>Anthropic IPOs, Topping SpaceX for the Largest Ever</title>
-	<link rel="alternate" type="text/html" href="https://www.techmeme.com/261118/p34#a261118p34" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xrc" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/19/anthropic-ipo" />
-	<id>tag:daringfireball.net,2026:/linked//6.43752</id>
-	<published>2026-11-19T16:33:16Z</published>
-	<updated>2026-11-19T17:11:15Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>My skepticism remains twofold: (a) there is <a href="https://daringfireball.net/linked/2026/11/10/marcus-anthropic-ipo">no permanent moat</a> around LLM technology, only a temporary one at the frontier that’s fueled by an enormous bubble <a href="https://daringfireball.net/linked/2026/11/16/nvidia-checkbook">pumped up by Jensen Huang at Nvidia</a>; (b) even if I’m wrong on the first part, this particular cult of <a href="https://daringfireball.net/linked/2026/10/16/sankar-ai-researchers-smoking">religious freaks</a> and <a href="https://daringfireball.net/linked/2026/11/16/anthropic-red-means-no-parties">weirdos</a> isn’t fit to lead a public company.</p>
-
-<div>
-<a  title="Permanent link to ‘Anthropic IPOs, Topping SpaceX for the Largest Ever’"  href="https://daringfireball.net/linked/2026/11/19/anthropic-ipo">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
     
     <link rel="alternate" type="text/html" href="https://daringfireball.net/2026/11/the_50-yard_line" />
 	<link rel="shorturl" href="http://df4.us/xrb" />
@@ -1964,50 +2055,6 @@ the growing stink</a>.</p>
 
     ]]></content>
   <title>★ The 50-Yard Line</title></entry><entry>
-	<title>Jensen Huang Tweets</title>
-	<link rel="alternate" type="text/html" href="https://x.com/JensenHuang/status/2122726005219737649" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xra" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/18/huang-tweets" />
-	<id>tag:daringfireball.net,2026:/linked//6.43750</id>
-	<published>2026-11-18T15:39:16Z</published>
-	<updated>2026-11-18T16:27:01Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Jensen Huang, on X yesterday, hours before Nvidia’s quarterly earnings report:</p>
-
-<blockquote>
-  <p>Since my departure, I’ve seen an outpouring of calls from
-NVIDIA’s employees, investors, business partners, and customers
-for me to return as CEO. Many continue to reach out to me
-directly as the company navigates complex technology, market,
-competitive, and geopolitical dynamics. NVIDIA is a
-once-in-a-generation company. If the Board of Directors decides
-that my return is in the best interest of our shareholders, our
-employees, the company, and America, I would be honored to answer
-these calls and return as CEO.</p>
-</blockquote>
-
-<p>Doing this in public is pathetic. There are in fact a lot of simps out there — largely on X — clamoring for Nvidia’s board to reinstate Huang. Here, for example, <a href="https://x.com/Jason/status/2122434873226866700">is Jason Calacanis</a>, who works as <a href="https://daringfireball.net/linked/2026/11/13/sacks">David Sacks</a>’s pool boy:</p>
-
-<blockquote>
-  <p>China Hawks are going to get a chip ban, and Americans are going to get a recession.</p>
-</blockquote>
-
-<p>To believe Calacanis, the only thing holding up the entire U.S. economy is Nvidia’s chip sales into China in violation of national security law. This, too, is a pathetic opinion to express in public.</p>
-
-<p>All of these bring-back-Jensen stans are stuck in the denial stage of grief. The national security China hawks won. <a href="https://www.wsj.com/tech/ai/nvidia-nvda-3q-2027-earnings-report-stock-6e642303?st=suoNvq">It’s over</a>. Huang is out, done in by his own staggering hubris. Huang’s miscalculation was that after his side lost the debate over what U.S. national security policy should be regarding AI chip sales to China, he wrongly presumed Nvidia could just ignore the spirit, if not the letter, of the law and just sell banned Nvidia chips into China anyway, because he had Trump on his side. That cronyism had won out, and if you had Trump on your side, you could do whatever you wanted. People who think this way often overestimate the permanence of their erosions of the rule of law and liberal democracy. The Nazis thought the Third Reich would last 1,000 years — it lasted 12.</p>
-
-<p>Turns out U.S. national security officials <a href="https://www.nbcnews.com/tech/tech-news/us-closes-loophole-let-chinese-companies-use-top-ai-chips-rcna609634">still run U.S. national security policy</a>. Turns out Democrats weren’t out of power in Congress for long.</p>
-
-<div>
-<a  title="Permanent link to ‘Jensen Huang Tweets’"  href="https://daringfireball.net/linked/2026/11/18/huang-tweets">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
     
     <link rel="alternate" type="text/html" href="https://daringfireball.net/2026/11/touch_and_glow" />
 	<link rel="shorturl" href="http://df4.us/xpm" />
