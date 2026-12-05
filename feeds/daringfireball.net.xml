@@ -7,7 +7,55 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-05T01:47:13Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-05T18:20:24Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+	<title>OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement</title>
+	<link rel="alternate" type="text/html" href="https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xso" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement" />
+	<id>tag:daringfireball.net,2026:/linked//6.43800</id>
+	<published>2026-12-05T18:20:23Z</published>
+	<updated>2026-12-05T18:20:24Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Marcus Mendes, a month ago, at 9to5Mac:</p>
+
+<blockquote>
+  <p>And as much as it felt like the writing had been on the wall for
+its demise, now we have a date. According to a new message
+displayed to users when they open ChatGPT Classic, the app will
+officially be retired on January 30, 2027. The banner reads:</p>
+
+<blockquote>
+  <p>“This app will retire on January 30, 2027. Get the latest
+features in the new ChatGPT app. Your full chat history comes
+with you, so you can pick up where you left off.”</p>
+</blockquote>
+
+<p>Clicking on the banner leads users to the <a href="https://chatgpt.com/download/">ChatGPT downloads
+page</a>, where they can download the latest version of the
+desktop app.</p>
+</blockquote>
+
+<p>I’ve been living with this for a month and it’s just terrible. It’s bad enough that they only gave us three final months with their excellent native Mac app, but they decided to leave a stinky <a href="https://daringfireball.net/2026/05/what_is_a_dickover">dickover</a> turd on the carpet for those three months. Not only does ChatGPT Classic’s dickover banner obstruct your chats each time you launch the app, but even if you leave it running, the dickover reappears each day. The only way to dismiss it is to click it and open the dumb ChatGPT download web page. And you more or less have to dismiss it because you can’t read the content at the top of the chat until you do. If anyone knows a way to disable this dickover in the ChatGPT Classic app for the remaining eight weeks that it continues to function, <a href="https://daringfireball.net/contact/">let me know</a>.</p>
+
+<p>I’m more interested in what other ChatGPT Classic users are moving to. The obvious answer is the new ChatGPT “super app”. I just took another look at it and:</p>
+
+<ul>
+<li><p>I don’t see the feature I most want, which is ChatGPT Classic’s <a href="https://help.openai.com/en/articles/10119604-work-with-apps-on-macos">“Work With Apps” feature</a> that allows it to attach to an open document or window in apps like BBEdit, Nova, Terminal, and Apple Notes. It’s so easy. Like, if you’re currently in one of those apps, and you Command-Tab to ChatGPT Classic, the text input field (a.k.a. <a href="https://daringfireball.net/linked/2026/11/25/the-life-of-a-composer">the “Composer”</a>) shows a helpful little “Work with \&lt;<em>AppName</em>> Tab”. Or you can attach the current chat to any of those apps that you have installed via the button in the text chat field. It’s way better than pasting in text or attaching a file, because the “Work With Apps” connection stays live as you make changes. As far as I can tell this feature isn’t available in the new ChatGPT “super app”, and <a href="https://help.openai.com/en/articles/10119604-work-with-apps-on-macos">ChatGPT’s own documentation</a> describes it as “available in ChatGPT Classic for macOS, version 1.2025.057 or later”.</p></li>
+<li><p>The features that <em>are</em> present in the new ChatGPT app confuse me.</p></li>
+</ul>
+
+<p>I have a short list of third-party apps to look at, but I’d be curious to hear from anyone out there who was in a similar predicament as me: liked (likes) ChatGPT Classic, doesn’t like the new ChatGPT, and found something satisfactory to replace ChatGPT Classic.</p>
+
+<div>
+<a  title="Permanent link to ‘OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement’"  href="https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
 	<title>Jensen Huang’s Week Before Congress Went Terribly</title>
 	<link rel="alternate" type="text/html" href="https://x.com/Acyn/status/2128521225047790006" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xsn" />
@@ -1922,39 +1970,6 @@ increase your limit by upgrading to an eligible iCloud+ plan.</p>
 
 <div>
 <a  title="Permanent link to ‘Apple Documents Extra Apple Intelligence Usage Limits Per iCloud+ Paid Tier’"  href="https://daringfireball.net/linked/2026/11/21/apple-documents-extra-apple-intelligence-usage-limits-per-icloud-paid-tier">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>The Talk Show: ‘A Whoopsie Treason’</title>
-	<link rel="alternate" type="text/html" href="https://daringfireball.net/thetalkshow/2026/11/20/ep-457" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xrg" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/20/the-talk-show-457" />
-	<id>tag:daringfireball.net,2026:/linked//6.43756</id>
-	<published>2026-11-20T23:28:51Z</published>
-	<updated>2026-12-01T03:32:37Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Christina Warren returns for a jam-packed show: Jensen Huang-gate at Nvidia, the HomeView, the new iPad Mini, more on the iPhone Duo, and Robert “R-Patz” Pattinson taking the role of James Bond.</p>
-
-<p><audio
-    src = "https://traffic.libsyn.com/secure/daringfireball/thetalkshow-457-christina-warren.mp3"
-    controls
-    preload = "none"
-/></p>
-
-<p><em>Sponsored by:</em></p>
-
-<ul>
-<li><a href="https://uncommongoods.com/talkshow">Uncommon Goods</a>: Out of the ordinary gifts, great for the holidays. Save 15% off your next purchase after following that link.</li>
-<li><a href="https://workos.com/auth-md?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026">WorkOS</a>: Let agents sign up for your app without a browser.</li>
-</ul>
-
-<div>
-<a  title="Permanent link to ‘The Talk Show: ‘A Whoopsie Treason’’"  href="https://daringfireball.net/linked/2026/11/20/the-talk-show-457">&nbsp;★&nbsp;</a>
 </div>
 
 	]]></content>
