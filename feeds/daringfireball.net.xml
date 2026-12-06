@@ -7,7 +7,77 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-05T18:20:24Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-06T21:20:14Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+	<title>WorkOS: Internal Apps, Protected From Day One</title>
+	<link rel="alternate" type="text/html" href="http://www.workos.com/atlas?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xsq" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/06/workos-internal-apps" />
+	<id>tag:daringfireball.net,2026:/linked//6.43802</id>
+	<published>2026-12-06T21:20:13Z</published>
+	<updated>2026-12-06T21:20:14Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>My thanks to WorkOS for sponsoring DF this past week. Anyone can vibe-code an internal app now. But how is it protected? That’s what WorkOS solved with Atlas: company sign-in and access controls baked into every app from the first deployment, so you never rebuild auth app-by-app.</p>
+
+<p>It extends to every connection, API, and integration. Admins approve which tools your apps can reach, and builders use them without putting an API key in the app. Keys live in one place, so there’s no per-app key rotation and no permissions to manage across your fleet.</p>
+
+<p><a href="http://www.workos.com/atlas?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026">Get access and find out more today</a>.</p>
+
+<div>
+<a  title="Permanent link to ‘WorkOS: Internal Apps, Protected From Day One’"  href="https://daringfireball.net/linked/2026/12/06/workos-internal-apps">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	<title>Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year</title>
+	<link rel="alternate" type="text/html" href="https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xsp" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/06/winners-of-the-2026-app-store-awards" />
+	<id>tag:daringfireball.net,2026:/linked//6.43801</id>
+	<published>2026-12-06T21:17:20Z</published>
+	<updated>2026-12-06T21:17:21Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Apple Newsroom:</p>
+
+<blockquote>
+  <p>The 2026 App Store Award winners reflect the breadth and quality
+of what’s offered on the App Store, showing the remarkable range
+of what developers are building across Apple platforms. <em>(Not
+Boring) Camera</em> helps iPhone users unlock their most creative
+techniques through colorful design and delightful effects. With
+Siri AI, it’s even easier to capture images, switch cameras, set
+timers, and more. <em>Mockup</em> empowers everyone to design the app or
+website of their dreams on iPad, and with expanded Siri
+integration, creating a new sketch or searching for a project is
+seamless. <em>Things 3</em> makes to-do lists more manageable on Mac with
+its elegant task manager, helping users stay organized. <em>Museas</em>
+on Apple Vision Pro whisks users to immersive spatial galleries,
+allowing them to experience the world’s greatest works of art from
+their own homes. <em>Bevel</em> excels on Apple Watch, translating health
+metrics into an actionable road map. <em>Letterboxd</em> turns the
+process of discovering great films into a shared passion by
+bringing the insights of millions of movie lovers to Apple TV.</p>
+</blockquote>
+
+<p>What a delightful list of winners. Things is far from new — <a href="https://culturedcode.com/things/support/articles/1100684/">their Mac release notes</a> start with version 0.8a gaining compatibility with Mac OS X 10.5 Leopard. But Things remains fresh. It presents you with a “Things way” of organizing tasks but also very much follows the “Macintosh way”. It’s also an exemplar of cross-Apple-platform indie development. It doesn’t feel like a Mac app with an iPhone companion, or an iPhone app with a Mac companion. It feels like a great Mac app and great iOS app (with versions for VisionOS, iPadOS, and WatchOS too) that work naturally and seamlessly together.</p>
+
+<p>Letterboxd is a great pick for tvOS. It’s been reported that The New York Times <a href="https://deadline.com/2026/11/new-york-times-company-exclusive-talks-letterboxd-1237215118/">might soon buy Letterboxd for $300+ million</a>. If so, that success is well-deserved, and I suspect the Times will be a good long-term steward for the platform. The thing that makes Letterboxd great is that it’s <em>from</em> people who love movies, <em>for</em> people who love movies. That’s what Letterboxd was when it started, and it’s never once wavered from that. Where better to use it than on the platform where you watch movies?</p>
+
+<p>But my favorite pick on this list is Not Boring’s !Camera. I love this app, and <a href="https://daringfireball.net/2025/10/not_boring_camera_and_adobe_project_indigo">wrote about it at length last October</a>. I’ve shot close to 2,000 photos with !Camera. <a href="https://glass.photo/gruber/2g6TmoioQomJyqCeEtdETQ">Here’s one from just this weekend</a>. My only serious complaint about the app is that I’m never quite sure what to call it — “Not Boring Camera”, “!Camera”, “(Not Boring) Camera”?. But whatever you want to call it, it’s simultaneously very fun and quite serious as a camera. There should be more apps like <a href="https://www.notboring.software/">Not Boring’s suite</a> — original, fresh, distinctive, but very serious about what they actually do.</p>
+
+<div>
+<a  title="Permanent link to ‘Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year’"  href="https://daringfireball.net/linked/2026/12/06/winners-of-the-2026-app-store-awards">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
 	<title>OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement</title>
 	<link rel="alternate" type="text/html" href="https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xso" />
@@ -1883,97 +1953,6 @@ aggressive.</p>
 
     ]]></content>
   <title>★ A Week With the New Privacy Controls in MacOS 27.3 Beta 2</title></entry><entry>
-	<title>The U.S. — Utterly Predictably — Has Lost Measles Elimination Status Under Trump and RFK Jr.</title>
-	<link rel="alternate" type="text/html" href="https://www.wsj.com/health/measles-is-back-it-will-take-years-to-eliminate-it-again-9971736e?st=GKiu3E" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xri" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/21/us-measles-status" />
-	<id>tag:daringfireball.net,2026:/linked//6.43758</id>
-	<published>2026-11-21T18:28:22Z</published>
-	<updated>2026-11-21T18:28:45Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Sumathi Reddy, writing for The Wall Street Journal (gift link):</p>
-
-<blockquote>
-  <p>The U.S.’s loss of what is known as <a href="https://www.wsj.com/health/u-s-loses-measles-elimination-status-as-historic-resurgence-sickens-thousands-b95e8780?mod=article_inline">measles-elimination
-status</a> is a massive public-health defeat that begs a question:
-How long will it take to regain it?</p>
-
-<p>Based on other countries’ experience it could be up to five years,
-say doctors and epidemiologists. But that assumes the federal
-government is a robust and willing participant proactively working
-on measles vaccination.</p>
-
-<p>Without that, it could take even longer.</p>
-</blockquote>
-
-<p>Nilay Patel, in the headline of his endorsement of Kamala Harris two years ago: “<a href="https://www.theverge.com/24282022/kamala-harris-endorsement-presidential-election-2024">A Vote for Donald Trump Is a Vote for School Shootings and Measles</a>”.</p>
-
-<div>
-<a  title="Permanent link to ‘The U.S. — Utterly Predictably — Has Lost Measles Elimination Status Under Trump and RFK Jr.’"  href="https://daringfireball.net/linked/2026/11/21/us-measles-status">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>Apple Documents Extra Apple Intelligence Usage Limits Per iCloud+ Paid Tier</title>
-	<link rel="alternate" type="text/html" href="https://support.apple.com/en-us/127901" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xrh" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/21/apple-documents-extra-apple-intelligence-usage-limits-per-icloud-paid-tier" />
-	<id>tag:daringfireball.net,2026:/linked//6.43757</id>
-	<published>2026-11-21T18:02:51Z</published>
-	<updated>2026-11-21T18:02:51Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Apple Support:</p>
-
-<blockquote>
-  <p>Starting with the 2027 software releases, Siri AI and Apple
-Intelligence features are available for free for users with a
-supported device set to a supported language. Some features rely
-on powerful server models and have limits where increased access
-is available with eligible iCloud+ plans, starting with the 27.3
-release. These include, but aren’t limited to, features in these
-categories:</p>
-
-<ul>
-<li>Siri AI</li>
-<li>Images: Intelligent Photo Editing Tools including Clean Up,
-Extend, and Spatial Reframing, and Image Playground</li>
-<li>Workflows and automation: AFM Cloud and Cloud Pro models in
-Shortcuts</li>
-<li>Third-party apps using Apple Foundation Models in Private Cloud
-Compute</li>
-</ul>
-
-<p>[...]</p>
-
-<p>When you hit your daily usage limit for a particular feature
-category, you’ll be notified. Each device has its own daily usage
-limit per feature category. Once you reach a limit, you can wait
-until your daily usage limit resets on that device or immediately
-increase your limit by upgrading to an eligible iCloud+ plan.</p>
-</blockquote>
-
-<p>Here’s Apple’s table with the usage limits by tier:</p>
-
-<p><a href="https://daringfireball.net/misc/2026/11/apple-intelligence-siri-ai-daily-limits-table.png" class="noborder">
-  <img
-    width = 500
-    src = "https://daringfireball.net/misc/2026/11/apple-intelligence-siri-ai-daily-limits-table.png"
-  /></a></p>
-
-<div>
-<a  title="Permanent link to ‘Apple Documents Extra Apple Intelligence Usage Limits Per iCloud+ Paid Tier’"  href="https://daringfireball.net/linked/2026/11/21/apple-documents-extra-apple-intelligence-usage-limits-per-icloud-paid-tier">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
     
     <link rel="alternate" type="text/html" href="https://daringfireball.net/2026/11/mccormack_retires_from_apple" />
 	<link rel="shorturl" href="http://df4.us/xrf" />
