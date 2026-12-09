@@ -7,7 +7,152 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-08T01:23:24Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-09T00:05:57Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+	<title>More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’</title>
+	<link rel="alternate" type="text/html" href="https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xsx" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/08/snell-miller-macos-27-3-warnings" />
+	<id>tag:daringfireball.net,2026:/linked//6.43809</id>
+	<published>2026-12-08T22:48:49Z</published>
+	<updated>2026-12-09T00:05:57Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Jason Snell at Six Colors:</p>
+
+<blockquote>
+  <p>It feels like <a href="https://sixcolors.com/post/2024/08/apples-permissions-features-are-out-of-balance/">every time</a> Apple does <a href="https://sixcolors.com/offsite/2023/10/apple-is-destroying-the-mac-by-trying-to-make-it-safer/">something</a>
+related to <a href="https://sixcolors.com/post/2023/11/a-picture-is-worth-a-thousand-permissions-requests/">alerts</a> on the Mac — a noble calling! — it
+ends up rolling out something that goes too far, someone inside
+Apple yells about it, and it gets toned down into something that’s
+less atrocious. Foisting user-hostile UI on the very users you are
+trying to protect is not good.</p>
+</blockquote>
+
+<p>To my recollection, the HIG never said anything like “Don’t breed resentment”, but that’s because it didn’t seem like it needed to be written down.</p>
+
+<p><strong>See also:</strong> <a href="https://9to5mac.com/2026/12/08/macos-27-3-rc-makes-more-changes-to-the-new-privacy-live-activity/">Chance Miller, at 9to5Mac</a>:</p>
+
+<blockquote>
+  <p>This is a total mess. I was chatting with Gruber as he was working
+on this article, and it took both of us multiple tries to pin down
+exactly what the intended behavior is for the System &amp; App
+Protection Override settings.</p>
+
+<p>The other changes in macOS 27.3 are reasonable, including the
+updates to Full Disk Access. I don’t know why Apple is being so
+obstinate about this System &amp; App Protection Override change in
+particular.</p>
+</blockquote>
+
+<p>There were a couple of moments this morning, chatting with Miller, where I thought I was losing my mind. That’s really what pushed me to <a href="https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override">write the whole thing up</a> — to save others from the same.</p>
+
+<p>The oddest thing about the whole situation is that the unwanted ever-present Live Activity is <em>so</em> much more prominent on the new MacBook Pros with the Dynamic Island. Usually it’s the other way around — the newest devices get the best implementations of new user interface elements.</p>
+
+<div>
+<a  title="Permanent link to ‘More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’’"  href="https://daringfireball.net/linked/2026/12/08/snell-miller-macos-27-3-warnings">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+    
+    <link rel="alternate" type="text/html" href="https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override" />
+	<link rel="shorturl" href="http://df4.us/xsw" />
+	<id>tag:daringfireball.net,2026://1.43808</id>
+	<published>2026-12-08T19:02:12Z</published>
+	<updated>2026-12-08T22:41:44Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<summary type="text">If everything gets a warning, nothing gets a warning.</summary>
+	<content type="html" xml:base="https://daringfireball.net/" xml:lang="en"><![CDATA[
+<p>Two weeks ago I wrote, mostly approvingly, <a href="https://daringfireball.net/2026/11/a_week_with_the_new_privacy_controls_in_macos_273">about the new “System &amp; App Protection Override” privacy features</a> that had then debuted in beta 2 of MacOS 27.3 (Golden Gate). I still don’t have a problem with the new, more prominent, and slightly more onerous dialogs for granting apps exceptional privileges like Full Disk Access. Yes, the alert for granting this is <a href="https://www.macrumors.com/2026/11/16/macos-27-3-full-desk-access/">quite unusual-looking</a>, and it’s jarring to see thumbnails of images from your own Photos library. But these privileges are exceptional, so they deserve an exceptional interface. A big problem with the old UI for granting these permissions is that the permission-granting alerts looked so banal. This new UI is supposed to jar you into attention, not necessarily scare you off. I think it succeeds.</p>
+
+<p>I do sympathize with the plight of third-party developers who create apps that rely on these privileges. This new permission-granting regime is more difficult to document and illustrate, if only because it requires clicking additional buttons. The whole point of this is that Apple believes many Mac users have been granting full-system-access permissions to applications (primarily AI agents) without understanding the scope of the permissions they’re allowing. This new permissions structure solves that. But it comes at the expense of adding a bit of a burden to users who are granting these permissions to utilities with the full understanding of exactly what they’re allowing. That seems like an unavoidable trade-off. Power users (and the makers of utilities for power users) pay the price for guardrails added for the benefit of normal users.</p>
+
+<p>But the 27.3 OSes have reached RC (release candidate) status this week, and there’s one aspect of the new MacOS “System &amp; App Protection Override” design that I think goes overboard: when any app that’s been granted these privileges uses them, it appears in a Live Activity in the menu bar. On the new M5 MacBook Pro with PROLED XDR Display, Live Activities show up in the Dynamic Island, making them even more prominent. For me (on a review unit), that looks like this:</p>
+
+<p><a href="https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-dynamic-island.png" class="noborder">
+<img
+    width = 500
+    src = "https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-dynamic-island.png"
+    alt = "A Live Activity in the Dynamic Island on MacOS 27.3 (release candidate 1), with a blue icon showing an arrow mouse curser on a stack, and white indicator count of “10”.)"
+/></a></p>
+
+<p>Right smack dab in the middle of the menu bar. Nonstop. All the time. The only thing that changes is the number.</p>
+
+<p>If I click it (or, Christ, tap it), I get this menu:</p>
+
+<p><a href="https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-dynamic-island-open.png" class="noborder">
+<img
+    width = 500
+    src = "https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-dynamic-island-open.png"
+    alt = "An expanded Dynamic Island menu listing 10 apps."
+/></a></p>
+
+<p>In this expanded state, the menu is useful, if you’re curious about the apps that trigger the Live Activity. You can click them to expand disclosures that show which privileged features they’ve invoked, and when. But in its compact default state, these Live Activities are maddening. Because I run multiple utilities that require these privileges all the time, I see this Live Activity in the Dynamic Island <em>all the time</em>.</p>
+
+<p>On Mac displays without the Dynamic Island (which, at the moment, is every single Mac display other than the built-in PROLED XDR display on the new MacBook Pros), the Live Activity indicator is not as prominent, but it’s still unacceptably distracting for something that might be visible <em>all the time</em> for you, if you use certain utilities that require System &amp; App Protection Override privileges:</p>
+
+<p><a href="https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-menu-item-live-activity.png" class="noborder">
+<img
+    width = 500
+    src = "https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-menu-item-live-activity.png"
+    alt = "The “System &amp; App Protection Override” Live Activity in the MacOS 27.3 menu bar. It has a dark near-black outline, a blue icon, and currently displays a white count of “2”."
+/></a></p>
+
+<p>In the beta releases of MacOS 27.3, <a href="https://9to5mac.com/2026/12/01/how-to-hide-the-new-macos-27-3-menu-bar-indicator/">there were command-line workarounds</a> to disable this Live Activity feature. With this week’s RC release, however, <a href="https://x.com/itspdfu/status/2130084607853035919">Apple has put the kibosh on those workarounds</a> to disable it.</p>
+
+<p>All is not lost however. When this feature first appeared in 27.3 beta 2, the per-app settings in System Settings → Privacy &amp; Security → System &amp; App Protection Override looked like this:</p>
+
+<p><a href="https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-beta-2.png" class="noborder">
+<img
+    width = 475
+    src = "https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-beta-2.png"
+    alt = "The overrride settings for an app in 27.3 beta 2. There is no option for controlling Live Activities."
+/></a></p>
+
+<p>Now they look like this, with a new switch for “Live Activities”:</p>
+
+<p><a href="https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-rc-1.png" class="noborder">
+<img
+    width = 475
+    src = "https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-rc-1.png"
+    alt = "The overrride settings for an app in 27.3 beta 2. There now exists a switch for controlling Live Activities."
+/></a></p>
+
+<p>If you turn that off (which requires administrator authentication to toggle), that app will no longer trigger a Live Activity each time it uses its System &amp; App Protection Override privileges. However, there are a few catches:</p>
+
+<ul>
+<li><p>You need to turn off this Live Activity switch for <em>every single app</em> that you use regularly which you do not want to trigger the Live Activity. If you use any privileged app with this Live Activity option enabled, the Live Activity will appear, and the numeric count in the Live Activity will show all apps, regardless of the Live Activity setting for those apps. Let’s say you always use four apps that require these privileges, and you disable the Live Activity Switch for all of them. When they’re the only four apps using these privileges, there is no Live Activity shown. But if a fifth app — one that you might not use all the time — uses these privileges, the Live Activity reappears, and it will show a count of 5. When you open the Live Activity menu, it shows all five apps, and there’s no indication of which one — or ones, plural — still have their Live Activity switch enabled. If you’re not sure which app is triggering it, you will need to go through them one-by-one in System Settings. Fun.</p></li>
+<li><p>When all of the apps currently using these privileges have their Live Activity switch turned off, you get <a href="https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-menu-item-plain-whole-bar.png">this new menu item</a> in the menu bar. It cannot be hidden or removed from the menu bar. (Dedicated menu bar item management utilities — which themselves require System &amp; App Protection Override privileges, natch — cannot remove this new menu item either, seemingly.) This is a bit annoying, but I can live with it. Menu bar item minimalists might feel otherwise.</p></li>
+<li><p>The list of apps using these privileges includes apps that <em>recently</em> used them. So if you use an app that triggers this Live Activity, then quit the app, that app will still appear in the list for some time. I’m not quite sure how long, but I think it’s an hour. This is a feature not a bug, but it’s annoying. The idea is that if an app uses these privileges, but only briefly, you should still be alerted that something happened even if you didn’t notice the Live Activity while it was happening.</p></li>
+</ul>
+
+<p>Basically, you need to go through each app in System Settings → Privacy &amp; Security → System &amp; App Protection Override and disable the Live Activity switch for all of the apps in the list that you use regularly (if not constantly) and do not want to be alerted to. And then, if another app — one that maybe you <em>do</em> want to be alerted to — triggers the Live Activity, your Live Activity will show <em>all</em> of the apps that recently used these privileges, and it will be up to you to identify the unusual one from a perhaps-long list.</p>
+
+<p>It’s all a bit bonkers and quite confusing. Especially on the new MacBook Pros. The Dynamic Island is supposed to be <em>cool</em>. With this feature in MacOS 27.3, it instead feels like a curse — unless you figure out all of the aforementioned, non-obvious steps to prevent the Live Activity from appearing for utilities you rely on regularly. I didn’t want to spend my day writing this article, but after figuring out as much as I did, I felt obligated to. I can see why Apple didn’t want to wait for MacOS 28 next year to implement this new permissions regime, but maybe this whole thing should have been shelved for 27.4 early next year. Shipping it now in 27.3 feels a bit rushed.</p>
+
+<h2>Bonus Gripe: When Everything Gets a Warning, Nothing Gets a Warning</h2>
+
+<p>Here’s a screenshot of System Settings → Privacy &amp; Security → System &amp; App Protection Override on my system, right now:</p>
+
+<p><a href="https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-red-warnings.png" class="noborder">
+<img
+    width = 525
+    src = "https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-red-warnings.png"
+    alt = "Every single app in this list has the same warning underneath the app’s name, each prefixed by an icon with an exclamation mark in a red stop sign: “Control your entire Mac and all apps.”"
+/></a></p>
+
+<p>Every single app in the list — including the ones scrolled off the top or bottom — gets the exact same warning text under its name: “Control your entire Mac and all apps”. Every single one of those identical warnings is also prefixed by the exact same scary-looking red-stop-sign-with-exclamation-mark icon.</p>
+
+<p>A red warning icon should indicate a situation that requires your attention. At best, these icons should be yellow, indicating caution. But if every item in the list gets the exact same icon, it doesn’t matter what color or shape it is. It becomes meaningless if it’s applied to all items in the list. Another sign that this whole thing feels a bit half-baked in MacOS 27.3.</p>
+
+    ]]></content>
+  <title>★ MacOS 27.3’s Live Activity Indicator for ‘System &amp; App Protection Override’</title></entry><entry>
 	<title>Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change</title>
 	<link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xsv" />
@@ -1842,56 +1987,6 @@ according to another person in attendance.</p>
 
 	]]></content>
   </entry><entry>
-	<title>Semafor: ‘Hours Before Huang’s Reinstatement, Trump Called Nvidia’s Board to Argue for His Return’</title>
-	<link rel="alternate" type="text/html" href="https://www.semafor.com/article/11/23/2026/jensen-huang-reinstated-as-nvidia-ceo" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xro" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/23/semafor-trump-call-to-board" />
-	<id>tag:daringfireball.net,2026:/linked//6.43764</id>
-	<published>2026-11-23T16:00:29Z</published>
-	<updated>2026-11-23T16:04:35Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Rohan Goswami and Shelby Talcott, reporting for Semafor this morning:</p>
-
-<blockquote>
-  <p>US President Donald Trump had dialed into Nvidia’s board meeting
-to argue for Jensen Huang’s return, hours before the company
-reinstated the ousted CEO, according to people familiar with the
-matter. [...]</p>
-
-<p>“President Trump was totally involved and this is a great decision
-by the NVIDIA board. We have to protect our geniuses,” White House
-communications director Steven Cheung said.</p>
-</blockquote>
-
-<p>I remember when Republicans were the party that thought <a href="https://www.reaganfoundation.org/ronald-reagan/quotes/a-big-businessman-is-what-a-small-businessman-would-be">the government should stay out of business matters</a>. If you wouldn’t support (say) President Gavin Newsom or Jon Ossoff calling into a Sunday night emergency board meeting to put his thumb on the scale of a hiring decision, you can only support Trump doing it if you’re an avowed hypocrite. (Which, admittedly, is part of the admission requirements for MAGA.)</p>
-
-<blockquote>
-  <p>“The Board believes Jensen is the right person to lead Nvidia, and
-that his reinstatement is in the best interests of our
-stockholders, employees, partners and customers,” Harvey Jones,
-who was elevated at the time of Huang’s Nov. 12 ouster to board
-chairman, said in a statement.</p>
-</blockquote>
-
-<p>Harvey Jones, six days ago, <a href="https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-23-2026/card/-nvidia-s-about-face-in-quotes-b7LjOxp6dwQpVZ3D9BAu?mod=Searchresults&amp;pos=4&amp;page=1">on Nvidia’s earnings call</a>:</p>
-
-<blockquote>
-  <p>“The Nvidia board unanimously accepted his resignation and does
-not intend to reinstate Jensen as CEO.”</p>
-</blockquote>
-
-<p>Somebody help Harvey Jones find his pants.</p>
-
-<div>
-<a  title="Permanent link to ‘Semafor: ‘Hours Before Huang’s Reinstatement, Trump Called Nvidia’s Board to Argue for His Return’’"  href="https://daringfireball.net/linked/2026/11/23/semafor-trump-call-to-board">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
     
     <link rel="alternate" type="text/html" href="https://daringfireball.net/2026/11/a_week_with_the_new_privacy_controls_in_macos_273" />
 	<link rel="shorturl" href="http://df4.us/xrj" />
@@ -2248,119 +2343,4 @@ role is the same one it started with 25 years ago:</p>
 </div>
 
     ]]></content>
-  <title>★ Touch and Glow</title></entry><entry>
-    
-    <link rel="alternate" type="text/html" href="https://daringfireball.net/2026/10/macbook_pro_pricing_and_configurations_for_m6_m5_pro_and_m5_max" />
-	<link rel="shorturl" href="http://df4.us/xp2" />
-	<id>tag:daringfireball.net,2026://1.43670</id>
-	<published>2026-10-30T22:56:10Z</published>
-	<updated>2026-10-30T22:57:39Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<summary type="text">I find it useful to organize all of the configuration options into tables on a single page, and I figured it might be useful to share this now, before I finish writing my full thoughts on the redesigned hardware and displays for the PROLED XDR models.</summary>
-	<content type="html" xml:base="https://daringfireball.net/" xml:lang="en"><![CDATA[
-<p>Apple’s dynamic configuration UI in their online store doesn’t hide or disguise the pricing or configuration options, but it doesn’t present all of the options at a glance. I find it useful to organize all of the configuration options into tables on a single page, and I figured it might be useful to share this now, before I finish writing my full thoughts on the redesigned hardware and displays for the PROLED XDR models.</p>
-
-<p>Notes:</p>
-
-<ul>
-<li><p>The old-style (mini-LED, no touchscreens, heavier) M5 Pro and M5 Max MacBook Pros <a href="https://www.apple.com/newsroom/2026/03/apple-introduces-macbook-pro-with-all-new-m5-pro-and-m5-max/">were announced</a> and began shipping in March 2026, alongside the new Studio Display and Studio Display XDR, the MacBook Neo, and M5 MacBook Airs.</p></li>
-<li><p>The new but old-style plain 14-inch M6 MacBook Pro <a href="https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/">was announced in October 2026</a> and is set to begin shipping in early November.</p></li>
-<li><p>The all-new PROLED XDR (touchscreens, lighter weight) M5 Pro and M5 Max MacBook Pros <a href="https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/">were announced in October 2026</a> and are set to begin shipping in early November.</p></li>
-<li><p>As in previous generations, there are no 16-inch models for the plain M6 or the chip-binned fewer-core M5 Pro configurations. The 16-inch MacBook Pro starts with the full 18-core CPU / 20-core GPU M5 Pro chip.</p></li>
-<li><p>16-inch models, when available, cost $300 more than the same-specced 14-inch configuration.</p></li>
-<li><p>Nano-texture displays are an option for all MacBook Pro models, and always cost $150.</p></li>
-<li><p>The new PROLED XDR models cost $400 more than the equivalent old-style ones. This $400 difference is true for both 14- and 16-inch models.</p></li>
-<li><p>The new 16 TB SSD upgrade is exclusively available for M5 Max models with the new PROLED XDR displays. It costs a smooth $7,000 more than the base 2 TB storage.</p></li>
-</ul>
-
-<h2>M6</h2>
-
-<pre><code>12-core CPU / 12-core GPU:
-    14-inch:        $2000
-    16-inch:          N/A
-
-    PROLED XDR:       N/A
-    Nano-texture:    +150
-
-    RAM:    16 GB      +0
-            24 GB    +200
-            32 GB    +400
-
-    SSD:    1 TB       +0
-            2 TB     +500
-            4 TB    +1500
-</code></pre>
-
-<h2>M5 Pro</h2>
-
-<pre><code>15-core CPU / 16-core GPU:
-    14-inch:        $2500
-    16-inch:          N/A
-
-    PROLED XDR:      +400
-    Nano-texture:    +150
-
-    RAM:    24 GB      +0
-            48 GB    +600
-
-    SSD:    1 TB       +0
-            2 TB     +500
-            4 TB    +1500
-
-
-18-core CPU / 20-core GPU:
-    14-inch:        $2700
-    16-inch:        $3000
-
-    PROLED XDR:      +400
-    Nano-texture:    +150
-
-    RAM:    24 GB      +0
-            48 GB    +600
-            64 GB   +1000
-
-    SSD:    1 TB       +0
-            2 TB     +500
-            4 TB    +1500
-</code></pre>
-
-<h2>M5 Max</h2>
-
-<pre><code>18-core CPU / 32-core GPU:
-    14-inch:        $4100
-    16-inch:        $4400
-
-    PROLED XDR:      +400
-    Nano-texture:    +150
-
-    RAM:    36 GB      +0
-
-    SSD:    2 TB       +0
-            4 TB    +1000
-            8 TB    +3000
-           16 TB    +7000  (PROLED XDR only)
-
-
-18-core CPU / 40-core GPU:
-    14-inch:        $4700
-    16-inch:        $5000
-
-    RAM:    48 GB      +0
-            64 GB    +400
-           128 GB   +2000
-
-    SSD:    2 TB       +0
-            4 TB    +1000
-            8 TB    +3000
-           16 TB    +7000  (PROLED XDR only)
-</code></pre>
-
-<p>To me, the most curious detail in these tables is that if you select the chip-binned M5 Max with only 32 GPU cores, the one and only RAM configuration is 36 GB. The “full” M5 Max with 40 GPU cores starts with 48 GB of RAM in the base configuration.</p>
-
-<p>For size, weight, battery life, and display brightness differences, <a href="https://www.apple.com/macbook-pro/liquid-retina-xdr-display/compare/?modelList=MacBook-Pro-14-M6,MacBook-Pro-14-M5-Max,MacBook-Pro-proled-xdr-m5max-14">consult Apple’s ever-excellent Compare tool</a>, preconfigured with that link to show the 14-inch models with M6, M5 Max (mini-LED), and M5 Max with PROLED XDR. (<a href="https://daringfireball.net/misc/2026/10/macbook-pro-compare-nov-2026-m6-m5max_led-m5max_proled.pdf">PDF archive</a> of that Compare page, archived today for posterity.)</p>
-
-    ]]></content>
-  <title>★ MacBook Pro Pricing and Configurations for M6, M5 Pro, and M5 Max</title></entry></feed><!-- THE END -->
+  <title>★ Touch and Glow</title></entry></feed><!-- THE END -->
