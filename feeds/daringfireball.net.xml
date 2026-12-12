@@ -7,7 +7,68 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-11T02:19:20Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-11T20:29:46Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+	<title>‘Rebuild What, Exactly?’</title>
+	<link rel="alternate" type="text/html" href="https://samhenri.gold/blog/20261209-rebuild-what-exactly/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xt8" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/11/rebuilt-what-exactly" />
+	<id>tag:daringfireball.net,2026:/linked//6.43820</id>
+	<published>2026-12-11T20:29:45Z</published>
+	<updated>2026-12-11T20:29:46Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Sam Henri Gold, expanding on <a href="https://x.com/samhenrigold/status/2130110642027913550">his brilliant tweet</a> that <a href="https://daringfireball.net/2026/12/britches_resizing">I quoted</a> this week, this time with, <a href="https://x.com/samhenrigold/status/2130822376455631317">as he says</a>, “an honest engagement with the source material”:</p>
+
+<blockquote>
+  <p>If you work on any of this stuff for a living, being told to
+fundamentally rearchitect iOS is about as actionable as being told
+to fundamentally rearchitect a hospital. I’m going to need to know
+whether you take issue with the plumbing or the practice of
+medicine.</p>
+
+<p>Gurman spends quite a bit of the article lamenting the persistence
+of the app grid, so I have to assume at least some of this is
+about SpringBoard. He invokes George W. Bush’s presidency and
+LeBron James’ early career to convey how old this interaction
+model is. Man, oh man do I have some troubling news about how old
+the text insertion cursor is.</p>
+</blockquote>
+
+<p>The whole essay is splendid; I endorse it wholeheartedly. I love this bit in particular:</p>
+
+<blockquote>
+  <p>A lot of my job is like this, too. I can spend an inordinate
+amount of time moving something around by a few pixels or tweaking
+a particle emitter’s lifetime by one second increments. If you
+asked me how far I wanted to move it before I’d started moving it,
+I wouldn’t know what to tell you. That’s why I’m moving it. With
+my hand.</p>
+
+<p>Consider the amount of information you get out of dragging the
+warmth slider in Photos all the way to the right and then slowly
+bringing it back. I can do that in about two seconds. Now imagine
+having to sit there dictating successive amendments to the white
+balance of a photograph. A little warmer. No, less than that.
+Somewhere between the second and third ones. You’d start to lose
+your goddamn mind.</p>
+
+<p>I want an extraordinarily capable agent on my phone. I also want a
+warmth slider. In the course of using my phone on any given
+afternoon, I suspect I’ll avail myself of both.</p>
+
+<p>And I can’t fathom why the two modes of computing need to be
+mutually exclusive.</p>
+</blockquote>
+
+<div>
+<a  title="Permanent link to ‘‘Rebuild What, Exactly?’’"  href="https://daringfireball.net/linked/2026/12/11/rebuilt-what-exactly">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
 	<title>‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’</title>
 	<link rel="alternate" type="text/html" href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xt7" />
@@ -168,7 +229,7 @@ when the trains were whizzing by.</p>
 	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/10/nasas-climate-spiral-visualization" />
 	<id>tag:daringfireball.net,2026:/linked//6.43815</id>
 	<published>2026-12-10T18:54:09Z</published>
-	<updated>2026-12-10T21:10:21Z</updated>
+	<updated>2026-12-11T14:33:07Z</updated>
 	<author>
 		<name>John Gruber</name>
 		<uri>http://daringfireball.net/</uri>
@@ -176,7 +237,7 @@ when the trains were whizzing by.</p>
 	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
 <p>I love to find things to post that follow up on a previous item, sometimes in a tangential way. This week I linked to a Dr. Drang post <a href="https://daringfireball.net/linked/2026/12/07/down-the-drain">about a clever “spiral graph” data visualization</a>, <a href="https://daringfireball.net/linked/2026/12/09/first-images-nancy-grace-roman-space-telescope">new imagery from NASA</a>, and former Apple executive <a href="https://daringfireball.net/linked/2026/12/07/jackson-and-powell-jobs">Lisa Jackson taking the helm at Waverly Street Foundation</a>, Laurene Powell Jobs’s multi-billion-dollar initiative to combat climate change.</p>
 
-<p>Well, here a link that follows up on all three of those seemingly disparate items: <a href="https://svs.gsfc.nasa.gov/5190/">a NASA “spiral” visualization of average temperatures since 1880</a>. It’s bad news but a splendid visualization.</p>
+<p>Well, here’s a link that follows up on all three of those seemingly disparate items: <a href="https://svs.gsfc.nasa.gov/5190/">a NASA “spiral” visualization of average temperatures since 1880</a>. It’s bad news but a splendid visualization.</p>
 
 <p><a href="https://sfba.social/@paulmison/117753313088165747">Via Paul Mison on Mastodon</a>, who also pointed to <a href="https://www.climate-lab-book.ac.uk/spirals/">this entire collection of “climate spirals”</a>.</p>
 
@@ -2064,42 +2125,6 @@ to the company’s value.</p>
 
 <div>
 <a  title="Permanent link to ‘Trump Made Up to $15M on Nvidia Stock After Huang’s Return’"  href="https://daringfireball.net/linked/2026/11/24/trump-nvidia-stock">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>Nvidia and Trump’s State Capitalism</title>
-	<link rel="alternate" type="text/html" href="https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xrz" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/24/nvidia-and-trumps-state-capitalism" />
-	<id>tag:daringfireball.net,2026:/linked//6.43775</id>
-	<published>2026-11-24T22:15:54Z</published>
-	<updated>2026-11-24T22:17:12Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>The Wall Street Journal Editorial Board:</p>
-
-<blockquote>
-  <p>That doesn’t eliminate the heavy cost that Mr. Trump’s
-intervention will exact on the rule of law and national security.
-Mr. Trump is signaling that export controls are notional, and
-national security is subordinate to his political wishes. Recall
-how in 2025 he refused to follow a law passed by bipartisan
-majorities of Congress that banned TikTok based on
-national-security concerns.</p>
-
-<p>We’re beginning to understand why Mr. Trump so admires Xi Jinping.
-He likes the way China’s Communist Party boss can give orders to
-private companies and ignore the law when it suits his purposes.</p>
-</blockquote>
-
-<p>I seldom agree with the WSJ Editorial Board, but on this one I’ll co-sign every word.</p>
-
-<div>
-<a  title="Permanent link to ‘Nvidia and Trump’s State Capitalism’"  href="https://daringfireball.net/linked/2026/11/24/nvidia-and-trumps-state-capitalism">&nbsp;★&nbsp;</a>
 </div>
 
 	]]></content>
