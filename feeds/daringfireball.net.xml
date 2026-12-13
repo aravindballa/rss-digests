@@ -7,14 +7,42 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-12T19:19:23Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-12T23:42:32Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+	<title>Copilot Money</title>
+	<link rel="alternate" type="text/html" href="https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xtb" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/12/copilot-money" />
+	<id>tag:daringfireball.net,2026:/linked//6.43823</id>
+	<published>2026-12-12T23:39:16Z</published>
+	<updated>2026-12-12T23:42:32Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>My thanks to Copilot Money for sponsoring this week at DF. Copilot Money brings your spending, budgets, investments, and net worth together on iPhone, iPad, Mac, and the web. Now it has a Money Assistant, live first on iPhone.</p>
+
+<p>It’s a proactive AI agent that tidies up your transactions, notices when your spending shifts, and lines up suggestions for you to approve. Have a bigger question, like whether you’re on track to retire? Just ask. Your financial data stays yours, and isn’t sold or used to train outside AI models.</p>
+
+<p>Using Claude or ChatGPT? The Copilot Connector brings your data there as well.</p>
+
+<p>Copilot first <a href="https://daringfireball.net/feeds/sponsors/2021/10/copilot">sponsored</a> DF <a href="https://daringfireball.net/linked/2021/10/10/copilot">back in 2021</a>, and I’ve remained a happy (paying!) customer ever since. It’s a great personal finance app that is focused on <em>you</em>, the user, and they continue to do a great job presenting your financial data in well-designed ways with great native apps. They’re adding AI features in the same careful, thoughtful, private way they’ve done everything else.</p>
+
+<p>Copilot Money is offering a special deal for DF readers: get two months free with code <strong>DARING</strong>.</p>
+
+<div>
+<a  title="Permanent link to ‘Copilot Money’"  href="https://daringfireball.net/linked/2026/12/12/copilot-money">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
 	<title>SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings</title>
 	<link rel="alternate" type="text/html" href="https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xta" />
 	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/12/soundsource-6-3-macos-27-permission-warnings" />
 	<id>tag:daringfireball.net,2026:/linked//6.43822</id>
 	<published>2026-12-12T19:18:41Z</published>
-	<updated>2026-12-12T19:19:23Z</updated>
+	<updated>2026-12-12T23:24:34Z</updated>
 	<author>
 		<name>John Gruber</name>
 		<uri>http://daringfireball.net/</uri>
@@ -45,7 +73,9 @@ few short weeks to adapt our apps. It also would have given Apple
 more time to polish things.</p>
 </blockquote>
 
-<p>Rogue Amoeba came up with several clever changes and adaptations to make this easier for their users when MacOS 27.3 ships next week. But it was obviously a <em>lot</em> of work for Rogue Amoeba to accomplish in a very short amount of time — effectively just one month from 27.3 beta 2 until 27.3 ships next week. I can see Apple’s argument that this is too important to wait for MacOS 28 (which won’t ship until next September), but I can’t see how it’s so urgent that it needed to ship in 27.3, after just one month of testing. It feels more appropriate for, say, 27.4 — which, based on Apple’s OS update cadence in recent years, will <a href="https://www.macrumors.com/2026/03/24/macos-tahoe-26-4-now-available/">probably</a> <a href="https://www.macrumors.com/2025/03/31/apple-releases-macos-sequoia-15-4/">ship</a> at the end of March. That would have made a big difference for third-party Mac developers who need to adapt their utilities — and documentation — to these changes, and would have given Apple more time to fine-tune the UI in MacOS 27 itself. (Some of the language in the UI needs a thorough copy-editing pass for clarity.)</p>
+<p>Rogue Amoeba came up with several clever changes and adaptations to make this easier for their users when MacOS 27.3 ships next week. But it was obviously a <em>lot</em> of work for Rogue Amoeba to accomplish in a very short amount of time — effectively just one month from 27.3 beta 2 until 27.3 ships next week. I can see Apple’s argument that this is too important to wait for MacOS 28 (which won’t ship until next September), but I can’t see how it’s so urgent that it needed to ship in 27.3, after just one month of testing.</p>
+
+<p>As I suggested earlier in the week when I <a href="https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override">explained the confusing menu bar Live Activity indicator</a> for these apps that make use of these permissions, this all feels more appropriate for, say, 27.4 — which, based on Apple’s OS update cadence in recent years, will <a href="https://www.macrumors.com/2026/03/24/macos-tahoe-26-4-now-available/">probably</a> <a href="https://www.macrumors.com/2025/03/31/apple-releases-macos-sequoia-15-4/">ship</a> at the end of March. That would have made a big difference for third-party Mac developers who need to adapt their utilities — and documentation — to these changes, and would have given Apple more time to fine-tune the UI in MacOS 27 itself. (Some of the language in the UI needs a thorough copy-editing pass for clarity.)</p>
 
 <div>
 <a  title="Permanent link to ‘SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings’"  href="https://daringfireball.net/linked/2026/12/12/soundsource-6-3-macos-27-permission-warnings">&nbsp;★&nbsp;</a>
@@ -2080,44 +2110,6 @@ narrating, but I personally liked the interactive version more.</p>
 
 <div>
 <a  title="Permanent link to ‘‘The Life of a Composer’’"  href="https://daringfireball.net/linked/2026/11/25/the-life-of-a-composer">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>20 Percent He Has Other Problems, Which This Margin Is Too Narrow to Contain</title>
-	<link rel="alternate" type="text/html" href="https://www.wsj.com/politics/policy/trump-says-he-protects-brilliant-ceos-like-elon-musk-and-jensen-huang-b977cfda?st=7ctVgP" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xs2" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/25/trump-musk-protected" />
-	<id>tag:daringfireball.net,2026:/linked//6.43778</id>
-	<published>2026-11-25T16:22:27Z</published>
-	<updated>2026-11-26T00:13:05Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Damian Paletta, writing for The Wall Street Journal (gift link):</p>
-
-<blockquote>
-  <p>Trump disclosed in a <a href="https://www.youtube.com/live/-KzsKuC1AUs">Monday CNBC interview</a> that he had
-“protected” Elon Musk in his first term, though he didn’t
-detail how.</p>
-
-<p>“I protected Elon in my first term, very big. Elon was protected.
-I talk about it, and I’m proud of Elon. I love Elon. I think he’s
-great. You know, 80% super genius, 20% he has other problems, but I
-tell him that. But Elon I protected. You wouldn’t have an Elon if
-it wasn’t for me, and with that certain incident that took place,
-which was, you know, a tough incident.”</p>
-
-<p>Trump didn’t go into more detail, but he did say “we have to
-protect our brilliant people because we don’t have enough.”</p>
-</blockquote>
-
-<p>As Trump <a href="https://daringfireball.net/search/dementia+trump">spirals into dementia</a> and he loses whatever modicum of inhibition he started with, we’ll hear more and more nuggets like this. Is there really even a secret Musk scandal here? Probably not — this is probably just Trump being Trump, summoning his <a href="https://daringfireball.net/linked/2016/05/13/trump-john-miller">inner “John Barron” hype man</a>. But it sure is a crazy thing to just drop on CNBC about one of your own major political allies.</p>
-
-<div>
-<a  title="Permanent link to ‘20 Percent He Has Other Problems, Which This Margin Is Too Narrow to Contain’"  href="https://daringfireball.net/linked/2026/11/25/trump-musk-protected">&nbsp;★&nbsp;</a>
 </div>
 
 	]]></content>
