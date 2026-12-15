@@ -7,7 +7,259 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-13T18:24:58Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-15T01:19:02Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+	
+	<link rel="alternate" type="text/html" href="https://www.agentauth.com/?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026" />
+	<link rel="shorturl" href="http://df4.us/xth" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/feeds/sponsors/2026/12/workos_give_ai_agents_their_ow" />
+	<id>tag:daringfireball.net,2026:/feeds/sponsors//11.43829</id>
+	<author><name>Daring Fireball Department of Commerce</name></author>
+	<published>2026-12-15T01:14:14Z</published>
+	<updated>2026-12-15T01:14:15Z</updated>
+	<content type="html" xml:base="https://daringfireball.net/feeds/sponsors/" xml:lang="en"><![CDATA[
+<p>The web has a new kind of user: AI agents. Is your auth ready? That’s what WorkOS solved with <a href="https://www.agentauth.com/?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026">Agent Auth</a>: a front door for agents, handling every way they connect to your app.</p>
+
+<p>Each agent gets its own identity, tied to the user it acts for, with scoped tokens, logging and revocation. Admins can monitor and control agent access, and untrusted agents can be blocked before they reach a consent screen. You decide which agents get in and what they can do.</p>
+
+<p><a href="https://www.agentauth.com/?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026">Request access →</a></p>
+
+<div>
+<a  title="Permanent link to ‘WorkOS: Give AI Agents Their Own Identity’"  href="https://daringfireball.net/feeds/sponsors/2026/12/workos_give_ai_agents_their_ow">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+	<title>[Sponsor] WorkOS: Give AI Agents Their Own Identity</title></entry><entry>
+	<title>By the Way, Those Siri AI By-the-Way’s Suck</title>
+	<link rel="alternate" type="text/html" href="https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xtg" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/14/by-the-way" />
+	<id>tag:daringfireball.net,2026:/linked//6.43828</id>
+	<published>2026-12-15T01:05:24Z</published>
+	<updated>2026-12-15T01:19:02Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>A follow-up thought from <a href="https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates">the previous item</a>. After using Siri AI daily ever since WWDC in June, I’m really rather happy overall, at least with using it for simple queries. Like for simple definitive facts, or, for getting a brief synopsis of an answer. But man, I am so fucking sick of its “By the way …” disclaimers, like the one I quoted in my last post. Siri adds one of those boilerplate caveats to about half of my chats. There’s such a loser energy to them. Here’s an entire chat I had Saturday:</p>
+
+<blockquote>
+  <p><strong>Me:</strong> How tall is Caitlin Clark?</p>
+
+<p><strong>Siri:</strong> <em>Caitlin Clark is listed at 6 feet tall.</em></p>
+
+<p><em>By the way, I’m an assistant powered by AI and may make mistakes.
+Always verify important details.</em></p>
+</blockquote>
+
+<p>Underneath that were source links to Clark’s <a href="https://en.wikipedia.org/wiki/Caitlin_Clark">Wikipedia</a> and <a href="https://www.wnba.com/player/1642286/caitlin-clark/bio">WNBA.com stats</a> pages, both of which confirm that Siri got it exactly right: 6′0″. I love that Siri provides source links, and those two sources strike me as ideal. So why the disclaimer? The first part of Siri’s answer would have been a perfect complete answer:<sup>*</sup> “Caitlin Clark is listed at 6 feet tall.”</p>
+
+<p>I agree that AI can make mistakes. I agree its answers shouldn’t be trusted blindly. That’s the point of including source links. But these way-too-frequent “<em>I’m just a silly AI</em>” disclaimers are just annoying. I’m not even saying Siri AI should never include such a disclaimer. But they should be occasional, and for subjects that demand caution. Like if you ask Siri whether you should quit your job, or get bangs. The way Siri throws these disclaimers out on a daily basis, for mundane queries, just makes them annoying.</p>
+
+<p>It’s like I wrote last week about every single app <a href="https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override">getting a red stop-sign “!” badge</a> in MacOS 27.3’s new System &amp; App Protection Override settings: If everything gets a warning, nothing gets a warning.</p>
+
+<p><small>* That’s actually a better answer, in my opinion, than just “Caitlin Clark is 6 feet tall”, because Siri doesn’t know how tall she really is — Siri just knows what she’s listed at. And I know from my own basketball playing days that sometimes players get an extra inch or two, <em>especially</em> when they’re just under 6′0″. <a href="https://www.basketball-reference.com/players/i/iversal01.html">Allen Iverson was listed at 6′0″</a> but the only way that’s true is if he was measured while wearing boots. (Speaking of AI.)</small></p>
+
+<div>
+<a  title="Permanent link to ‘By the Way, Those Siri AI By-the-Way’s Suck’"  href="https://daringfireball.net/linked/2026/12/14/by-the-way">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	<title>Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’</title>
+	<link rel="alternate" type="text/html" href="https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xtf" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates" />
+	<id>tag:daringfireball.net,2026:/linked//6.43827</id>
+	<published>2026-12-14T21:22:58Z</published>
+	<updated>2026-12-14T23:17:22Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Apple Newsroom:</p>
+
+<blockquote>
+  <p>The more conversational, capable, and personal Siri AI can help
+with complex tasks and queries across Apple apps, including
+Calendar, Messages, Mail, Safari, Photos, Notes, Maps, Weather,
+Health, and more. Users can ask Siri to organize photos from a
+recent trip or stay on top of their inbox. For example, users can
+say, “Hey Siri, organize all my photos from Mexico into a new
+album titled Girls Trip,” or “Siri, move all of the emails from my
+son’s school from the past two weeks into the Family folder.”</p>
+</blockquote>
+
+<p>I’ve been saying for a long time that the biggest problem Apple has with Siri is that it’s been around for so long in far less capable form that users just don’t expect to be able to do things like this. I pay attention to this professionally and I have to say it never occurred to me to try getting Siri to organize a batch of photos into an album. But, on the other hand, photos from a trip are usually chronologically contiguous, so selecting them manually and dragging them to a new album — the old fashioned way — doesn’t strike me as more of a chore than asking Siri to do it. So I’m not sure how compelling these hypothetical examples are.</p>
+
+<blockquote>
+  <p>Users can more easily access and understand certain health
+insights, like their average sleep score or step count, just by
+asking Siri. To protect the privacy of users, Apple Intelligence
+and Siri AI use on-device processing and Private Cloud Compute.
+With these forms of processing for recognized Health app queries,
+users’ personal data is not stored or made accessible to anyone,
+not even Apple.</p>
+</blockquote>
+
+<p>It never occurred to me to try this. In my <a href="https://daringfireball.net/linked/2026/12/14/apple-273-os-updates">previous post today</a>, I wrote about Health’s sleep scores. I wanted to cite a typical hypothetical sleep score, so I figured I’d use my own average. On an iPhone Duo running 27.3 (last week’s RC, not today’s official release), here’s how that went, typing in the Siri app:</p>
+
+<blockquote>
+  <p><strong>Me:</strong> What’s my average sleep score?</p>
+
+<p>[At this point, the Siri app asked for access to my Health data. I
+granted it.]</p>
+
+<p><strong>Siri:</strong> <em>I couldn’t find any sleep score data in your health
+records.</em></p>
+
+<p><em>By the way, I’m an assistant powered by Al and may make mistakes.
+Always verify important details.</em></p>
+
+<p><strong>Me:</strong> Look again.</p>
+
+<p><strong>Siri:</strong> <em>Your average sleep score is 85.5.</em></p>
+
+<p><em>Across 213 nights recorded this year, your sleep duration
+averaged 7.55 hours asleep and 7.89 hours in bed.</em></p>
+</blockquote>
+
+<p>I’m guessing that the first answer failed because it needed to prompt for permission to access Health data. But the prompt — and my granting of permission — happened before that “I couldn’t find any sleep score data” answer. And all I did to make it work was type “Look again”.</p>
+
+<div>
+<a  title="Permanent link to ‘Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’’"  href="https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	<title>Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch</title>
+	<link rel="alternate" type="text/html" href="https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xte" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/14/apple-273-os-updates" />
+	<id>tag:daringfireball.net,2026:/linked//6.43826</id>
+	<published>2026-12-14T20:05:45Z</published>
+	<updated>2026-12-14T20:43:36Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Jason Snell, Six Colors:</p>
+
+<blockquote>
+  <p>Apple has released version 27.3 updates for its operating systems,
+which have been in beta testing for more than a month and feature
+numerous upgrades for the iPhone Duo, as well as a brand-new
+version of the Health app.</p>
+
+<p>What Apple isn’t doing is releasing its Siri Recap and Live Rewind
+features. These two “audio intelligence” features treat 2026
+model-year Apple Watches as always-on microphones. In Live Rewind,
+a double-click of the Digital Crown will generate an instant
+transcript of what’s been said in the last 10 seconds. Siri Recap
+is a much more long-term feature where, if you turn it on, your
+Apple Watch will capture the conversations around you and generate
+summaries in the Siri app on your iPhone.</p>
+
+<p>Apple says it is withholding these (controversial!) features due
+to feedback from users and “the community.” We’ll have to see
+whether they ever ship in the form in which they were introduced
+in September, which received immediate criticism.</p>
+</blockquote>
+
+<p>Punting on these two Series 12 / Ultra 4 Apple Watch features feels like the right decision. Whether they just need fine-tuning and will ship in 27.4 (in March, probably), or a larger rethink and might be postponed until even later, I don’t know. But they don’t feel ready — even just socially, if not technically — right now.</p>
+
+<p>Snell has a good rundown of all the other top-line 27.3 features and changes across Apple’s platforms, including several specific to the iPhone Duo (face unlock with front camera being the big one), and the all-new Health app. About Health, Snell writes:</p>
+
+<blockquote>
+  <p>That said, I can’t get on board with Apple’s joining the “health
+age” fad among fitness apps. While Apple insists that the health
+age stat is based on real data, when I look closely at what it’s
+doing, it feels like a lot of phony-baloney nonsense that Apple
+has cooked up because it’s a lot easier to get someone’s attention
+by telling them a number ahead or behind their chronological age
+than it is to provide a more neutral metric.</p>
+
+<p>To me, this is an almost tabloid-like approach to health. [...]
+When you’re 45, you’re 45 — you’re either in better shape for 45,
+or worse shape for 45, but no amount of jogging is going to make
+you 40. And yet Apple has chosen to describe Health Age as showing
+you “if your daily choices are making your body older or younger
+than your actual age.” I hope Apple revisits the misguided metric
+and grounds it in something closer to reality.</p>
+</blockquote>
+
+<p>This feels like bullshit to me too. Apple Health pegs my “health age” younger than my actual age by 1.6 years, so I guess I feel better about the whole thing than if it went the other way, but the 1.6 number is very specific for something that, while rooted in data, is obviously subjective.</p>
+
+<p>I think it hurts the Apple Health brand to “measure” subjective numbers. Most of the numbers in Health are objective measurements. My pulse, my weight, the hours I slept. If it’s a number it should be rooted in objective measurement. If it’s a subjective assessment, I don’t think it should get a number. Health age could just be “younger”, “typical”, or “older”. And, actually, “better”, “typical”, or “worse” would be better, because, as Snell points out, you cannot get younger or older. Your age is your age.</p>
+
+<p>Likewise, I think Health’s sleep “scores” should only tell you the descriptions, not assign numeric values. It feels non-bullshitty to say my Apple Watch thinks my sleep quality was “high” last night. It feels bullshitty to say it was “85/100”. “8h 1m” is a measurement. “85” is not, but it looks like one.</p>
+
+<div>
+<a  title="Permanent link to ‘Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch’"  href="https://daringfireball.net/linked/2026/12/14/apple-273-os-updates">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	<title>TinyHand</title>
+	<link rel="alternate" type="text/html" href="https://tinyhand.app/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xtd" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/14/tinyhand" />
+	<id>tag:daringfireball.net,2026:/linked//6.43825</id>
+	<published>2026-12-14T18:08:34Z</published>
+	<updated>2026-12-14T18:08:35Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>“A tiny hand pointer for your Mac” — on a stick. Simultaneously fun, silly, and useful. Free and open source from developer Kamran Ahmed. (<a href="https://lexontech.org/tinyhand-a-tiny-hand-pointer-for-your-mac">Via Lex Friedman</a>.)</p>
+
+<div>
+<a  title="Permanent link to ‘TinyHand’"  href="https://daringfireball.net/linked/2026/12/14/tinyhand">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	<title>The Internet Archive: ‘Preserving 30 Years of Salon Journalism’</title>
+	<link rel="alternate" type="text/html" href="https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xtc" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/14/internet-archive-salon" />
+	<id>tag:daringfireball.net,2026:/linked//6.43824</id>
+	<published>2026-12-14T17:57:53Z</published>
+	<updated>2026-12-15T00:31:04Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Chris Freeland on the Internet Archive’s blog:</p>
+
+<blockquote>
+  <p>The Internet Archive’s Wayback Machine has been preserving Salon
+for nearly three decades — the online publication has been
+published over time at <a href="https://web.archive.org/web/19981101000000*/http://salon1999.com">salon1999.com</a>, <a href="https://web.archive.org/web/19980815000000*/http://salonmag.com">salonmag.com</a> and,
+since 1999, <a href="https://web.archive.org/web/19980815000000*/http://salon.com">salon.com</a>. Today, more than <em>250,000 Salon
+articles</em> can be discovered through the Wayback Machine,
+representing a record of digital journalism and the conversations
+that shaped our culture since the earliest days of the web.</p>
+
+<p>To make exploring this web archive easier, we’ve also launched an
+experimental <a href="https://wayback-labs.sf.archive.org/salon-explorer/">Salon Explorer,</a> a new interface for discovering
+Salon’s archived journalism. Browse more than 250,000 articles and
+explore the work of over 20,000 writers using filters that make it
+easier to find stories and discover writing you may have missed.</p>
+</blockquote>
+
+<p>You will recall that Salon unceremoniously shut down in early November. Their website still stands, but I doubt it will for long. It’s hard to express just how singular the Internet Archive is in regard to preserving both pages and entire websites that have gone belly-up.</p>
+
+<div>
+<a  title="Permanent link to ‘The Internet Archive: ‘Preserving 30 Years of Salon Journalism’’"  href="https://daringfireball.net/linked/2026/12/14/internet-archive-salon">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
 	<title>Copilot Money</title>
 	<link rel="alternate" type="text/html" href="https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xtb" />
@@ -1564,27 +1816,6 @@ upgrade for Apple ecosystem fans.</p>
 
 	]]></content>
   </entry><entry>
-	
-	<link rel="alternate" type="text/html" href="http://www.workos.com/atlas?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026" />
-	<link rel="shorturl" href="http://df4.us/xsd" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/feeds/sponsors/2026/11/workos_internal_apps_protected" />
-	<id>tag:daringfireball.net,2026:/feeds/sponsors//11.43789</id>
-	<author><name>Daring Fireball Department of Commerce</name></author>
-	<published>2026-12-01T01:46:56Z</published>
-	<updated>2026-12-01T01:46:56Z</updated>
-	<content type="html" xml:base="https://daringfireball.net/feeds/sponsors/" xml:lang="en"><![CDATA[
-<p>Anyone can vibe-code an internal app now. But how is it protected? That’s what WorkOS solved with Atlas: company sign-in and access controls baked into every app from the first deploy, so you never rebuild auth app by app.</p>
-
-<p>It extends to every connection, API and integration. Admins approve which tools your apps can reach, and builders use them without putting an API key in the app. Keys live in one place, so there’s no per-app key rotation and no permissions to manage across your fleet.</p>
-
-<p><a href="http://www.workos.com/atlas?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026">Get access today →</a></p>
-
-<div>
-<a  title="Permanent link to ‘WorkOS: Internal Apps, Protected From Day One’"  href="https://daringfireball.net/feeds/sponsors/2026/11/workos_internal_apps_protected">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-	<title>[Sponsor] WorkOS: Internal Apps, Protected From Day One</title></entry><entry>
 	<title>A Closer Look at Claude’s Mac ‘Apps’</title>
 	<link rel="alternate" type="text/html" href="https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xsc" />
@@ -1749,58 +1980,6 @@ information.”</p>
 
 	]]></content>
   </entry><entry>
-	<title>Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed</title>
-	<link rel="alternate" type="text/html" href="https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&amp;leadSource=article-gifting" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xs8" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/27/nvidia-shanghai-alice-huang" />
-	<id>tag:daringfireball.net,2026:/linked//6.43784</id>
-	<published>2026-11-27T23:41:26Z</published>
-	<updated>2026-11-28T03:51:15Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Andy Lin, Mackenzie Hawkins, and Kari Soo Lindberg, reporting for Bloomberg:<sup>*</sup></p>
-
-<blockquote>
-  <p>A pair of Chinese firms installed Nvidia Corp.’s powerful
-Blackwell semiconductors in a Shanghai data center linked to Alice
-Huang, the woman at the heart of a controversy surrounding the US
-chipmaker.</p>
-
-<p>The gear installed at the Yangtze River Delta Project included a
-GB300 NVL72 rack, among Nvidia’s most powerful products, according
-to a serial number specified in documents submitted to Chinese
-regulators in November. Shanghai Shuoyao offered the hardware as
-collateral to obtain a 96 million yuan ($14 million) loan from
-Shanghai Innovation Bank, according to filings from the lender
-that were reviewed by Bloomberg News.</p>
-
-<p>A second firm, Shanghai Kezhan, controlled by a Tokyo-based
-parent, described a GB200 server — which also relies on Blackwell
-chips — at the facility. That description was provided in
-documents when it obtained a 90 million yuan loan in late 2025
-from a finance-leasing firm wholly owned by a local Shanghai
-government agency. [...]</p>
-
-<p>The submissions reveal for the first time that Nvidia’s Blackwell
-processors found their way into a Chinese data center that has
-ties to Alice Huang and Megaspeed. These processors were until
-recently Nvidia’s most powerful data center products, and they’ve
-always been illegal to ship to China without a US license.</p>
-</blockquote>
-
-<p>Maybe — just hear me out — the Nvidia board should have waited until its own “<a href="https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors">independent investigation</a>” had finished before they made any hasty decisions.</p>
-
-<p><small>* <a href="https://daringfireball.net/linked/2021/02/12/bloomberg-big-con">Let’s not forget</a>.</small></p>
-
-<div>
-<a  title="Permanent link to ‘Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed’"  href="https://daringfireball.net/linked/2026/11/27/nvidia-shanghai-alice-huang">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
     
     <link rel="alternate" type="text/html" href="https://daringfireball.net/2026/11/obvious_affordances_are_due_for_a_comeback" />
 	<link rel="shorturl" href="http://df4.us/xs7" />
@@ -1927,195 +2106,6 @@ us, when we look, how to feel.</p>
 
     ]]></content>
   <title>★ Obvious Affordances Are Due for a Comeback</title></entry><entry>
-	<title>Electrek Speculates on Trump’s Claim He ‘Protected’ Elon Musk After a ‘Very Tough Incident’ During His First Term</title>
-	<link rel="alternate" type="text/html" href="https://electrek.co/2026/11/24/trump-protected-elon-musk-first-term-tough-incident/" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xs6" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/25/electrek-trump-musk-protection" />
-	<id>tag:daringfireball.net,2026:/linked//6.43782</id>
-	<published>2026-11-26T00:16:54Z</published>
-	<updated>2026-11-26T00:17:16Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Fred Lambert, writing for Electrek:</p>
-
-<blockquote>
-  <p>On August 7, 2018, Musk tweeted that he was “considering taking
-Tesla private at $420. Funding secured.” It wasn’t. Saudi
-Arabia’s Public Investment Fund had shown interest, but no deal
-or price had been agreed, and the take-private plan was dead
-within three weeks.</p>
-
-<p>The SEC sued Musk for securities fraud on September 27, 2018. The
-agency didn’t only ask for a fine. It asked the court to bar Musk
-from serving as an officer or director of any public company. That
-would have meant no more Elon at Tesla, which lines up with “you
-wouldn’t have Elon if it wasn’t for me” better than anything else
-on this list.</p>
-
-<p>And then it went away fast. Two days later, the SEC announced a
-settlement: Musk stayed CEO, gave up the chairman title for three
-years, and he and Tesla each paid $20 million, $40 million in
-total. Tesla added two independent directors and agreed to have a
-lawyer pre-approve Musk’s material tweets, but the SEC never fully
-enforced it. Musk didn’t admit or deny anything.</p>
-
-<p>The SEC was run at the time by Jay Clayton, a Trump appointee.</p>
-</blockquote>
-
-<p>I’ll bet that’s <a href="https://daringfireball.net/linked/2026/11/25/trump-musk-protected">what Trump was referring to</a>. Like most of Trump’s corrupt acts, it happened right in the open.</p>
-
-<div>
-<a  title="Permanent link to ‘Electrek Speculates on Trump’s Claim He ‘Protected’ Elon Musk After a ‘Very Tough Incident’ During His First Term’"  href="https://daringfireball.net/linked/2026/11/25/electrek-trump-musk-protection">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>1Password’s Backend Systems Were Compromised, Revealing Only Customer Account Metadata</title>
-	<link rel="alternate" type="text/html" href="https://1password.com/blog/update-on-nov-2026-security-incident" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xs5" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/25/1password-hacked" />
-	<id>tag:daringfireball.net,2026:/linked//6.43781</id>
-	<published>2026-11-25T22:52:37Z</published>
-	<updated>2026-11-25T22:52:37Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>1Password:</p>
-
-<blockquote>
-  <ul>
-<li><p>An attacker gained access to some of our backend systems and
-copied a limited amount of customer account information from a
-subset of our customers, including the names and email addresses
-that customers use to sign into 1Password.</p></li>
-<li><p><em>Your vault data, the items in them, and the keys that protect
-them are safe and were not affected.</em> 1Password does not have
-access to your password or secret keys.</p></li>
-<li><p>We implemented containment measures, restored clean versions of
-the affected service, and have triggered a rotation of internal
-credentials.</p></li>
-<li><p>You do not need to update anything in your 1Password account.</p></li>
-<li><p>We recommend being cautious of phishing attempts in the form of
-unexpected emails about 1Password, such as invitations or
-account recovery requests that you did not initiate.</p></li>
-<li><p>1Password apps and services are working normally.</p></li>
-</ul>
-</blockquote>
-
-<p>It seems like they dealt with this perfectly. By design, the sensitive data customers store with 1Password <em>can’t</em> be accessed without the secret keys that only customers possess. This is why end-to-end encryption is essential.</p>
-
-<p><strong>See Also:</strong> <a href="https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU">Todoist was hacked yesterday</a>, and for a small segment of their users, <a href="https://www.reddit.com/r/todoist/comments/1y4nm78/security_incident_in_november_2026/">sensitive data <em>was</em> compromised</a>.</p>
-
-<div>
-<a  title="Permanent link to ‘1Password’s Backend Systems Were Compromised, Revealing Only Customer Account Metadata’"  href="https://daringfireball.net/linked/2026/11/25/1password-hacked">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>‘Trump Wanted Jensen Huang Back. Now, the President Is Alone in Washington’</title>
-	<link rel="alternate" type="text/html" href="https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xs4" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/25/trump-alone" />
-	<id>tag:daringfireball.net,2026:/linked//6.43780</id>
-	<published>2026-11-25T22:31:10Z</published>
-	<updated>2026-11-27T22:53:05Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>CNBC:</p>
-
-<blockquote>
-  <p>But Trump’s jubilation stands in stark contrast to the reaction
-from even his staunchest allies on Capitol Hill, who recoiled
-after the reinstatement and vowed to continue their investigations
-into Huang — whose relationship with a potential Chinese
-intelligence asset they fear may have jeopardized U.S. national
-security.</p>
-
-<p>“The risk remains that there could be information that a Chinese
-spy knows about a key individual in the supply chain, and that’s
-not worth the risk,” Sen. Kevin Cramer, R-N.D., said Tuesday on
-CNBC’s “Squawk Box.” “We might even have to put a babysitter on
-Jensen Huang for crying out loud ... just to make sure that he
-doesn’t do something that’s going to risk the United States.”</p>
-</blockquote>
-
-<p>What’s conspicuous isn’t merely that <em>some</em> congressional Republicans are denouncing Trump’s actions on behalf of Huang (whether on <a href="https://www.theatlantic.com/ideas/2026/11/trump-huang-national-security-risk/689547/">the specific national security issues</a> related to Nvidia and China, or <a href="https://daringfireball.net/linked/2026/11/24/nvidia-and-trumps-state-capitalism">the general abandonment</a> of the pre-Trump bedrock Republican principle of laissez-faire capitalism) — it’s that none, seemingly, are defending it. <a href="https://www.washingtonsun.com/congress/nvidia-jensen-huang-reinstatement-questioning">Here’s a report from The Washington Sun</a> (formerly NOTUS) on Monday quoting a host of Republicans expressing some degree of opposition to Trump’s actions.</p>
-
-<p><a href="https://talkingpointsmemo.com/edblog/day-two-isnt-looking-great-for-trump-or-nvidia/sharetoken/8799ef26-4251-47da-809c-f7bdfcc55e4d">Josh Marshall at TPM</a> (gift link):</p>
-
-<blockquote>
-  <p>Over the last 24 hours various Silicon Valley types have been
-thumping their chests over Jensen Huang’s return, lecturing
-Democrats about Huang’s irreplaceability and so forth. But the
-reality is that none of this has anything to do with Democrats.
-Trump’s move yesterday is <a href="https://x.com/davidshor/status/2125254888905224579">wildly unpopular</a>, and the tech
-oligarchs are probably the most unpopular powerful and
-non-imprisoned people in the country today. For anyone who has
-their eyes open, Trump is not only unpopular but rapidly losing
-power, even among fellow Republicans, in a way that would have
-been unimaginable even a few months ago when numerous Senate
-Republicans came out publicly yesterday attacking Trump’s effort
-to shield Huang in the ongoing chip-smuggling and spy
-investigation. They’re all clustering together as their power ebbs
-and isolation grows.</p>
-</blockquote>
-
-<p>The stock market <a href="https://www.techmeme.com/261125/p24#a261125p24">seems to have lost much of its enthusiasm</a> for this intervention as well.</p>
-
-<div>
-<a  title="Permanent link to ‘‘Trump Wanted Jensen Huang Back. Now, the President Is Alone in Washington’’"  href="https://daringfireball.net/linked/2026/11/25/trump-alone">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>‘The Life of a Composer’</title>
-	<link rel="alternate" type="text/html" href="https://composer.pablostanley.com/#1" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xs3" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/25/the-life-of-a-composer" />
-	<id>tag:daringfireball.net,2026:/linked//6.43779</id>
-	<published>2026-11-25T17:04:06Z</published>
-	<updated>2026-11-25T18:14:28Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p><a href="https://unsung.aresluna.org/ive-spent-years-on-it-years-on-a-box/">Via Marcin Wichary</a>, who writes:</p>
-
-<blockquote>
-  <p>Designer Pablo Stanley created <a href="https://composer.pablostanley.com/">a really fun interactive
-exploration</a> of what it takes to create a seemingly simple
-“composer” (industry’s jargon for a more sophisticated input field
-or things like it). [...]</p>
-
-<p>Also, I am burying the lede: it’s a really enjoyable and
-well-crafted experience — don’t miss the sound and <em>music!</em> — and this unique way of talking about interface details could be
-inspiring in and of itself.</p>
-
-<p>You can also watch the entire thing <a href="https://www.youtube.com/watch?v=8q0pwh98qmU">as a video</a> with Stanley
-narrating, but I personally liked the interactive version more.</p>
-</blockquote>
-
-<p>At first I enjoyed this a lot. I got maybe a quarter of the way through it before I thought it was too long — and then poked around and figured out that I wasn’t even halfway done with it yet. At first, yes, it brings to life just how many details a designer might have to think about. But after a bit it’s just interminable neuroticism.  I drew this conclusion before I looked up <a href="https://www.linkedin.com/in/pablostanley1/">where Stanley works</a>, which I would have won a bet on. I wound up skipping over half of it, which makes this a rare exception — I almost never link to anything on DF which I skipped through.</p>
-
-<p>At the point where I began wondering if this whole thing was a prank of some sort, all I could think was: this is why platforms need a HIG; why the HIG needs to be thorough, thoughtful, and good; and why designers ought to follow the platform’s HIG. It takes humility to defer to a standard platform reference, and humility is what is lacking in much of modern UI design in general, and Stanley’s interactive essay in particular.</p>
-
-<p>And is it really industry jargon to call these “composers”? It’s a text box. It needs some buttons. It ought to look good. Its functionality ought to be obvious. It shouldn’t be needlessly distracting. Get to work. Build that. Move on. If you call these “composers” you might be in a segment of the industry where the life of a <em>designer</em> is so abstract and proudly navel-gazing that you don’t just lose the forest for the trees, but you lose the trees for endless rumination about the texture of bark. Real designers stay focused on helping users get through a delightful forest.</p>
-
-<div>
-<a  title="Permanent link to ‘‘The Life of a Composer’’"  href="https://daringfireball.net/linked/2026/11/25/the-life-of-a-composer">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
     
     <link rel="alternate" type="text/html" href="https://daringfireball.net/2026/11/a_week_with_the_new_privacy_controls_in_macos_273" />
 	<link rel="shorturl" href="http://df4.us/xrj" />
