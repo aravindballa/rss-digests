@@ -7,7 +7,53 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-16T20:45:52Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-16T23:46:57Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+	<title>Allison Johnson on What It’s Like Using ChatGPT’s Skydive</title>
+	<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xtl" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/16/johnson-skydive" />
+	<id>tag:daringfireball.net,2026:/linked//6.43833</id>
+	<published>2026-12-16T23:46:41Z</published>
+	<updated>2026-12-16T23:46:57Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Allison Johnson, writing for The Verge:</p>
+
+<blockquote>
+  <p>What makes it so appealing is that it sits somewhere between a
+chatbot and pure voice commands. It doesn’t just listen to what
+you say and do exactly that, like Siri setting a timer. It can
+work with incomplete information, read between the lines, and look
+for different ways to complete a task if it hits a snag. But it’s
+not really there to brainstorm vacation plans with you — there
+are roughly three billion chatbots ready to do that already. It
+feels more like an assistant than the actual voice assistant I use
+on my phone. It can ask for clarification when it needs to via
+those on-screen speech bubbles, but it’s there to get things done
+for you, not to chitchat. [...]</p>
+
+<p>Skydive seems best suited to the kinds of problems that require
+help along the way to figure out, like my budget tracker. I can
+make a spreadsheet with rows and columns that will capture
+expenses without the help of AI. But I couldn’t fully visualize
+the thing I wanted at the end of it — just what I wanted to
+<em>know</em> from all those rows and columns. So I described the
+end-state I wanted, and Skydive clicked around on all of the right
+things to make it happen, without the tedious back-and-forth of a
+chatbot.</p>
+</blockquote>
+
+<p>I don’t want to try this thing on my own Mac, but I am very much curious what it’s like. I feel like that’s exactly what Johnson delivers in this fine piece.</p>
+
+<div>
+<a  title="Permanent link to ‘Allison Johnson on What It’s Like Using ChatGPT’s Skydive’"  href="https://daringfireball.net/linked/2026/12/16/johnson-skydive">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
 	<title>Apple + Micron, Sitting in a Tree</title>
 	<link rel="alternate" type="text/html" href="https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xtk" />
@@ -1937,54 +1983,6 @@ upgrade for Apple ecosystem fans.</p>
 
 <div>
 <a  title="Permanent link to ‘The Talk Show: ‘Lick Fewer Things’’"  href="https://daringfireball.net/linked/2026/11/30/the-talk-show-458">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>A Closer Look at Claude’s Mac ‘Apps’</title>
-	<link rel="alternate" type="text/html" href="https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xsc" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/11/30/a-closer-look-at-claudes-mac-apps" />
-	<id>tag:daringfireball.net,2026:/linked//6.43788</id>
-	<published>2026-11-30T22:29:19Z</published>
-	<updated>2026-12-01T03:35:16Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Federico Viticci, writing at MacStories:</p>
-
-<blockquote>
-  <p>Now, the way Anthropic made this happen can be debated, but I
-think the system is based on some clever engineering and savvy
-lock-in strategy. First, for these apps to work, you need the main
-Claude app to be installed and logged in with your account. These
-apps require the main Claude process to be running because every
-action they perform is actually handled by the Claude app behind
-the scenes, including permissions such as Full Disk Access. [...]</p>
-
-<p>Crucially, these are <em>not</em> native apps created with Swift or
-SwiftUI: they’re HTML apps, wrapped inside an Electron shim, which
-is entirely managed by Claude’s Chromium process for Electron.
-It’s somewhat reminiscent of Raycast’s <a href="https://www.glaze.app/">Glaze</a> product,
-which uses Vite/React web apps, rendered inside Apple’s
-<a href="https://developer.apple.com/documentation/webkit/wkwebview">WKWebView</a>, wrapped in a custom Swift shell. (Glaze also
-added the ability to <a href="https://www.glaze.app/changelog/0-13-0-0">integrate native Swift modules</a> into
-their apps; I expect Anthropic to add this too.) [...]</p>
-
-<p>Liquid Glass is faked with CSS (incredible), everything is
-designed in HTML (not a surprise, given how much Claude <em>loves</em>
-<a href="https://simonwillison.net/2026/May/8/unreasonable-effectiveness-of-html/">pretty HTML artifacts</a>), and all code routes through Electron
-via the main Claude app.</p>
-</blockquote>
-
-<p>I don’t mind the fact that they’re shims that depend on the full Claude app being installed and running. What I don’t like is faking the look of native apps. If they want these apps to look native, they should generate small native Mac apps. If they want to generate small web apps, they should look like web apps, like Claude itself. Be honest.</p>
-
-<p>Anyway, the whole thing is a splendid write-up from Viticci. I was very curious about this feature when it dropped last week, and this one article pretty much answered all of my questions about it.</p>
-
-<div>
-<a  title="Permanent link to ‘A Closer Look at Claude’s Mac ‘Apps’’"  href="https://daringfireball.net/linked/2026/11/30/a-closer-look-at-claudes-mac-apps">&nbsp;★&nbsp;</a>
 </div>
 
 	]]></content>
