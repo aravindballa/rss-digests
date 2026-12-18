@@ -7,7 +7,109 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-18T00:34:38Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-18T15:19:43Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+	<title>Jensen Huang Admitted to Affairs With More Foreign Women</title>
+	<link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.urxw.dCW9GoiJstEy&amp;smid=nytcore-ios-share" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xtr" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/18/the-over-hits-on-huang-affairs" />
+	<id>tag:daringfireball.net,2026:/linked//6.43839</id>
+	<published>2026-12-18T15:19:43Z</published>
+	<updated>2026-12-18T15:19:43Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>CNBC, Tuesday night:</p>
+
+<blockquote>
+  <p>Nvidia CEO Jensen Huang admitted to having sex with additional
+foreign nationals, including at least one woman from Taiwan and
+one from Slovenia, in a closed-door hearing with House lawmakers
+on Thursday, people familiar with his testimony said.</p>
+
+<p>Huang made the new disclosure of his sexual relationships with the
+foreign nationals before the House Intelligence Committee, the
+people familiar said, requesting anonymity due to the closed-door
+meeting and sensitive nature of the testimony.</p>
+
+<p>Three people described the nationalities of the women the CEO
+disclosed in his closed-door testimony. Huang’s sexual
+relationship with a Slovenian national had not been previously
+reported; The New York Times reported earlier Tuesday that at
+least one was a Taiwanese woman.</p>
+</blockquote>
+
+<p>Like I wrote from the start: <a href="https://daringfireball.net/linked/2026/11/24/bet-the-over-huang">bet the over</a> on this one.</p>
+
+<div>
+<a  title="Permanent link to ‘Jensen Huang Admitted to Affairs With More Foreign Women’"  href="https://daringfireball.net/linked/2026/12/18/the-over-hits-on-huang-affairs">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	<title>FLAME — Marco Arment’s New MP3 Encoder</title>
+	<link rel="alternate" type="text/html" href="https://mastodon.social/@marcoarment/117804529493248057" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xtq" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/18/flame" />
+	<id>tag:daringfireball.net,2026:/linked//6.43838</id>
+	<published>2026-12-18T15:06:28Z</published>
+	<updated>2026-12-18T15:06:29Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Marco Arment:</p>
+
+<blockquote>
+  <p>I made Fable, Neon, Astra, and a Mac Studio work together to
+DRAMATICALLY improve the 35-year-old MP3 format.</p>
+
+<p>Introducing FLAME: higher-quality MP3 encoding than I thought
+possible, even at 64–96 kbps.</p>
+
+<p><a href="https://github.com/marcoarment/flame">https://github.com/marcoarment/flame</a></p>
+
+<p>Story in ATP at 2:07:31 (encoded with FLAME at 64 kbps):
+<a href="https://atp.fm/722">https://atp.fm/722</a></p>
+</blockquote>
+
+<p>I haven’t listened to this ATP yet, but I perused the GitHub page. Here’s the gist from there:</p>
+
+<blockquote>
+  <p><a href="https://raw.githubusercontent.com/marcoarment/flame/main/FLAME-COMPARISON.html">Download the interactive comparison</a> and open it in a
+browser, or open <a href="https://github.com/marcoarment/flame/blob/main/FLAME-COMPARISON.html">the file in this repository</a> locally.</p>
+
+<p>In short:</p>
+
+<ul>
+<li>FLAME effectively matches LAME’s 128k quality at 96k, and is
+extremely competitive even at 80k and 64k.</li>
+<li>FLAME closes much of the gap between MP3 and the much more
+advanced <a href="https://opus-codec.org/">Opus</a>, while still generating standard MP3 files.</li>
+</ul>
+
+<p>The vast majority of major podcasts are encoded at 128k today.</p>
+
+<p>With FLAME, they can perceptually match their current quality
+at 96k, and most listeners wouldn’t notice any difference at
+80k. Speech podcasts without complex stereo music even encode
+well at 64k.</p>
+
+<p>And it’s faster, too.</p>
+</blockquote>
+
+<p><a href="https://opus-codec.org/">Opus</a>, in this context, is the relatively new, open codec standard from the IETF — not the Claude model. I follow this stuff and I don’t recall even hearing of Opus until this. I like new standards, and I’m glad Opus exists. My photo library is <a href="https://daringfireball.net/2018/09/the_iphones_xs">now filling up with HEICs</a>, not JPEGs. But when I <em>publish</em> photos, I export JPEGs, because they’re universally compatible. MP3 is like that. So while this advance in MP3 encoding might not bring it to state of the art (compared to, say, Opus), practically speaking it’s a huge win because MP3 is the format podcasts use for distribution, and probably always will.</p>
+
+<p>If you switch to FLAME to encode your podcast, your listeners won’t notice but your downloads will be smaller. If you switched to Opus, most of your listeners <em>would</em> notice because they wouldn’t be able to play the episodes.</p>
+
+<div>
+<a  title="Permanent link to ‘FLAME — Marco Arment’s New MP3 Encoder’"  href="https://daringfireball.net/linked/2026/12/18/flame">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
 	<title>XKCD: ‘Internet Friends’</title>
 	<link rel="alternate" type="text/html" href="https://xkcd.com/3338/" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xtp" />
@@ -104,7 +206,7 @@ you actually get it home.</p>
 	<link rel="shorturl" href="http://df4.us/xtm" />
 	<id>tag:daringfireball.net,2026://1.43834</id>
 	<published>2026-12-17T20:37:29Z</published>
-	<updated>2026-12-18T00:17:41Z</updated>
+	<updated>2026-12-18T14:20:48Z</updated>
 	<author>
 		<name>John Gruber</name>
 		<uri>http://daringfireball.net/</uri>
@@ -203,7 +305,7 @@ end of point-and-click.</p>
 
 <p>Skydive offers an early hint as to another secondary input metaphor for the Mac — and, eventually, for phones and tablets. Conversational voice might be <em>more</em> useful on a small-screen phone, with your crude fat fingers as the primary input, than on the Mac, where you have larger displays and a fast, precise mouse cursor along with a keyboard for text entry and keyboard shortcuts. Skydive is available first on the Mac not because it’s necessarily more useful on the Mac, but because something like Skydive isn’t even vaguely possible from third-party software on iOS due to the constraining restrictions Apple places on apps in the App Store, and the limited APIs available even to iOS apps distributed outside the App Store. There are platforms people care about, and platforms where Skydive is technically possible, and at their intersection there is only one: the Mac.<sup id="fnr2-2026-12-17"><a href="#fn2-2026-12-17">2</a></sup></p>
 
-<p>That, finally, brings us back to Skydive itself. It really does seem impressive. So too did Elon Musk’s <a href="https://daringfireball.net/2026/10/real_artists_ship_tesla_edition">gimmick Tesla that did a flip in the air</a> a few months ago, which engendered a similar excited reaction from the easily excited portion of the media. Skydive requires you to feed OpenAI’s servers with a non-stop stream of your entire display, along with your Mac’s camera and microphone feeds. Unless you subscribe to at least ChatGPT’s $100/month “Pro” tier, you can’t use Skydive at all. If you do pay $100/month, you get the slower version for up to 5 hours per week. $200/month gets you 10 hours per week. Only at $500/month — a rate of $6,000/year — do you get 25 hours of usage per week. Or, for the same $500/month, you can use the fast version ... for 2.7 hours per week. If you max out your Skydive usage, that’s it for the entirety of your weekly ChatGPT token spend. A common take I’ve seen in the last two days is that Skydive is what Siri AI should be, and would be, if Apple weren’t hopelessly lost on this stuff. I have not seen anyone square that with Skydive’s obviously exorbitant cost.</p>
+<p>That, finally, brings us back to Skydive itself. It really does seem impressive. So too did Elon Musk’s <a href="https://daringfireball.net/2026/10/real_artists_ship_tesla_edition">gimmick Tesla that did a flip in the air</a> a few months ago, which engendered a similar excited reaction from the easily excited portion of the media. Skydive requires you to feed OpenAI’s servers with a non-stop stream of your entire display, along with your Mac’s microphone feed. Unless you subscribe to at least ChatGPT’s $100/month “Pro” tier, you can’t use Skydive at all. If you do pay $100/month, you get the slower version for up to 5 hours per week. $200/month gets you 10 hours per week. Only at $500/month — a rate of $6,000/year — do you get 25 hours of usage per week. Or, for the same $500/month, you can use the fast version ... for 2.7 hours per week. If you max out your Skydive usage, that’s it for the entirety of your weekly ChatGPT token spend. A common take I’ve seen in the last two days is that Skydive is what Siri AI should be, and would be, if Apple weren’t hopelessly lost on this stuff. I have not seen anyone square that with Skydive’s obviously exorbitant cost.</p>
 
 <p>Anyone who gave Apple grief over the believability of the family <a href="https://daringfireball.net/2026/10/homeview_thoughts_and_observations">in their HomeView short-film announcement</a> is a hypocrite if they don’t torch OpenAI over the abject pomposity of this one. The only unrealistic aspect of Apple’s HomeView family’s kitchen was the convenient hole they had drilled in the center of their countertop. The entire setting of OpenAI’s video beggars belief. If the cavernous sunlight-drenched space in OpenAI’s Skydive commercial is the protagonist’s home, why is his kitchen open to his office when he seemingly lives in a multi-level mansion? If it’s a workplace office, where are his colleagues? If he <em>had</em> colleagues, how would they feel about his speaking aloud to his computer all day? How would it sound if they were talking to theirs in the same room at the same time? In any case, I don’t understand what the hero of OpenAI’s Skydive demo video does for a job, other than verbally art direct, rather than actually live, his life. If OpenAI’s video had shown a man with no hands doing these things, it would have been amazing and the use case completely understandable. There are people who can’t use their hands — whether through <a href="https://tidbits.com/2026/09/21/what-a-broken-wrist-taught-me-about-ios-27-dictation-and-macos-voice-control/">temporary injury</a> or permanent disability — and for them this step change in voice command of the entire existing Mac interface will surely be life-changing.<sup id="fnr3-2026-12-17"><a href="#fn3-2026-12-17">3</a></sup> But the hero of OpenAI’s video does have hands and full motor control over them, and in the video he uses them only to dismissively swipe his keyboard and trackpad off to the side, like yesterday’s rubbish, and then uses his voice to say things like “scroll down a little, scroll down a little more, a little more”, rather than just use his trackpad to scroll like a normal person. Our hands and fingers are absolute mechanical marvels, and we evolved to use them, with extraordinary precision and dexterity, at the speed of thought.</p>
 
@@ -1999,102 +2101,6 @@ actor sat out the 2023 Oscar winner.</p>
 
 <div>
 <a  title="Permanent link to ‘Christopher Nolan on Michael Caine’"  href="https://daringfireball.net/linked/2026/12/02/nolan-caine">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>Michael Caine Dies at 93</title>
-	<link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1.UlE.m8Ww.5zzFQOu4zsMl" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xsi" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/01/michael-caine-rip" />
-	<id>tag:daringfireball.net,2026:/linked//6.43794</id>
-	<published>2026-12-01T23:59:38Z</published>
-	<updated>2026-12-02T04:32:48Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Robert Berkvist, writing for The New York Times (gift link):</p>
-
-<blockquote>
-  <p>Michael Caine, who rose from postwar poverty to dryly underplay
-his way into becoming one of the most successful British actors of
-his time, making well over 100 films and appearing as the playboy
-title character in “Alfie,” a philandering husband in “Hannah and
-Her Sisters” and Bruce Wayne’s manservant, Alfred, in three Batman
-movies, died on Tuesday at his home in London. He was 93.</p>
-</blockquote>
-
-<p>I’d have gone with “butler”, not “manservant”, but that’s as fine a short summary of an incredible movie career as you can get. <em>Hannah and Her Sisters</em> is a really good Woody Allen movie and Caine is so good as a bastard in it. (It’s also a classic Thanksgiving movie.)</p>
-
-<blockquote>
-  <p>He made his performances look effortless by working hard before
-the cameras rolled and then doing his best to inhabit his role
-without histrionics. The critic Roger Ebert <a href="https://www.rogerebert.com/reviews/the-quiet-american-2003">wrote</a> that Mr.
-Caine’s late-career performance as a jaded journalist in “The
-Quiet American” (2002) seemed to “descend perfectly formed.”</p>
-
-<p>“There is no artifice in it, no unneeded energy, no tricks, no
-effort,” Mr. Ebert added. “It is there.”</p>
-
-<p>Mr. Caine once said, “To me the difficulty and joy of movie acting
-is to do something really small, and get an effect with that.” On
-another occasion, he said, “In a great movie performance, you
-can’t see what’s going on.”</p>
-</blockquote>
-
-<p>So many great movies in his career. He’s one of those actors where just his presence in a movie — any movie — would make me want to see it.</p>
-
-<p>Anyway, <a href="https://daringfireball.net/linked/2026/12/01/warren-buffett-rip">not a good day</a> for nonagenarians who were wonderfully productive until the very end.</p>
-
-<div>
-<a  title="Permanent link to ‘Michael Caine Dies at 93’"  href="https://daringfireball.net/linked/2026/12/01/michael-caine-rip">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>Warren Buffett Dies at 96</title>
-	<link rel="alternate" type="text/html" href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xsh" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/01/warren-buffett-rip" />
-	<id>tag:daringfireball.net,2026:/linked//6.43793</id>
-	<published>2026-12-01T23:29:50Z</published>
-	<updated>2026-12-02T04:32:29Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>CNBC:</p>
-
-<blockquote>
-  <p>Warren Buffett, the lovable tycoon and philanthropist who became
-one of the world’s richest and most respected investors, has died.
-He was 96. His death was announced by Berkshire Hathaway. [...]</p>
-
-<p>Buffett generated a nearly 20% compounded annual return in six
-decades leading Berkshire, almost double the S&amp;P 500. In August
-2024, Berkshire became the first nontechnology company to top a $1
-trillion market capitalization. It closed Tuesday worth $1.2
-trillion.</p>
-</blockquote>
-
-<p>Buffett was inarguably the best investor of all time, and his philosophy was simple and pure. Find good companies, with good products and services, run by good people, and either invest in them, or, if he could, buy the whole company. He was also a terrific writer. He wrote <a href="https://www.berkshirehathaway.com/reports.html">Berkshire’s annual reports</a>, and they were always worth reading regardless of whether you owned a single share of their stock.</p>
-
-<p>Buffet remained CEO until last year, when he was 95.</p>
-
-<p>Greg Abel, Buffett’s chosen successor as Berkshire CEO, <a href="https://www.berkshirehathaway.com/dec0126.pdf">wrote a fine remembrance</a> posted on Berkshire’s <a href="https://www.berkshirehathaway.com/">perfect website</a>:</p>
-
-<blockquote>
-  <p>History will record Warren as the greatest investor of all time.
-Those who knew him, in person or through his letters, will
-remember something rarer: a man who never stopped learning and
-teaching. His was a distinctly American story.</p>
-</blockquote>
-
-<div>
-<a  title="Permanent link to ‘Warren Buffett Dies at 96’"  href="https://daringfireball.net/linked/2026/12/01/warren-buffett-rip">&nbsp;★&nbsp;</a>
 </div>
 
 	]]></content>
