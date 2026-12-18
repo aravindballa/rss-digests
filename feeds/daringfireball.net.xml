@@ -7,20 +7,76 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-17T23:24:56Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-18T00:34:38Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+	<title>XKCD: ‘Internet Friends’</title>
+	<link rel="alternate" type="text/html" href="https://xkcd.com/3338/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xtp" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/17/xkcd-internet-friends" />
+	<id>tag:daringfireball.net,2026:/linked//6.43837</id>
+	<published>2026-12-18T00:34:21Z</published>
+	<updated>2026-12-18T00:34:38Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Randall Munroe’s XKCD is always good, but sometimes utterly sublime. Don’t miss this one.</p>
+
+<div>
+<a  title="Permanent link to ‘XKCD: ‘Internet Friends’’"  href="https://daringfireball.net/linked/2026/12/17/xkcd-internet-friends">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	<title>Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle</title>
+	<link rel="alternate" type="text/html" href="https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xto" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/17/reminder-os-27-version-numbering" />
+	<id>tag:daringfireball.net,2026:/linked//6.43836</id>
+	<published>2026-12-17T23:45:01Z</published>
+	<updated>2026-12-17T23:49:57Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Howard Oakley, at The Eclectic Light Company:</p>
+
+<blockquote>
+  <p>For those who don’t track macOS version numbers, 27.3 isn’t the
+third minor version update to 27.0, but only its second, and all
+previous cycles would have been numbered it 27.2. However, the
+iPhone Duo required its own version of iOS, assigned as 27.1, so
+to preserve synchrony across its operating systems, Apple wisely
+skipped macOS 27.1. That resulted in macOS 27.2 being released
+slightly early on 26 October, 27.3 today, and 27.4 isn’t expected
+until next year. If you normally wait for the x.3 update before
+upgrading, this cycle you’ll be looking for 27.4 in 2027.</p>
+</blockquote>
+
+<p>I of course knew this, and <a href="https://daringfireball.net/linked/2026/09/16/272-betas">had written about it</a> when the 27.x numbering scheme was first announced by Apple back in September. But it completely slipped my mind once the iOS versions got back in sync with the first 27.3 betas. So, last week, when I suggested twice — in <a href="https://daringfireball.net/linked/2026/12/14/apple-273-os-updates">this post about Siri Recap and Live Listening being postponed</a>, and <a href="https://daringfireball.net/linked/2026/12/12/soundsource-6-3-macos-27-permission-warnings">this one about Rogue Amoeba’s SoundSource and MacOS 27.3’s new app permissions</a> — that the 27.4 OS releases were likely to come in March, I was wrong. In previous OS cycles the .4 updates did come in March, but this year the numbers are off by one because of the Duo-exclusive 27.1 branch. The 27.4 releases this year are akin to the .3 releases of recent years — and those tend to ship <a href="https://www.macrumors.com/2025/01/27/apple-releases-macos-sequoia-15-3/">in late January</a> or <a href="https://www.macrumors.com/2026/02/11/apple-releases-macos-tahoe-26-3/">early February</a>.</p>
+
+<p>I did think, when I looked up the release dates for MacOS 26.4 and 15.4 and saw March dates, that it seemed odd for Apple to go so long between the .3 and .4 updates in those years. That’s because I forgot we’re off by one this year. Anyway, expect 27.4 releases (already in beta) in late January. March will be the 27.5 updates this year. I’ve corrected those two posts accordingly.</p>
+
+<div>
+<a  title="Permanent link to ‘Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle’"  href="https://daringfireball.net/linked/2026/12/17/reminder-os-27-version-numbering">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
 	<title>In-Store Good vs. At-Home Good</title>
 	<link rel="alternate" type="text/html" href="https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xtn" />
 	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/17/in-store-good-at-home-good" />
 	<id>tag:daringfireball.net,2026:/linked//6.43835</id>
 	<published>2026-12-17T22:56:47Z</published>
-	<updated>2026-12-17T22:56:48Z</updated>
+	<updated>2026-12-17T23:52:23Z</updated>
 	<author>
 		<name>John Gruber</name>
 		<uri>http://daringfireball.net/</uri>
 	</author>
 	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Jason Fried, back in 2018, on buying a gorgeous bathtub that, it turned out actually wasn’t good for taking baths:</p>
+<p>Jason Fried, back in 2018, on buying a gorgeous bathtub that, it turned out, actually wasn’t good for taking baths:</p>
 
 <blockquote>
   <p>Then I realized what happened. <em>We were duped. We bought something
@@ -48,7 +104,7 @@ you actually get it home.</p>
 	<link rel="shorturl" href="http://df4.us/xtm" />
 	<id>tag:daringfireball.net,2026://1.43834</id>
 	<published>2026-12-17T20:37:29Z</published>
-	<updated>2026-12-17T21:10:16Z</updated>
+	<updated>2026-12-18T00:17:41Z</updated>
 	<author>
 		<name>John Gruber</name>
 		<uri>http://daringfireball.net/</uri>
@@ -149,7 +205,7 @@ end of point-and-click.</p>
 
 <p>That, finally, brings us back to Skydive itself. It really does seem impressive. So too did Elon Musk’s <a href="https://daringfireball.net/2026/10/real_artists_ship_tesla_edition">gimmick Tesla that did a flip in the air</a> a few months ago, which engendered a similar excited reaction from the easily excited portion of the media. Skydive requires you to feed OpenAI’s servers with a non-stop stream of your entire display, along with your Mac’s camera and microphone feeds. Unless you subscribe to at least ChatGPT’s $100/month “Pro” tier, you can’t use Skydive at all. If you do pay $100/month, you get the slower version for up to 5 hours per week. $200/month gets you 10 hours per week. Only at $500/month — a rate of $6,000/year — do you get 25 hours of usage per week. Or, for the same $500/month, you can use the fast version ... for 2.7 hours per week. If you max out your Skydive usage, that’s it for the entirety of your weekly ChatGPT token spend. A common take I’ve seen in the last two days is that Skydive is what Siri AI should be, and would be, if Apple weren’t hopelessly lost on this stuff. I have not seen anyone square that with Skydive’s obviously exorbitant cost.</p>
 
-<p>Anyone who gave Apple grief over the believability of the family <a href="https://daringfireball.net/2026/10/homeview_thoughts_and_observations">in their HomeView short-film announcement</a> is a hypocrite if they don’t torch OpenAI over the abject pomposity of this one. The only unrealistic aspect of Apple’s HomeView family’s kitchen was the convenient hole they had drilled in the center of their countertop. The entire setting of OpenAI’s video beggars belief. If the cavernous sunlight-drenched space in OpenAI’s Skydive commercial is the protagonist’s home, why is his kitchen open to his office when he seemingly lives in a multi-level mansion? If it’s a workplace office, where are his colleagues? If he <em>had</em> colleagues, how would they feel about his speaking aloud to his computer all day? How would it sound if they were talking to theirs in the same room at the same time? In any case, I don’t understand what the hero of OpenAI’s Skydive demo video does for a job, other than verbally art direct, rather than actually live, his life. If OpenAI’s video had shown a man with no hands doing these things, it would have been amazing and the use case completely understandable. There are people who can’t use their hands — whether through <a href="https://tidbits.com/2026/09/21/what-a-broken-wrist-taught-me-about-ios-27-dictation-and-macos-voice-control/">temporary injury</a> or permanent disability — and for them this step change in voice command of the entire existing Mac interface will surely be life-changing.<sup id="fnr3-2026-12-17"><a href="#fn3-2026-12-17">3</a></sup> But the hero of OpenAI’s video does have hands and full motor control over them, and in the video he uses them only to dismissively swipe his keyboard and trackpad off to the side, like yesterday’s rubbish, and then use his voice to say things like “scroll down a little, scroll down a little more, a little more”, rather than just use his trackpad to scroll like a normal person. Our hands and fingers are absolute mechanical marvels, and we evolved to use them, with extraordinary precision and dexterity, at the speed of thought.</p>
+<p>Anyone who gave Apple grief over the believability of the family <a href="https://daringfireball.net/2026/10/homeview_thoughts_and_observations">in their HomeView short-film announcement</a> is a hypocrite if they don’t torch OpenAI over the abject pomposity of this one. The only unrealistic aspect of Apple’s HomeView family’s kitchen was the convenient hole they had drilled in the center of their countertop. The entire setting of OpenAI’s video beggars belief. If the cavernous sunlight-drenched space in OpenAI’s Skydive commercial is the protagonist’s home, why is his kitchen open to his office when he seemingly lives in a multi-level mansion? If it’s a workplace office, where are his colleagues? If he <em>had</em> colleagues, how would they feel about his speaking aloud to his computer all day? How would it sound if they were talking to theirs in the same room at the same time? In any case, I don’t understand what the hero of OpenAI’s Skydive demo video does for a job, other than verbally art direct, rather than actually live, his life. If OpenAI’s video had shown a man with no hands doing these things, it would have been amazing and the use case completely understandable. There are people who can’t use their hands — whether through <a href="https://tidbits.com/2026/09/21/what-a-broken-wrist-taught-me-about-ios-27-dictation-and-macos-voice-control/">temporary injury</a> or permanent disability — and for them this step change in voice command of the entire existing Mac interface will surely be life-changing.<sup id="fnr3-2026-12-17"><a href="#fn3-2026-12-17">3</a></sup> But the hero of OpenAI’s video does have hands and full motor control over them, and in the video he uses them only to dismissively swipe his keyboard and trackpad off to the side, like yesterday’s rubbish, and then uses his voice to say things like “scroll down a little, scroll down a little more, a little more”, rather than just use his trackpad to scroll like a normal person. Our hands and fingers are absolute mechanical marvels, and we evolved to use them, with extraordinary precision and dexterity, at the speed of thought.</p>
 
 <p>The appeal here is obvious if you don’t have hands. Just like the appeal of Tesla’s flying car makes sense if you are a circus performer or a cast member of the <em>Jackass</em> movies. If touchscreen laptops “give great demo”, to return to Jobs’s parlance, Skydive gives <em>fantastic</em> demo. Skydive is to the future of computer use what a flip-in-the-air phony Tesla sports car on a life-size Hot Wheels track is to the future of transportation.</p>
 
@@ -158,7 +214,7 @@ end of point-and-click.</p>
 <ol>
 
 <li id="fn1-2026-12-17">
-<p>Thomas Edison became a celebrity, remembered to this day, for creating — and productizing — the first commercially practical incandescent electric light bulb in 1879. <a href="https://www.census.gov/data/tables/time-series/dec/coh-plumbing.html">Indoor plumbing</a> only hit a majority of U.S. households when my 89-year-old father was a boy. Creating light without a flame, or taking a dump indoors and having the turd just flush away, no longer make for astounding demos today. But those are practical technologies that astonished the world at one time.&nbsp;<a href="#fnr1-2026-12-17"  class="footnoteBackLink"  title="Jump back to footnote 1 in the text.">&#x21A9;&#xFE0E;</a></p>
+<p>Thomas Edison became a celebrity, remembered to this day, for creating — and productizing — the first commercially practical incandescent electric light bulb in 1879. <a href="https://www.census.gov/data/tables/time-series/dec/coh-plumbing.html">Indoor plumbing</a> only hit a majority of U.S. households when my 89-year-old father was a boy. Creating light without a flame, or taking a dump indoors and having the turd just flush away, no longer make for astounding demos today. But those are both practical technologies that astonished the world at one time.&nbsp;<a href="#fnr1-2026-12-17"  class="footnoteBackLink"  title="Jump back to footnote 1 in the text.">&#x21A9;&#xFE0E;</a></p>
 </li>
 
 <li id="fn2-2026-12-17">
@@ -2039,87 +2095,6 @@ teaching. His was a distinctly American story.</p>
 
 <div>
 <a  title="Permanent link to ‘Warren Buffett Dies at 96’"  href="https://daringfireball.net/linked/2026/12/01/warren-buffett-rip">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>Crooked FIFA May Scrap the Absurd Peace Prize It Gave to Crooked Trump</title>
-	<link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html?unlocked_article_code=1.UlE.j7uV.aiwHvpLuHlgo" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xsg" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/01/fifa-peace-prize-crooked" />
-	<id>tag:daringfireball.net,2026:/linked//6.43792</id>
-	<published>2026-12-01T20:44:46Z</published>
-	<updated>2026-12-01T20:44:46Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Tariq Panja, reporting for The New York Times (gift link):</p>
-
-<blockquote>
-  <p>Last December, Gianni Infantino, the president of FIFA, handed
-President Trump the global soccer body’s inaugural peace prize.
-Mr. Trump may be the last to receive the award.</p>
-
-<p>FIFA recently <a href="https://www.nytimes.com/athletic/7695724/2026/10/16/fifa-peace-prize-scrapped-donald-trump/">assigned a committee</a> to review why the prize was
-created and whether it should even exist. The soccer body is
-leaning toward canceling or rebranding the award, according to
-three senior soccer officials, who spoke on the condition of
-anonymity to describe internal deliberations.</p>
-
-<p>The push to rethink the prize reflects broad concern over the
-close ties between Mr. Infantino and Mr. Trump, as well as
-questions about who would accept any subsequent prize, two of the
-senior soccer officials said.</p>
-</blockquote>
-
-<p>Funny enough, David Pierce and I talked about this absurdity <a href="https://daringfireball.net/thetalkshow/2026/11/30/ep-458">on The Talk Show yesterday</a>, but neither of us had yet seen this news that FIFA was already walking away from it. The whole thing reeked from the start as a one-off lark to fellate Trump’s ego and rub some salve on the open wound of his bizarre obsession with winning a Nobel Peace Prize.</p>
-
-<p>The best part is that within a month of receiving the FIFA “peace prize”, the U.S. <a href="https://www.chathamhouse.org/2026/01/us-capture-president-nicolas-maduro-and-attacks-venezuela-have-no-justification">invaded Venezuela and kidnapped their president</a>; eight weeks after that, the U.S. launched the ongoing (<a href="https://www.brennancenter.org/our-work/analysis-opinion/trumps-iran-strikes-are-unconstitutional">seemingly unconstitutional</a>; <a href="https://www.reuters.com/world/us/most-americans-want-new-democratic-congress-end-trumps-iran-war-reutersipsos-2026-11-10/">undeniably unpopular</a>) war with Iran. </p>
-
-<div>
-<a  title="Permanent link to ‘Crooked FIFA May Scrap the Absurd Peace Prize It Gave to Crooked Trump’"  href="https://daringfireball.net/linked/2026/12/01/fifa-peace-prize-crooked">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>Can Apple TV 4K + 4 HomePods Replace a Real Soundbar?</title>
-	<link rel="alternate" type="text/html" href="https://www.youtube.com/watch?v=2TFjTjwoOdc" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xsf" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/01/homepod-home-theater-surround-sound" />
-	<id>tag:daringfireball.net,2026:/linked//6.43791</id>
-	<published>2026-12-01T16:41:38Z</published>
-	<updated>2026-12-01T17:06:39Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>20-minute YouTube review and competitive comparison from Caleb Denison:</p>
-
-<blockquote>
-  <p>Can an Apple HomePod surround sound system actually replace a
-traditional soundbar? We test a four-speaker Apple HomePod home
-theater setup — pairing two full-size HomePods with two HomePod
-minis and an Apple TV 4K — to evaluate setup quirks, bass
-performance, Spatial Audio, and Whole Home Audio. Find out how
-this $1,000–$1,300 wireless system stacks up against top soundbars
-and stereo speakers like the Samsung Q990F, Sonos Beam, JBL Bar
-1300XMK2, and Klipsch The Fives II, and whether it’s the right
-upgrade for Apple ecosystem fans.</p>
-</blockquote>
-
-<p>If I lived alone, I’d get a system with floor-rattling bass. But that means I’d have big prominent speakers — at least a subwoofer on the floor. But I don’t live alone. So the ideal setup for my living room is a balance between good loud clear sound and zoning-commission-approved aesthetics. We had our living room renovated at the end of 2019 and I knew <a href="https://www.lg.com/us/tvs/lg-OLED77C9PUB-oled-4k-tv">exactly which TV</a> I wanted, but I was unsure what to buy for audio. But since I already owned a few HomePods and was all-in on Apple TV 4K, I figured I’d try a HomePod stereo pair first. If I wasn’t satisfied with the sound, I’d figure out a Plan B. I never moved to Plan B — a pair of HomePods ticked all the boxes: rich clear sound, good enough bass, loud enough to fill our large-ish high-ceilinged living room with volume to spare, and aesthetically innocuous. (The zoning commission chose white.) One thing I was concerned about was the “center channel”. I hate not being able to clearly hear the dialogue in a movie or TV show, and I was worried about using a left/right pair of HomePods to create a virtual center. To my ears, HomePods do a fantastic job at this. Sometimes I fantasize about a system with a proper subwoofer, but I <em>never</em> find myself wishing I had a system with an actual center speaker. The only money I’ve spent since then was to replace those HomePod 1’s with new HomePod 2’s after they came out in 2023, I <em>think</em> the HomePod 2’s sound better; I <em>know</em> that they’re more reliable.</p>
-
-<p>Reliability has been my only gripe with this system in the seven years we’ve been living with it. Especially with the HomePod 1’s, one or the other of the two HomePods would occasionally just forget it was part of the stereo pair. Sometimes I could fix this just by unplugging/replugging the HomePod. (They have no power buttons, which is an irritating choice on Apple’s part. If you design a device without a power button, it’s on you to achieve a degree of reliability such that the user should <em>almost never</em> need to power-cycle it. That’s not true for HomePods — they occasionally do need to be power-cycled, and thus should have power buttons.) Other times, though, it took a whole bunch of random stabbing at options in the iOS Home app and/or in the Apple TV Settings app to get the HomePods re-paired.</p>
-
-<p>That was a serious problem with the HomePod 1’s. Since upgrading to HomePod 2’s, I can’t say I’ve <em>never</em> had to unplug one or both of them to get them working properly, but it’s much more infrequent, and I don’t think it’s ever required more than simple power-cycling. The whole thing is now very close to the canonical ideal of “it just works”.</p>
-
-<p>So, ever since October’s <a href="https://www.apple.com/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/">announcement of the HomePod Mini 2</a>, I’ve been on the fence about getting a pair of those to add to our living room for surround sound. Denison’s enthusiastic review has me thinking I should do it (after running it past the zoning commission).</p>
-
-<div>
-<a  title="Permanent link to ‘Can Apple TV 4K + 4 HomePods Replace a Real Soundbar?’"  href="https://daringfireball.net/linked/2026/12/01/homepod-home-theater-surround-sound">&nbsp;★&nbsp;</a>
 </div>
 
 	]]></content>
