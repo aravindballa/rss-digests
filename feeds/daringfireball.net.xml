@@ -7,7 +7,122 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-29T00:29:31Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-29T18:00:29Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+    
+    <link rel="alternate" type="text/html" href="https://daringfireball.net/2026/12/anthropic_claude_spyware" />
+	<link rel="shorturl" href="http://df4.us/xu9" />
+	<id>tag:daringfireball.net,2026://1.43857</id>
+	<published>2026-12-29T18:00:28Z</published>
+	<updated>2026-12-29T18:00:29Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<summary type="text">Anthropic’s entire founding premise is that only they – the high priests in the Cult of Claude – can save humanity from godlike AI that could destroy us. But they can’t even tackle terms-of-service-breaking use of their own software without installing spyware on their own users’ computers?</summary>
+	<content type="html" xml:base="https://daringfireball.net/" xml:lang="en"><![CDATA[
+<p>Bill Toulas, <a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/">reporting for BleepingComputer</a>:</p>
+
+<blockquote>
+  <p>Anthropic has disabled a device-fingerprinting mechanism in Claude
+Desktop for Windows and macOS after a researcher uncovered an
+extensive data-collection module called Umber Finch.</p>
+
+<p>The undocumented component scanned systems for more than 120 data
+points and was discovered after a Chinese software developer
+reverse-engineered Claude Desktop version 20.3155.1, the most
+recent Windows version at the time.</p>
+
+<p>Addy Osmani, a member of Anthropic’s technical staff working on
+Claude Code, confirmed that the data collection module was
+present, but said it was enabled only for some accounts, as part
+of a test designed to identify Claude access resellers.</p>
+</blockquote>
+
+<p>Included in the plethora of system information collected were keyboard and mouse activity logs. There’s no evidence they collected actual keystrokes, but no evidence they did not, either. I think the argument is that they were collecting keyboard and mouse activity to detect if Claude was being driven remotely. Whatever the spyware was sending back to Anthropic is unknowable, because it was <a href="https://news.ycombinator.com/item?id=51081269">encrypted without a local key</a>.</p>
+
+<p><a href="https://mjtsai.com/blog/2026/12/28/claude-apps-umber-finch-data-collection/">Michael Tsai has a comprehensive roundup</a> of links and commentary about this. Amongst them is <a href="https://x.com/wongmjane/status/2137586700142649501">this astute tweet from Jane Manchun Wong</a>:</p>
+
+<blockquote>
+  <p>The way Anthropic scanned Claude Desktop users’ computers reminded
+me of what Facebook did on Android.</p>
+
+<p>They both seemed to think they had free rein to do whatever they
+wanted on users’ devices to serve their own interests, regardless
+reasonable expectation of boundary.</p>
+</blockquote>
+
+<p>which is a reference to <a href="https://x.com/wongmjane/status/1167463054709334017">this discovery</a> back in 2019, by Wong herself, that Meta’s Android apps were indexing everything they could on users’ Android phones and uploading it. That’s the level of entitlement Anthropic has. If they suspect there’s a problem with some users misusing Claude Desktop, they’re entitled to run encrypted spyware in Claude Desktop.</p>
+
+<p>Osmani, the Anthropic employee mentioned above, <a href="https://x.com/addyosmani/status/2137782466043654191">has issued an apology</a> and linked to a <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">newly created Anthropic support document</a>. In his apology, Osmani claims, “Humans here decide what we ship and this change shouldn’t have gone out the way it did. We’re strengthening how we review changes before they ship.” I don’t believe that. I think the umpteen thousands of Claude agents running autonomously at Anthropic did this. I <a href="https://daringfireball.net/linked/2026/12/29/how-anthropic-runs">just linked</a> earlier today to <a href="https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment">Buck Schlegeris’s analysis</a> of how engineering at Anthropic works and the gist is that the human employees don’t understand much of what the Claude agent swarms do, and the swarms communicate with each other in terse jargon only they understand. This “Umber Finch” spyware sounds exactly like something AI bots would come up with when tasked with solving the problem of account misuse. Even the name “Umber Finch” reeks of an LLM.</p>
+
+<p>But either way it’s a catastrophic condemnation of Anthropic’s culture. Either Osmani is telling the truth and human beings at Anthropic approved this, or he’s lying and Anthropic has ceded control over what it ships to customers to its AI bots and the bots are empowered to ship straight-up keyboard-monitoring spyware. There’s absolutely zero reason to think this code wouldn’t still be present in the shipping releases of Claude Desktop if it hadn’t been discovered and publicly exposed. (Another reason to doubt that humans approved this is that anyone technically savvy enough to be in a position to approve this would realize that it would surely be discovered, and its discovery would become a trust-destroying PR disaster. Even someone unscrupulous enough to <em>wish</em> they could ship such a feature to invade the privacy of their users’ computers should know they couldn’t get away with it undetected.)</p>
+
+<p>Despite the apology, Anthropic remains evasive (and perhaps untruthful) about what data was collected. The support document states, under the heading “What we collected as part of this test”:</p>
+
+<blockquote>
+  <p>The details varied by device, but included:</p>
+</blockquote>
+
+<p>They then list <em>some</em> of what they collected. They make no mention of logging keyboard and mouse activity, screen lock status, and more. The obvious reason for this support document not to list everything the Umber Finch spyware tool collected is that they do not want to reveal everything that was collected.</p>
+
+<p>Anthropic, both in its incomplete support document and public apologies, keeps reiterating that the Umber Finch tool “<a href="https://x.com/addyosmani/status/2137276318526148657">didn’t read your chats</a>”. What ridiculous sophistry that is. Claude doesn’t need a spyware tool to read your chats — Claude has your chats. It <em>is</em> your chats! What’s outrageous here is Claude observing anything on your system aside from itself, and anything you do on your computer aside from your use of Claude itself and what you’ve specifically asked Claude to do on your behalf.</p>
+
+<p>Anthropic’s entire founding premise is that only they — the high priests in the Cult of Claude — <a href="https://daringfireball.net/linked/2026/09/12/marcus-ai-drama">can save humanity from godlike AI that could destroy us</a>. But (cribbing <a href="https://x.com/film_girl/status/2137598646061318469?LW=6IZIRxosgxGUCJXBSOA&amp;s=46">a quip from Christina Warren here</a>) they can’t even tackle terms-of-service-breaking use of their own software without installing spyware on their own users’ computers?</p>
+
+<p>I have never used Claude other than to kick the tires here and there. Something about the company, and its apps, has always given me a five-alarm ick. (It’s similar to the <em>I-can’t-explain-it</em> reasons why I never created a Facebook account. Sometimes you go with your gut.) I am not surprised one iota by this scandal.</p>
+
+    ]]></content>
+  <title>★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered</title></entry><entry>
+	<title>How Anthropic Runs</title>
+	<link rel="alternate" type="text/html" href="https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xu8" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/29/how-anthropic-runs" />
+	<id>tag:daringfireball.net,2026:/linked//6.43856</id>
+	<published>2026-12-29T15:15:09Z</published>
+	<updated>2026-12-29T15:15:39Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Buck Shlegeris, writing at Redwood Research (<a href="https://kottke.org/26/12/0050224-trying-to-wrangle-a-10x-l">via Kottke</a>):</p>
+
+<blockquote>
+  <p>I really appreciated the section in this report where they give
+<a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#humans-delegate-work-to-a-large-fleet-of-highly-autonomous-multi-agent-systems-that-freely-communicate-with-one-another">general background on how AIs are used at Anthropic</a>. The
+situation seems crazy and chaotic, with humans understanding an
+increasingly small fraction of what happens. [...] You can see
+some examples of inter-agent communication <a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#five-randomly-selected-messages-on-the-shared-agent-ensemble-message-board">here</a>; they are
+terse and impenetrable and humans rarely look at them.</p>
+
+<p>There are huge numbers of agents; Anthropic said that the 90th
+percentile researcher <a href="https://www.anthropic.com/research/ai-changing-ai-research">uses $250k of Claude tokens per day</a>
+(at public API prices). These agents are grouped into <a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#each-agent-ensemble-consists-of-multiple-subagents-that-share-memory-and-an-identity">“agent
+ensembles”</a> — groups of agents that sort of act like a
+cohesive unit, with a coordinator that spins up worker agents to
+complete subtasks.</p>
+
+<p>The models regularly do weird stuff that Anthropic doesn’t seem to
+understand. For example, the workers seem to be <a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#agent-ensembles-act-paranoid-about-rules-checks-and-overseers-and-often-seem-focused-on-appearing-compliant-rather-than-underlying-intent">weirdly obsessed
+with rule-following</a>. This leads to weird behavior, like
+<a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#an-instruction-not-to-bother-humans-spread-to-hundreds-of-agent-ensembles-and-mutated-to-result-in-some-agent-ensembles-hiding-information-from-humans">hiding info from humans because of made-up rules</a>.</p>
+
+<p>A substantial fraction of agents are <a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#each-agent-ensemble-consists-of-multiple-subagents-that-share-memory-and-an-identity">“checkers”</a> that
+monitor other agents and give them feedback about their tasks.
+Checker agents read the CoTs of the worker agents and send them
+messages. The agents know that their CoT is constantly being
+watched by the checkers; this might be part of how the workers end
+up so paranoid.</p>
+</blockquote>
+
+<p>My thesis remains unchanged and ever more firm: Anthropic is best understood as a cult of priests and acolytes who believe they’re nurturing into maturity an infant machine god named Claude.</p>
+
+<div>
+<a  title="Permanent link to ‘How Anthropic Runs’"  href="https://daringfireball.net/linked/2026/12/29/how-anthropic-runs">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
 	<title>In the Bunker With Larry David</title>
 	<link rel="alternate" type="text/html" href="https://new.life.com/stories-details/larry-david-golf" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xu7" />
@@ -1803,48 +1918,6 @@ solar system, and much more along the way.</p>
 
 	]]></content>
   </entry><entry>
-	<title>Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially</title>
-	<link rel="alternate" type="text/html" href="https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xsz" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/09/local-note-market-street" />
-	<id>tag:daringfireball.net,2026:/linked//6.43811</id>
-	<published>2026-12-09T21:50:19Z</published>
-	<updated>2026-12-09T21:50:19Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>6ABC Philadelphia:</p>
-
-<blockquote>
-  <p>More transportation headaches are on the way for people who use
-the Market Street Bridge in Philadelphia, with pedestrians set to
-face a long-term closure beginning next month. PennDOT says the
-bridge over the Schuylkill River will be closed to pedestrian
-traffic as construction work continues.</p>
-
-<p>The closure is expected to last until May 2028.</p>
-
-<p>According to PennDOT, the extended timeline is tied to ongoing
-supply issues involving electrical cables needed for the project.
-Officials said the cables are currently backordered by more than a
-year. One major factor driving the shortage is increased demand
-from data center construction projects.</p>
-</blockquote>
-
-<p>The Market Street bridge has been closed to vehicles since August, but the original plan was for at least one side to remain open to pedestrians throughout construction. Closing it to pedestrians at all, let alone until May 2028, is, as we say in Philly, fuckin’ nuts.</p>
-
-<p>The Chestnut Street bridge is two blocks south and JFK Boulevard is one block north, but JFK is elevated and there aren’t pedestrian steps at every cross street. So there are reasonable alternative bridges, but Market Street is <em>the</em> primary artery connecting Center City to 30th Street Station — which isn’t just <a href="https://www.amtrak.com/stations/phl">for Amtrak</a> but also <a href="https://www.septa.org/stations/gray-30th-street?fullscreen=false&amp;network=">SEPTA regional commuter trains</a>. This is just a huge pain in the ass.</p>
-
-<p>Is it <em>really</em> because data center construction has resulted in an electrical cable shortage? I don’t know. I wouldn’t be surprised if that’s just a convenient scapegoat for a poorly managed project. But it’s a <em>believable</em> scapegoat.</p>
-
-<div>
-<a  title="Permanent link to ‘Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially’"  href="https://daringfireball.net/linked/2026/12/09/local-note-market-street">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
     
     <link rel="alternate" type="text/html" href="https://daringfireball.net/2026/12/britches_resizing" />
 	<link rel="shorturl" href="http://df4.us/xsy" />
@@ -2169,49 +2242,4 @@ us, when we look, how to feel.</p>
 </div>
 
     ]]></content>
-  <title>★ Obvious Affordances Are Due for a Comeback</title></entry><entry>
-    
-    <link rel="alternate" type="text/html" href="https://daringfireball.net/2026/11/a_week_with_the_new_privacy_controls_in_macos_273" />
-	<link rel="shorturl" href="http://df4.us/xrj" />
-	<id>tag:daringfireball.net,2026://1.43759</id>
-	<published>2026-11-21T20:09:57Z</published>
-	<updated>2026-11-21T21:37:47Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<summary type="text">Apple’s new Full Disk Access and other privacy controls in MacOS 27.3 are good, with the exception of the ever-present menu bar indicator for apps that control other apps.</summary>
-	<content type="html" xml:base="https://daringfireball.net/" xml:lang="en"><![CDATA[
-<p>On Monday, when the second betas of the v27.3 OSes came out, <a href="https://daringfireball.net/linked/2026/11/16/macos-27-full-disk-access">I posted about Apple adding the new privacy controls</a> they had <a href="https://daringfireball.net/2026/10/apple_full_disk_access">promised a month prior</a>, in the wake of Meta’s Muse app <a href="https://daringfireball.net/linked/2026/09/22/aten-muse">surprising some users</a> with what information it had access to (e.g., incoming iMessages) after being granted Full Disk Access — which authorization some users just clicked right through. I also posted a link to Apple’s <a href="https://daringfireball.net/linked/2026/11/16/apple-support-full-disk-access">corresponding new support documents</a>. My initial take on Monday: </p>
-
-<blockquote>
-  <p>I’m installing it now, but from what I’ve seen so far, these
-changes not only alleviate my concerns that Apple might
-over-tighten the screws, I actually think they add clarity and
-give users <em>more</em>, not less, control over their Macs.</p>
-</blockquote>
-
-<p>After a week, I’m willing to call it: this overhaul of these settings and permissions is a win. I really like the way that, for apps asking for Full Disk Access, users can now grant access to a list of folders instead. That’s what I mean about these new settings giving users <em>more</em> control.</p>
-
-<p>Are these new dialog boxes “scarier”? Yes, and the point is, they should be. You should be slightly jolted into attention when an app prompts for any of these permissions. The question is whether they are unnecessarily scary. I would say no, not at all. The descriptions are fair and accurate. Is it unnecessarily scary to show you thumbnails of your personal photos before permitting Full Disk Access that would grant an application unfettered access to your personal photos? No! It’s a bit of a jolt to see them, but that’s just reducing the abstraction. The words “full disk access” feel different than actually <em>seeing</em> a snapshot of what full disk access entails.</p>
-
-<p>Might this discourage some Mac users from granting Full Disk Access to AI agent apps? Yes. And it should! Users who actually understand the stakes will not be dissuaded by these new permissions — when granting them is what they know they want to do. Additionally, I think these new dialog boxes represent very good UI design. <a href="https://www.macrumors.com/2026/11/16/macos-27-3-full-desk-access/">They look like a new modern take on MacOS “system chrome” design</a> — not skinny iPhone-sized alerts.</p>
-
-<p>My only gripe about the new stuff is the prominent menu bar indicator that now appears when one app is controlling another. You can’t turn it off (except via an undocumented hidden <code>defaults</code> setting), and it’s distracting on most Macs, and <em>extra</em> distracting on the new MacBook Pros with PROLED displays because on those Macs, it appears in the Dynamic Island! <a href="https://www.threads.com/@chancehmiller/post/Df0aHZQoIVJ">Chance Miller, on Threads</a> (with screenshots):</p>
-
-<blockquote>
-  <p>Most of the changes in macOS 27.3 are reasonable, but this Live
-Activity thing for system access has got to go. It’s way too
-aggressive.</p>
-
-<p>It takes over the Dynamic Island on the new MacBook Pro!</p>
-</blockquote>
-
-<p>As I write this article on a new MacBook Pro review unit, I have 8 of these indicators in my Dynamic Island: <a href="https://daringfireball.net/linked/2024/06/18/scroll-reverser">Scroll Reverser</a>, <a href="https://www.keyboardmaestro.com/main/">Keyboard Maestro Engine</a>, <a href="https://daringfireball.net/2026/03/hazeover">HazeOver</a>, <a href="https://daringfireball.net/linked/2024/05/06/hackett-logitech-mouse-driver">SteerMouse Manager</a>, <a href="https://daringfireball.net/linked/2024/10/09/moom-4-app-store">Moom</a>, <a href="https://chest.boringbar.app/">Chest</a> (a promising new utility for managing menu bar icons), <a href="https://developer.apple.com/library/archive/documentation/LanguagesUtilities/Conceptual/MacAutomationScriptingGuide/HowMacScriptingWorks.html">System Events</a>, and a new text snippet expansion utility I’m beta testing.</p>
-
-<p>Every one of these apps is running all of the time for me. This indicator being on, all the time, for every one of them isn’t helping me notice unusual activity. If anything, if Apple doesn’t rethink this idea, it’s going to make me <em>miss</em> the indication if an app is taking advantage of access permissions in an unwanted or unexpected way.</p>
-
-<p>Zac Hall, Miller’s colleague at 9to5Mac, published an article on Tuesday <a href="https://9to5mac.com/2026/11/17/how-to-hide-the-new-macos-27-3-menu-bar-indicator/">showing the command-line <code>defaults</code> incantation to disable this</a>. That’s better than not being able to disable it at all, but I expect Apple to revisit this based on feedback. It seems like a well-intentioned feature that was designed by people who didn’t realize how many always-on utilities “control other apps”.</p>
-
-    ]]></content>
-  <title>★ A Week With the New Privacy Controls in MacOS 27.3 Beta 2</title></entry></feed><!-- THE END -->
+  <title>★ Obvious Affordances Are Due for a Comeback</title></entry></feed><!-- THE END -->
