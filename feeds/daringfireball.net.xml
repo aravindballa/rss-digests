@@ -7,13 +7,139 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-29T18:00:29Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-29T21:53:22Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+	<title>You Can’t Reorder StandBy Faces, Either</title>
+	<link rel="alternate" type="text/html" href="https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xud" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/29/cant-reorder-standby" />
+	<id>tag:daringfireball.net,2026:/linked//6.43861</id>
+	<published>2026-12-29T21:40:13Z</published>
+	<updated>2026-12-29T21:40:13Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p><a href="https://daringfireball.net/linked/2026/12/29/no-way-to-rearrange-ios-lock-screens">I wrote earlier today</a> about the fact that, four years after their introduction in iOS 16, you can’t rearrange the order of custom Lock Screens. So I’m not holding my breath waiting to be able to reorder StandBy faces, either. (StandBy was introduced in iOS 17 in 2023.)</p>
+
+<p>Perhaps there’s hope, though. At one point you couldn’t reorder the faces you configured on Apple Watch. <a href="https://appleinsider.com/articles/16/06/30/inside-watchos-3-apple-watch-app-in-ios-10-lets-you-browse-customize-watch-faces/">But with WatchOS 3</a>, Apple added the ability to reorder them from the Watch app on your paired iPhone. At some point <a href="https://www.reddit.com/r/AppleWatch/comments/e5fzlu/discussion_protip_force_touch_on_watch_face_to/">a few years later</a>, they added the ability to drag to reorder them on the watch itself.</p>
+
+<div>
+<a  title="Permanent link to ‘You Can’t Reorder StandBy Faces, Either’"  href="https://daringfireball.net/linked/2026/12/29/cant-reorder-standby">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	<title>There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be</title>
+	<link rel="alternate" type="text/html" href="https://mbbischoff.com/radars/FB26086302/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xuc" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/29/no-way-to-rearrange-ios-lock-screens" />
+	<id>tag:daringfireball.net,2026:/linked//6.43860</id>
+	<published>2026-12-29T18:57:06Z</published>
+	<updated>2026-12-29T19:00:37Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>MB Bischoff:</p>
+
+<blockquote>
+  <p>Since the introduction of custom lock screens in iOS 16, I have
+wanted the ability to create custom lock screens for my various
+Focus modes and then arrange them in an order that I understand,
+so that not only can I change between lock screens by changing
+Focuses, but also I can lock my phone, go into the lock screen
+switcher and switch to the lock screen using my spatial memory.
+This is impossible because as soon as you set up a lock screen, it
+is stuck in the position that it’s in. You add a new lock screen
+and you can’t reorder them. There’s simply no way to do it.
+They’re only arranged chronologically in the order that you made
+them. This seems like an oversight.</p>
+</blockquote>
+
+<p>Bischoff is being gentle, which makes sense — the blog post is a copy of a feedback (a.k.a. radar) filed with Apple. But when the custom Lock Screens feature first appeared in iOS 16, it was obvious that they ought to be reorder-able. <a href="https://daringfireball.net/linked/2022/06/13/ulanoff-federighi-dye-lock-screen">I loved the feature right from the start</a> with the WWDC beta release, but just assumed they hadn’t gotten to a UI for rearranging the order yet. That was four years ago.</p>
+
+<p>This is a prominent example of Apple losing its grip on UI fundamentals. You can’t really call it a bug, but it’s <em>wrong</em>, and anyone with an ear for idiomatic good UI design knows that it’s wrong. It hits a sour note. It’s every bit as wrong as a bug.</p>
+
+<p>These lock screens not being reorder-able by the time iOS 16 shipped in September 2022 was the UI equivalent of shipping a misspelling typo from June. That they’re still not reorder-able today, in iOS 27.3, is like allowing a misspelling to persist for four years without fixing it. And it’s not like Lock Screens are an obscure feature. Almost every person I know customizes theirs.</p>
+
+<p>As a user, the lack of Lock Screen reorder-ability is a mild annoyance. But what it says about Apple’s internal collective ear for the fundamentals of UI design is disturbing. This is the sort of little thing Apple used to <em>always</em> get right.</p>
+
+<div>
+<a  title="Permanent link to ‘There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be’"  href="https://daringfireball.net/linked/2026/12/29/no-way-to-rearrange-ios-lock-screens">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	<title>Follow-Up on Last Month’s 1Password Breach</title>
+	<link rel="alternate" type="text/html" href="https://mjtsai.com/blog/2026/12/28/1password-breach/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xub" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/29/follow-up-on-last-months-1password-breach" />
+	<id>tag:daringfireball.net,2026:/linked//6.43859</id>
+	<published>2026-12-29T18:36:42Z</published>
+	<updated>2026-12-29T18:36:42Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Another splendid roundup from Michael Tsai.</p>
+
+<div>
+<a  title="Permanent link to ‘Follow-Up on Last Month’s 1Password Breach’"  href="https://daringfireball.net/linked/2026/12/29/follow-up-on-last-months-1password-breach">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	<title>Trust in Claude Is Eroding</title>
+	<link rel="alternate" type="text/html" href="https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xua" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding" />
+	<id>tag:daringfireball.net,2026:/linked//6.43858</id>
+	<published>2026-12-29T18:33:42Z</published>
+	<updated>2026-12-29T18:33:42Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Martin Steinegger, a computational biology researcher at Seoul National University, last week in a post on LinkedIn (emphasis added):</p>
+
+<blockquote>
+  <p>I’m planning to move my lab away from Claude. Anthropic benefits
+from the openly shared biological data and tools that labs like
+ours produce, while increasingly restricting our research and
+entering the same research space (without open sourcing).</p>
+
+<p><em>I’ve also received unsolicited emails from Anthropic employees
+about research ideas we had only discussed in Claude. While I
+cannot establish a connection but this has undermined my trust.</em></p>
+
+<p>I’m uncomfortable with a company simultaneously competing with
+academic researchers and deciding what research they can pursue
+using its tools.</p>
+
+<p>Google DeepMind Gemini has worked very well for us, and
+open-weight models like Qwen offer another alternative.</p>
+</blockquote>
+
+<p>Receiving unsolicited emails from Anthropic employees about research ideas I had only discussed in Claude — yeah, that would “undermine my trust” too.</p>
+
+<p>(Via <a href="https://x.com/centendwiz/status/2137249654743941211">this post from @centendwiz on X</a>, documenting numerous other such reasons to abandon Claude, no matter its current prowess.)</p>
+
+<div>
+<a  title="Permanent link to ‘Trust in Claude Is Eroding’"  href="https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
     
     <link rel="alternate" type="text/html" href="https://daringfireball.net/2026/12/anthropic_claude_spyware" />
 	<link rel="shorturl" href="http://df4.us/xu9" />
 	<id>tag:daringfireball.net,2026://1.43857</id>
 	<published>2026-12-29T18:00:28Z</published>
-	<updated>2026-12-29T18:00:29Z</updated>
+	<updated>2026-12-29T21:53:22Z</updated>
 	<author>
 		<name>John Gruber</name>
 		<uri>http://daringfireball.net/</uri>
@@ -40,7 +166,7 @@ of a test designed to identify Claude access resellers.</p>
 
 <p>Included in the plethora of system information collected were keyboard and mouse activity logs. There’s no evidence they collected actual keystrokes, but no evidence they did not, either. I think the argument is that they were collecting keyboard and mouse activity to detect if Claude was being driven remotely. Whatever the spyware was sending back to Anthropic is unknowable, because it was <a href="https://news.ycombinator.com/item?id=51081269">encrypted without a local key</a>.</p>
 
-<p><a href="https://mjtsai.com/blog/2026/12/28/claude-apps-umber-finch-data-collection/">Michael Tsai has a comprehensive roundup</a> of links and commentary about this. Amongst them is <a href="https://x.com/wongmjane/status/2137586700142649501">this astute tweet from Jane Manchun Wong</a>:</p>
+<p>Security researcher Patrick Wardle today <a href="https://objective-see.org/blog/blog_0x8B.html">published an analysis</a>. <a href="https://mjtsai.com/blog/2026/12/28/claude-apps-umber-finch-data-collection/">Michael Tsai has a comprehensive roundup</a> of links and commentary about this. Amongst them is <a href="https://x.com/wongmjane/status/2137586700142649501">this astute tweet from Jane Manchun Wong</a>:</p>
 
 <blockquote>
   <p>The way Anthropic scanned Claude Desktop users’ computers reminded
@@ -51,7 +177,7 @@ wanted on users’ devices to serve their own interests, regardless
 reasonable expectation of boundary.</p>
 </blockquote>
 
-<p>which is a reference to <a href="https://x.com/wongmjane/status/1167463054709334017">this discovery</a> back in 2019, by Wong herself, that Meta’s Android apps were indexing everything they could on users’ Android phones and uploading it. That’s the level of entitlement Anthropic has. If they suspect there’s a problem with some users misusing Claude Desktop, they’re entitled to run encrypted spyware in Claude Desktop.</p>
+<p>That’s a reference to <a href="https://x.com/wongmjane/status/1167463054709334017">this discovery</a> back in 2019, by Wong herself, that Meta’s Android apps were indexing everything they could on users’ Android phones and uploading it. That’s the level of entitlement Anthropic has. If they suspect there’s a problem with some users misusing Claude Desktop, they’re entitled to run encrypted spyware in Claude Desktop.</p>
 
 <p>Osmani, the Anthropic employee mentioned above, <a href="https://x.com/addyosmani/status/2137782466043654191">has issued an apology</a> and linked to a <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">newly created Anthropic support document</a>. In his apology, Osmani claims, “Humans here decide what we ship and this change shouldn’t have gone out the way it did. We’re strengthening how we review changes before they ship.” I don’t believe that. I think the umpteen thousands of Claude agents running autonomously at Anthropic did this. I <a href="https://daringfireball.net/linked/2026/12/29/how-anthropic-runs">just linked</a> earlier today to <a href="https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment">Buck Schlegeris’s analysis</a> of how engineering at Anthropic works and the gist is that the human employees don’t understand much of what the Claude agent swarms do, and the swarms communicate with each other in terse jargon only they understand. This “Umber Finch” spyware sounds exactly like something AI bots would come up with when tasked with solving the problem of account misuse. Even the name “Umber Finch” reeks of an LLM.</p>
 
@@ -79,7 +205,7 @@ reasonable expectation of boundary.</p>
 	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/29/how-anthropic-runs" />
 	<id>tag:daringfireball.net,2026:/linked//6.43856</id>
 	<published>2026-12-29T15:15:09Z</published>
-	<updated>2026-12-29T15:15:39Z</updated>
+	<updated>2026-12-29T21:45:23Z</updated>
 	<author>
 		<name>John Gruber</name>
 		<uri>http://daringfireball.net/</uri>
@@ -114,6 +240,8 @@ messages. The agents know that their CoT is constantly being
 watched by the checkers; this might be part of how the workers end
 up so paranoid.</p>
 </blockquote>
+
+<p>(“CoT” = <a href="https://www.anthropic.com/research/reasoning-models-dont-say-think">chain of thought</a>.)</p>
 
 <p>My thesis remains unchanged and ever more firm: Anthropic is best understood as a cult of priests and acolytes who believe they’re nurturing into maturity an infant machine god named Claude.</p>
 
@@ -1760,160 +1888,6 @@ when the trains were whizzing by.</p>
 
 <div>
 <a  title="Permanent link to ‘The Talk Show: ‘Make Oscar Sing’’"  href="https://daringfireball.net/linked/2026/12/10/the-talk-show-459">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>NASA’s Climate Spiral Visualization</title>
-	<link rel="alternate" type="text/html" href="https://svs.gsfc.nasa.gov/5190/" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xt3" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/10/nasas-climate-spiral-visualization" />
-	<id>tag:daringfireball.net,2026:/linked//6.43815</id>
-	<published>2026-12-10T18:54:09Z</published>
-	<updated>2026-12-11T14:33:07Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>I love to find things to post that follow up on a previous item, sometimes in a tangential way. This week I linked to a Dr. Drang post <a href="https://daringfireball.net/linked/2026/12/07/down-the-drain">about a clever “spiral graph” data visualization</a>, <a href="https://daringfireball.net/linked/2026/12/09/first-images-nancy-grace-roman-space-telescope">new imagery from NASA</a>, and former Apple executive <a href="https://daringfireball.net/linked/2026/12/07/jackson-and-powell-jobs">Lisa Jackson taking the helm at Waverly Street Foundation</a>, Laurene Powell Jobs’s multi-billion-dollar initiative to combat climate change.</p>
-
-<p>Well, here’s a link that follows up on all three of those seemingly disparate items: <a href="https://svs.gsfc.nasa.gov/5190/">a NASA “spiral” visualization of average temperatures since 1880</a>. It’s bad news but a splendid visualization.</p>
-
-<p><a href="https://sfba.social/@paulmison/117753313088165747">Via Paul Mison on Mastodon</a>, who also pointed to <a href="https://www.climate-lab-book.ac.uk/spirals/">this entire collection of “climate spirals”</a>.</p>
-
-<div>
-<a  title="Permanent link to ‘NASA’s Climate Spiral Visualization’"  href="https://daringfireball.net/linked/2026/12/10/nasas-climate-spiral-visualization">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover</title>
-	<link rel="alternate" type="text/html" href="https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xt2" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/10/chatgpt-classic-daily-dickover" />
-	<id>tag:daringfireball.net,2026:/linked//6.43814</id>
-	<published>2026-12-10T16:14:33Z</published>
-	<updated>2026-12-10T18:35:29Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Last week <a href="https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement">I wrote about</a> ChatGPT Classic, the good native Mac app that OpenAI is taking out back behind a shed to shoot at the end of January. I don’t have anything to report yet on a good replacement, but I’ve got a list of alternatives to try. (<a href="https://daringfireball.net/contact/">Send more</a> if you have them.) But for the remaining seven weeks that the app is scheduled to function, several readers sent in a good tip for dismissing <a href="https://daringfireball.net/misc/2026/12/chatgpt-classic-daily-dickover.png">this annoying dickover</a> it presents every goddamn day. If you do the obvious thing and click it, a useless web page opens in your browser. So, each day, when you want to start your first chat with ChatGPT, you need to click the damn thing — which opens a tab and pops your browser forward — then you need to close the stupid tab, then Command-Tab back to ChatGPT Classic.</p>
-
-<p>The trick is that you can “swipe up” on the dickover to just make it go away without opening the web page. There’s no close button, and for whatever reason, it never occurred to me to swipe up on it. Perhaps because swiping up (and only up — not left, right, or down) is not a standard UI idiom on the Mac, so why the fuck would anyone guess to try that? I literally can’t think of anything else on the Mac where you swipe something up to dismiss it.</p>
-
-<p>Anyway, thanks to everyone who did figure this out and sent the tip. My days have been slightly less annoying since. I’ll report soon on any promising alternatives.</p>
-
-<div>
-<a  title="Permanent link to ‘You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover’"  href="https://daringfireball.net/linked/2026/12/10/chatgpt-classic-daily-dickover">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn</title>
-	<link rel="alternate" type="text/html" href="https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xt1" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/10/backblaze-tracking-pixel" />
-	<id>tag:daringfireball.net,2026:/linked//6.43813</id>
-	<published>2026-12-10T15:54:47Z</published>
-	<updated>2026-12-11T02:19:20Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Scharon Harding, with an eye-opener at Ars Technica:</p>
-
-<blockquote>
-  <p>Backblaze says it has removed a tracking tool from its B2 cloud
-storage service that was sending the metadata of users’ files to
-LinkedIn. Last month, a Bluesky user <a href="https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b">reported</a> finding
-“multiple trackers loaded on the interface for browsing uploaded
-files, including one for LinkedIn” on the enterprise storage
-service. Security researcher Simon Fondrie-Teitler shared
-purported screenshots showing the behavior when accessing B2’s
-file browsing page. He explained:</p>
-
-<blockquote>
-  <p>It sends data to
-<code>https://px.ads.linkedin.com/wa/?medium=fetch&amp;fmt=g</code> when you click
-on the name of a file. But what is it sending? At first it looks
-like random or garbage data. But if you run the data through a
-base64 decode and then a gzip decompression, it reveals a JSON
-blob with a decent bit of metadata. At the bottom, in the
-<code>attributes</code> section, is <code>ata-file-details-name</code> with the clicked
-filename (it includes path data if the file isn’t at the top
-level). It also includes <code>data-file-details-id</code> with details
-about when the file was uploaded.</p>
-</blockquote>
-
-<p>The post made its way <a href="https://www.reddit.com/r/backblaze/comments/1ya3iol/comment/19tiuk640ft7l/">to Reddit</a> this month, and this week,
-Backblaze CEO Gleb Budman <a href="https://www.reddit.com/r/backblaze/s/LSeD2ae8nc">said</a> that the third-party tool “has
-been removed from the signed-in portions of our website, thus
-resolving that issue.” [...] In another post, Budman <a href="https://www.reddit.com/r/backblaze/s/CN68tcchb2">said</a>
-that this problem “was neither intentional, nor a hack.”</p>
-</blockquote>
-
-<p>I bet that’s true. And while intentions matter, and security vulnerabilities matter, what matters most is practical results. And the practical result of Backblaze participating in the surveillance advertising racket is that they accidentally exposed sensitive customer metadata to, of all fucking places, LinkedIn.</p>
-
-<p>If Backblaze had never participated in the advertising racket, this wouldn’t have happened. The ads only serve to benefit Backblaze. Backblaze chose to do something risky, made a mistake, and customers’ data was exposed. That’s it.</p>
-
-<p>Calling these things “tracking pixels” is one of the great feats of euphemistic sophistry of our times. A real pixel is so tiny. Just one tiny light element on a display. Over time they’ve literally gotten smaller. It sounds like a virtual flake of dust. Just a pixel. But these things aren’t “pixels” at all. Everyone should stop calling them that, and as soon as you hear anyone talk about “tracking pixels”, you should check your pocket for your wallet, because you’re in the presence of a thief. It’s programmatic tracking <em>code</em>. When you agree to embed a “tracking pixel”, you’re agreeing to embed and execute tracking software that you didn’t write and don’t control into your website or app. And websites and apps that embed one “tracking pixel” almost invariably embed dozens or even hundreds of them. If you’ve ever examined the reports from privacy-protecting browser extensions, you know it’s a veritable mess of spaghetti code. Nobody running dozens of advertising trackers could possibly understand the actual implications of what’s being shared with whom.</p>
-
-<p>Back to Harding:</p>
-
-<blockquote>
-  <p>Notably, this isn’t the first time Backblaze has been revealed to
-have sent users’ metadata to third parties, seemingly
-inadvertently. In 2021, Backblaze said it accidentally added a
-Facebook advertising pixel to post-login pages on its website. In
-a <a href="https://www.backblaze.com/blog/privacy-update-third-party-tracking/">blog post</a>, Yev Pusin, Backblaze’s head of
-communications and community, said that this was the result of a
-new campaign within Google Tag Manager, which Backblaze used to
-deploy third-party code, accidentally configuring a Facebook pixel
-to run on signed-in Backblaze websites.</p>
-</blockquote>
-
-<p>That makes this latest privacy breach not a fluke or surprise at all. It’s a natural reoccurring event, like a destructive storm hitting. The actual incident isn’t predictable but the fact that such incidents will occasionally happen <em>is</em> predictable. If you don’t want to get hit by an occasional hurricane, you need to move out of Florida. If you don’t want your users’ privacy to be breached by surveillance ad tracking, don’t run <em>any</em> surveillance ads.</p>
-
-<div>
-<a  title="Permanent link to ‘Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn’"  href="https://daringfireball.net/linked/2026/12/10/backblaze-tracking-pixel">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>NASA Releases First Photos From Nancy Grace Roman Space Telescope</title>
-	<link rel="alternate" type="text/html" href="https://science.nasa.gov/mission/roman-space-telescope/first-images/" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xt0" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/09/first-images-nancy-grace-roman-space-telescope" />
-	<id>tag:daringfireball.net,2026:/linked//6.43812</id>
-	<published>2026-12-09T23:25:00Z</published>
-	<updated>2026-12-09T23:26:50Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>NASA:</p>
-
-<blockquote>
-  <p>NASA has released seven images from the agency’s Nancy Grace Roman
-Space Telescope that showcase the power of rapidly surveying the
-universe in high resolution and prove new technologies that will
-ultimately be used to directly image planets outside our solar
-system. These images, the largest of which contains 10 gigapixels,
-preview Roman’s planned surveys. Each will be a gold mine, which
-researchers will draw on to explore the universe near and far,
-finding clues about dark energy, dark matter, planets beyond our
-solar system, and much more along the way.</p>
-</blockquote>
-
-<p>Seven images doesn’t sound like a lot, but the resolution is so high that it’s like hundreds (thousands?) of photos stitched together. <a href="https://kottke.org/26/12/first-mind-boggling-images-from-nasas-nancy-grace-roman-space-telescope">Via Jason Kottke</a>, whose summary of the images is so good. Kottke also put together <a href="https://kottke.org/wallpaper/roman">a sharp collection of wallpapers</a> from these images.</p>
-
-<div>
-<a  title="Permanent link to ‘NASA Releases First Photos From Nancy Grace Roman Space Telescope’"  href="https://daringfireball.net/linked/2026/12/09/first-images-nancy-grace-roman-space-telescope">&nbsp;★&nbsp;</a>
 </div>
 
 	]]></content>
