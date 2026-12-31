@@ -7,14 +7,14 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-30T22:30:58Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-31T00:23:19Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
 	<title>The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks</title>
 	<link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xui" />
 	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/30/nyt-grok-distilling-claude" />
 	<id>tag:daringfireball.net,2026:/linked//6.43866</id>
 	<published>2026-12-30T22:30:23Z</published>
-	<updated>2026-12-30T22:30:58Z</updated>
+	<updated>2026-12-31T00:23:19Z</updated>
 	<author>
 		<name>John Gruber</name>
 		<uri>http://daringfireball.net/</uri>
@@ -64,7 +64,7 @@ scrapes the rest of the entire web to build its search index. It’s
 all just scraping publicly accessible web pages.</p>
 </blockquote>
 
-<p>Anthropic’s anti-distillation argument is basically that it was hunky-dory for them to train Claude on any and all data they could get their hands on, without asking permission — <a href="https://apnews.com/article/ai-anthropic-copyright-settlement-claude-books-bartz-74b140444023898aeba8579b6e9f0d63">books</a>, programming code, all written prose on the web — but Claude’s output is off-limits for others to train on. Cry me a river.</p>
+<p>Anthropic’s anti-distillation argument is basically that it was hunky-dory for them to train Claude on any and all data they could get their hands on, without asking permission — <a href="https://apnews.com/article/ai-anthropic-copyright-settlement-claude-books-bartz-74b140444023898aeba8579b6e9f0d63">books</a>, <a href="https://www.x-cmd.com/blog/261222-mitnc-license-backlash/">programming code</a>, all written prose on the web — but Claude’s output is off-limits for others to train on. Cry me a river.</p>
 
 <div>
 <a  title="Permanent link to ‘The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks’"  href="https://daringfireball.net/linked/2026/12/30/nyt-grok-distilling-claude">&nbsp;★&nbsp;</a>
