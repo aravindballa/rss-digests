@@ -7,14 +7,78 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-30T18:18:05Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2026-12-30T22:30:58Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+	<title>The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks</title>
+	<link rel="alternate" type="text/html" href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xui" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/30/nyt-grok-distilling-claude" />
+	<id>tag:daringfireball.net,2026:/linked//6.43866</id>
+	<published>2026-12-30T22:30:23Z</published>
+	<updated>2026-12-30T22:30:58Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Grace Kay and Cory Weinberg, reporting for The New York Times under the rather personal headline “How Elon Musk Copied Anthropic’s A.I. and Got Caught” (gift link):</p>
+
+<blockquote>
+  <p>Inside SpaceX, teams of engineers and the workers who label data
+to train A.I. models have compared answers from Grok with those of
+Anthropic models for over a year, five people familiar with the
+work said. At times, they uploaded the answers from Anthropic’s
+models directly into Grok, three of the people said.</p>
+
+<p>Anthropic took steps to halt that work. A.I. companies can spot
+distillation efforts by looking for unusual traffic patterns, such
+as large volumes of near-identical prompts, and can trace them
+through clues like I.P. addresses.</p>
+
+<p>In January, Tony Wu, who co-founded SpaceX’s A.I. division, told
+engineers that Anthropic had cut off the company’s access to its
+tools, according to an internal memo viewed by The Times.</p>
+
+<p>The next month, Mr. Musk wrote on his social media site, X, that
+Anthropic was “misanthropic and evil.”</p>
+</blockquote>
+
+<p>Musk today, <a href="https://x.com/elonmusk/status/2138327597641601030">in response to the story</a>:</p>
+
+<blockquote>
+  <p>NY Times is truly the worst piece of shit rag that has ever
+blighted the face of this Earth.</p>
+
+<p>It deserves negative credibility.</p>
+</blockquote>
+
+<p>I’m sure he’ll sue for libel and expose all of SpaceX’s comms and Grok training history during discovery.</p>
+
+<p>Competitively I understand why Anthropic and OpenAI are opposed to their models being distilled. But in terms of whether it’s ethical to do so, I feel similarly to how I feel about SerpApi, the company who makes a business out of providing APIs to Google Search results they’ve scraped. <a href="https://daringfireball.net/linked/2026/03/02/serpapi-motion-to-dismiss">Back in March I wrote</a>:</p>
+
+<blockquote>
+  <p><a href="https://daringfireball.net/linked/2025/10/23/reddit-files-lawsuit-against-serpapi">My initial take</a> was that it surely must be illegal for a company
+to scrape Google’s search results and offer access to that data as
+an API. But I’ve come around to the argument that what SerpApi is
+doing to obtain Google search results is, well, exactly how Google
+scrapes the rest of the entire web to build its search index. It’s
+all just scraping publicly accessible web pages.</p>
+</blockquote>
+
+<p>Anthropic’s anti-distillation argument is basically that it was hunky-dory for them to train Claude on any and all data they could get their hands on, without asking permission — <a href="https://apnews.com/article/ai-anthropic-copyright-settlement-claude-books-bartz-74b140444023898aeba8579b6e9f0d63">books</a>, programming code, all written prose on the web — but Claude’s output is off-limits for others to train on. Cry me a river.</p>
+
+<div>
+<a  title="Permanent link to ‘The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks’"  href="https://daringfireball.net/linked/2026/12/30/nyt-grok-distilling-claude">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
 	<title>‘Clear and Present Danger: The AI Broligarchy’</title>
 	<link rel="alternate" type="text/html" href="https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a" />
 	<link rel="shorturl" type="text/html" href="http://df4.us/xuh" />
 	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/30/ai-broligarchy" />
 	<id>tag:daringfireball.net,2026:/linked//6.43865</id>
 	<published>2026-12-30T18:18:04Z</published>
-	<updated>2026-12-30T18:18:05Z</updated>
+	<updated>2026-12-30T18:34:29Z</updated>
 	<author>
 		<name>John Gruber</name>
 		<uri>http://daringfireball.net/</uri>
@@ -35,6 +99,28 @@ comments, Wang says as much. But the issue isn’t a master plan
 even. There’s more confusion and disordered thinking to it. These
 are just poorly socialized guys with bad, degenerate values and
 poorly thought through ideas who are a danger to everyone else.</p>
+</blockquote>
+
+<p><a href="https://bsky.app/profile/maxkennerly.bsky.social/post/3n5ucm5cj4c2c">Max Kennerly, on Bluesky</a>:</p>
+
+<blockquote>
+  <p>As a high-ranking employee of Meta, I’m disappointed my comments
+were made public. Let me be clear: I don’t believe it’s a slur, in
+fact it’s what I’m calling you in my head while posting this fake
+apology.</p>
+
+<p>Anywho, I’m in charge the tech I believe will and should kill
+everyone. Ain’t that grand?</p>
+</blockquote>
+
+<p><a href="https://bsky.app/profile/kentremendous.bsky.social/post/3n5twjorvok2z">Ken Tremendous, also on Bluesky</a>:</p>
+
+<blockquote>
+  <p>I am sorry for my comments at a recent private event. They were
+obviously taken out of context. I do not believe AI will turn
+Earth into a “glorious human zoo” where machines “slurp
+nutrient-rich juice from our useless skulls” while we “lie on the
+ground like slugs” and “rot in the weakening sun.”</p>
 </blockquote>
 
 <div>
@@ -1896,67 +1982,6 @@ more time to polish things.</p>
 
 <div>
 <a  title="Permanent link to ‘Original 2007 iPhone OS 1.0, Emulated on the Web’"  href="https://daringfireball.net/linked/2026/12/12/original-iphone-web-emulator">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>‘Rebuild What, Exactly?’</title>
-	<link rel="alternate" type="text/html" href="https://samhenri.gold/blog/20261209-rebuild-what-exactly/" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xt8" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/11/rebuilt-what-exactly" />
-	<id>tag:daringfireball.net,2026:/linked//6.43820</id>
-	<published>2026-12-11T20:29:45Z</published>
-	<updated>2026-12-11T20:29:46Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Sam Henri Gold, expanding on <a href="https://x.com/samhenrigold/status/2130110642027913550">his brilliant tweet</a> that <a href="https://daringfireball.net/2026/12/britches_resizing">I quoted</a> this week, this time with, <a href="https://x.com/samhenrigold/status/2130822376455631317">as he says</a>, “an honest engagement with the source material”:</p>
-
-<blockquote>
-  <p>If you work on any of this stuff for a living, being told to
-fundamentally rearchitect iOS is about as actionable as being told
-to fundamentally rearchitect a hospital. I’m going to need to know
-whether you take issue with the plumbing or the practice of
-medicine.</p>
-
-<p>Gurman spends quite a bit of the article lamenting the persistence
-of the app grid, so I have to assume at least some of this is
-about SpringBoard. He invokes George W. Bush’s presidency and
-LeBron James’ early career to convey how old this interaction
-model is. Man, oh man do I have some troubling news about how old
-the text insertion cursor is.</p>
-</blockquote>
-
-<p>The whole essay is splendid; I endorse it wholeheartedly. I love this bit in particular:</p>
-
-<blockquote>
-  <p>A lot of my job is like this, too. I can spend an inordinate
-amount of time moving something around by a few pixels or tweaking
-a particle emitter’s lifetime by one second increments. If you
-asked me how far I wanted to move it before I’d started moving it,
-I wouldn’t know what to tell you. That’s why I’m moving it. With
-my hand.</p>
-
-<p>Consider the amount of information you get out of dragging the
-warmth slider in Photos all the way to the right and then slowly
-bringing it back. I can do that in about two seconds. Now imagine
-having to sit there dictating successive amendments to the white
-balance of a photograph. A little warmer. No, less than that.
-Somewhere between the second and third ones. You’d start to lose
-your goddamn mind.</p>
-
-<p>I want an extraordinarily capable agent on my phone. I also want a
-warmth slider. In the course of using my phone on any given
-afternoon, I suspect I’ll avail myself of both.</p>
-
-<p>And I can’t fathom why the two modes of computing need to be
-mutually exclusive.</p>
-</blockquote>
-
-<div>
-<a  title="Permanent link to ‘‘Rebuild What, Exactly?’’"  href="https://daringfireball.net/linked/2026/12/11/rebuilt-what-exactly">&nbsp;★&nbsp;</a>
 </div>
 
 	]]></content>
