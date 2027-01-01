@@ -7,7 +7,119 @@
 <id>https://daringfireball.net/feeds/main</id>
 
 
-<updated>2026-12-31T20:32:09Z</updated><rights>Copyright © 2026, John Gruber</rights><entry>
+<updated>2027-01-01T21:50:51Z</updated><rights>Copyright © 2027, John Gruber</rights><entry>
+	<title>Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’</title>
+	<link rel="alternate" type="text/html" href="https://matthewbutterick.com/chron/domination.html" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xum" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2027/01/01/butterick-ai-domination" />
+	<id>tag:daringfireball.net,2027:/linked//6.43870</id>
+	<published>2027-01-01T21:50:50Z</published>
+	<updated>2027-01-01T21:50:51Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>Good follow-up re: the prior item, this 2024 essay by Matthew Butterick:</p>
+
+<blockquote>
+  <p>I believe the catastrophes caused by AGI will be <em>consequential
+but not agentic</em>. By that I mean that AGI will feel about humans
+what a tornado feels about houses it destroys: nothing at all. The
+harm to us will be an incidental effect of obstructing an
+irresistible force. So when AGI optimists say “These systems have
+no desires of their own; they’re not interested in taking over” — we shouldn’t be comforted. Both things can be true: no intention
+of domination, yet domination nevertheless.</p>
+
+<p>Taking these qualities together, AGI may turn out to be just a
+bigger, more distilled form of the same instrumentality that
+underlies internet advertising and social media — modifying human
+behavior by exposing us to messages that make us stupider and
+angrier. An AGI that acts as a ruthless and effective propagandist — that determines the nature of truth — would possibly gain an
+insurmountable advantage.</p>
+
+<p>I expect nobody wants to seriously consider this possibility
+because “ad network gone rogue” is not nearly as romantic an AGI
+origin story as the more Edisonian narrative of nerds toiling into
+the wee hours. On the other hand, it’s hard to imagine that AGI
+will have much trouble fooling us; we are already so adept at
+fooling ourselves.</p>
+</blockquote>
+
+<p>I first read this essay when it was new (June 2024), but upon re-reading it today, it feels more pertinent. I think Butterick is truly onto something in his prediction (espoused earlier in the essay) that “AGI will be <em>emergent</em>, not <em>engineered</em>.”</p>
+
+<p>Anyway, it brought to mind <a href="https://www.goodreads.com/quotes/26464-the-most-terrifying-fact-about-the-universe-is-not-that">a quote from Stanley Kubrick</a> (not least because Butterick, like me, considers HAL 9000 to be, by far, the most prescient fictional imagining of true superhuman artificial intelligence):</p>
+
+<blockquote>
+  <p>The most terrifying fact about the universe is not that it is
+hostile but that it is indifferent, but if we can come to terms
+with this indifference, then our existence as a species can have
+genuine meaning. However vast the darkness, we must supply our
+own light.</p>
+</blockquote>
+
+<div>
+<a  title="Permanent link to ‘Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’’"  href="https://daringfireball.net/linked/2027/01/01/butterick-ai-domination">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
+	<title>‘Will We All Go Together When We Go?’</title>
+	<link rel="alternate" type="text/html" href="https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/" />
+	<link rel="shorturl" type="text/html" href="http://df4.us/xul" />
+	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2027/01/01/pinker-ai-extinction" />
+	<id>tag:daringfireball.net,2027:/linked//6.43869</id>
+	<published>2027-01-01T19:53:17Z</published>
+	<updated>2027-01-01T19:53:17Z</updated>
+	<author>
+		<name>John Gruber</name>
+		<uri>http://daringfireball.net/</uri>
+	</author>
+	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
+<p>If you’re concerned about this new year being the one where AI wipes out humanity, Steven Pinker published a long, thoughtful essay in Quillette back in November:</p>
+
+<blockquote>
+  <p>What should we make of these astonishing forecasts? Will an AI
+really murder every last Papuan and Navajo, perhaps as early as a
+few weeks from now? Let me put some numbers behind my own
+incredulity.</p>
+
+<p>For AI to extinguish <em>Homo sapiens</em>, a long sequence of events
+must come to pass. Superhuman AI (capable of inventing, among
+other things, rocket-propelled jetstream-riding time-released
+lethal diamondoid bacteria) must come into existence. It must
+develop the goal or subgoal of murdering every last man, woman,
+and child. It must conceal that goal from the engineers who build,
+implement, test, and monitor it, and escape their control. It must
+acquire the physical means to kill more than eight billion people
+spread across every continent, in megacities and remote villages,
+on islands, in submarines and bunkers. It must overcome resistance
+at every step from governments, militaries, public-health systems,
+rival AIs, defensive AIs, and eight billion people who would very
+much prefer to stay alive. And it must execute its plan flawlessly
+in a world governed by Murphy’s Law.</p>
+
+<p>For a chain of six links to yield Alexander’s 30 percent estimate,
+each link (superintelligent AI, murderous goal, domination of
+infrastructure, etc.) would have to have a probability of about 82
+percent. Conversely, if there were only an even chance at each
+step (still generous), the product falls below two percent. Make a
+few of the steps long shots, and it becomes negligible. When I put
+the question to FutureSearch, which Alexander calls “the AI
+superforecaster” (“Will AI cause the extinction of the human race
+(all or nearly all humans killed as a result of AI actions) by
+December 31, 2031?”), it proffered the smallest round number, one
+percent, noting that the scenario “requires compressing an
+unprecedented series of cascading failures into a very tight
+five-year window.”</p>
+</blockquote>
+
+<div>
+<a  title="Permanent link to ‘‘Will We All Go Together When We Go?’’"  href="https://daringfireball.net/linked/2027/01/01/pinker-ai-extinction">&nbsp;★&nbsp;</a>
+</div>
+
+	]]></content>
+  </entry><entry>
     
     <link rel="alternate" type="text/html" href="https://daringfireball.net/2026/12/the_ten_badge_commandments" />
 	<link rel="shorturl" href="http://df4.us/xuk" />
@@ -1976,83 +2088,6 @@ easier to find stories and discover writing you may have missed.</p>
 
 <div>
 <a  title="Permanent link to ‘The Internet Archive: ‘Preserving 30 Years of Salon Journalism’’"  href="https://daringfireball.net/linked/2026/12/14/internet-archive-salon">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>Copilot Money</title>
-	<link rel="alternate" type="text/html" href="https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xtb" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/12/copilot-money" />
-	<id>tag:daringfireball.net,2026:/linked//6.43823</id>
-	<published>2026-12-12T23:39:16Z</published>
-	<updated>2026-12-13T18:24:58Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>My thanks to Copilot Money for sponsoring this week at DF. Copilot Money brings your spending, budgets, investments, and net worth together on iPhone, iPad, Mac, and the web. Now it has a Money Assistant, live first on iPhone.</p>
-
-<p>It’s a proactive AI agent that tidies up your transactions, notices when your spending shifts, and lines up suggestions for you to approve. Have a bigger question, like whether you’re on track to retire? Just ask. Your financial data stays yours, and isn’t sold or used to train outside AI models.</p>
-
-<p>Using Claude or ChatGPT? The Copilot Connector brings your data there as well.</p>
-
-<p>Copilot first <a href="https://daringfireball.net/feeds/sponsors/2021/10/copilot">sponsored</a> DF <a href="https://daringfireball.net/linked/2021/10/10/copilot">back in 2021</a>, and I’ve remained a happy (paying!) customer ever since. It’s a great personal finance app that is focused on <em>you</em>, the user, and they continue to do a great job presenting your financial data in well-designed ways with great native apps. They’re adding AI features in the same careful, thoughtful, private way they’ve done everything else.</p>
-
-<p>I’ve got accounts with some institutions that have good iPhone apps. I’ve got accounts with other institutions (like my bank) with crummy iPhone apps. Copilot lets me see all of them in one place — and they’ve got a good Mac app to boot. If I weren’t using Copilot I don’t know what I’d use to see all of my finances in once place with a great UI.</p>
-
-<p>Copilot Money is offering a special deal for DF readers: get two months free with code <strong>DARING</strong>.</p>
-
-<div>
-<a  title="Permanent link to ‘Copilot Money’"  href="https://daringfireball.net/linked/2026/12/12/copilot-money">&nbsp;★&nbsp;</a>
-</div>
-
-	]]></content>
-  </entry><entry>
-	<title>SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings</title>
-	<link rel="alternate" type="text/html" href="https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/" />
-	<link rel="shorturl" type="text/html" href="http://df4.us/xta" />
-	<link rel="related" type="text/html" href="https://daringfireball.net/linked/2026/12/12/soundsource-6-3-macos-27-permission-warnings" />
-	<id>tag:daringfireball.net,2026:/linked//6.43822</id>
-	<published>2026-12-12T19:18:41Z</published>
-	<updated>2026-12-17T23:24:23Z</updated>
-	<author>
-		<name>John Gruber</name>
-		<uri>http://daringfireball.net/</uri>
-	</author>
-	<content type="html" xml:base="https://daringfireball.net/linked/" xml:lang="en"><![CDATA[
-<p>Paul Kafasis, at the Rogue Amoeba blog:</p>
-
-<blockquote>
-  <p>Apple isn’t wrong to suggest users should be cautious when
-granting powerful permissions. But as the company has increasingly
-locked MacOS down, it has failed to provide alternate methods for
-legitimate applications to offer functionality users want. [...]</p>
-
-<p>Our users will benefit from updates we’ve made in SoundSource 6.3,
-particularly when it comes to Super Volume Keys. But there’s a
-downside: we had to drop everything to accommodate Apple’s sudden
-revisions. Churn like this has a real, if invisible, cost. Time
-that could have gone toward new features was instead spent
-reimplementing existing ones and helping users through a clumsy
-process just to get things working.</p>
-
-<p>Some degree of churn is inherent in software development, but this
-recent spate was terribly inefficient. A permissions overhaul of
-this scale seems far better suited to a major release like MacOS
-28, rather than to a point release squeezed in at the end of the
-year. That would have provided developers with more than just a
-few short weeks to adapt our apps. It also would have given Apple
-more time to polish things.</p>
-</blockquote>
-
-<p>Rogue Amoeba came up with several clever changes and adaptations to make this easier for their users when MacOS 27.3 ships next week. But it was obviously a <em>lot</em> of work for Rogue Amoeba to accomplish in a very short amount of time — effectively just one month from 27.3 beta 2 until 27.3 ships next week. I can see Apple’s argument that this is too important to wait for MacOS 28 (which won’t ship until next September), but I can’t see how it’s so urgent that it needed to ship in 27.3, after just one month of testing.</p>
-
-<p>As I suggested earlier in the week when I <a href="https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override">explained the confusing menu bar Live Activity indicator</a> for these apps that make use of these permissions, this all feels more appropriate for, say, 27.4 — which, based on Apple’s OS update cadence in recent years, will <a href="https://www.macrumors.com/2026/02/11/apple-releases-macos-tahoe-26-3/">probably</a> <a href="https://www.macrumors.com/2025/01/27/apple-releases-macos-sequoia-15-3/">ship</a> at the end of January or early February. That would have made a big difference for third-party Mac developers who need to adapt their utilities — and documentation — to these changes, and would have given Apple more time to fine-tune the UI in MacOS 27 itself. (Some of the language in the UI needs a thorough copy-editing pass for clarity.)</p>
-
-<div>
-<a  title="Permanent link to ‘SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings’"  href="https://daringfireball.net/linked/2026/12/12/soundsource-6-3-macos-27-permission-warnings">&nbsp;★&nbsp;</a>
 </div>
 
 	]]></content>
